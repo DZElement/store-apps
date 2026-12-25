@@ -1,0 +1,23 @@
+# Einladung zum Verschicken
+
+`[GOOGLE-LINK]` vor dem Senden ersetzen. Jedes Handy braucht einen eigenen Link. Echte Links und Codes nie hier eintragen, dieses Repo ist öffentlich.
+
+```
+Hi! 🌌 Ich habe einen kleinen App-Store mit meinen selbst gemachten Spielen gebaut: Aurora. Kostenlos, ohne Werbung und ohne Anmeldung. Du brauchst ein Handy mit Android 10 oder neuer.
+
+1. Handy freischalten (nur einmal)
+Öffne diesen Link auf deinem Handy: [GOOGLE-LINK]
+Bestätige, dass du mir vertraust, und schick mir den Code, der dann erscheint. Der Link gilt 7 Tage.
+
+2. Aurora installieren
+Lade die Datei herunter und öffne sie:
+https://raw.githubusercontent.com/DZElement/store-apps/main/dock/aurora.apk
+Fragt Android, ob dein Browser Apps installieren darf, erlaube es.
+
+3. Loslegen
+Öffne Aurora, such dir ein Spiel aus und tippe auf "Laden". Updates zeigt dir Aurora selbst an.
+
+Samsung blockiert die Installation? Schalte in den Einstellungen "Automatische Sperre" kurz aus und danach wieder ein.
+
+Miautokorrekt funktioniert nur mit einem eigenen Schlüssel, frag mich vorher. Bei Problemen schick mir einen Screenshot. Viel Spaß!
+```
