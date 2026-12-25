@@ -1,16 +1,17 @@
 {
-  "name": "Dock",
+  "name": "Aurora",
   "kind": "App-Store",
   "packageName": "de.dzelement.dock",
-  "versionCode": 4,
-  "versionName": "0.4",
+  "versionCode": 5,
+  "versionName": "0.5",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-4.apk",
-  "size": 528303,
-  "sha256": "1c0e7f815bd78d47c71fa2929045205034437357ff35ea6acef7518fb71c0824",
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-5.apk",
+  "size": 609263,
+  "sha256": "f497c9b96b381c35b31d45908498bda03baeee5c730916dc856db360616c8aef",
   "certSha256": "e270aa8d09914c8815df7433683c50a75e6759295d5df9e0e47cfb2dbc601524",
   "news": [
-    "Kein Absturz mehr beim Einschalten der Benachrichtigungen"
+    "Aus Dock wird Aurora, mit neuem Logo und Aussehen",
+    "Apps lassen sich auf ihrer Seite löschen"
   ],
   "icon": "icon.png"
 }
