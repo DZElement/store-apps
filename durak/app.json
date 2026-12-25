@@ -1,0 +1,25 @@
+{
+  "name": "Durak",
+  "kind": "Kartenspiel",
+  "packageName": "de.dzelement.durak",
+  "versionCode": 2,
+  "versionName": "1.1",
+  "minSdk": 26,
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/durak/durak-2.apk",
+  "size": 173672,
+  "sha256": "f8a9c298199397d838fa368a8f4f49633b7111397153371b5c369c3dfd4a272e",
+  "certSha256": "e6661a74636a942642b9adaaa8951f796a2c337d84afa75f41c18397a3e3f53f",
+  "news": [
+    "Erste Version"
+  ],
+  "icon": "icon.png",
+  "image": "bild.jpg",
+  "description": "Werde alle Karten los, sonst bist du der Durak, der Dummkopf mit der Narrenkappe.\n\nSpiele gegen einen bis fünf Computergegner in vier Stärken, vom Anfänger bis zum Kartenhai. Du wählst 32, 36 oder 52 Karten und ob geschoben werden darf. Wenn du nicht weiterweißt, gibt dir die Lampe einen Rat.\n\nDazu gibt es drei Designs: Spielcasino, gemütlicher Holztisch und schwarzer Lack mit Gold, bei dem Bär, Fuchs und Hase auf den Bildkarten sitzen. Keine Werbung, keine Anmeldung, läuft ohne Internet.",
+  "screenshots": [
+    "1-gross-start.jpg",
+    "2-gross-spiel.jpg",
+    "3-gross-holztisch.jpg",
+    "4-gross-lack.jpg",
+    "5-klein-spiel.jpg"
+  ]
+}
