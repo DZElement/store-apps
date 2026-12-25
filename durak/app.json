@@ -2,15 +2,17 @@
   "name": "Durak",
   "kind": "Kartenspiel",
   "packageName": "de.dzelement.durak",
-  "versionCode": 2,
-  "versionName": "1.1",
+  "versionCode": 4,
+  "versionName": "1.3",
   "minSdk": 26,
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/durak/durak-2.apk",
-  "size": 173672,
-  "sha256": "f8a9c298199397d838fa368a8f4f49633b7111397153371b5c369c3dfd4a272e",
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/durak/durak-4.apk",
+  "size": 177728,
+  "sha256": "eea5b2be9c3ba0c3ef054387b8b108cab9a0067e80db90822b72eb3ddf3eaa51",
   "certSha256": "e6661a74636a942642b9adaaa8951f796a2c337d84afa75f41c18397a3e3f53f",
   "news": [
-    "Erste Version"
+    "Neues Design Katzentisch: Das ganze Deck besteht aus Katzen",
+    "Handkarten lassen sich durch Ziehen umsortieren",
+    "Die App sagt jetzt, warum du nichts mehr nachlegen kannst und warum du angreifst"
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
