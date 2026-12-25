@@ -14,12 +14,15 @@
   ],
   "icon": "icon.png",
   "image": "bild.jpg",
-  "description": "Werde alle Karten los, sonst bist du der Durak, der Dummkopf mit der Narrenkappe.\n\nSpiele gegen einen bis fünf Computergegner in vier Stärken, vom Anfänger bis zum Kartenhai. Du wählst 32, 36 oder 52 Karten und ob geschoben werden darf. Wenn du nicht weiterweißt, gibt dir die Lampe einen Rat.\n\nDazu gibt es drei Designs: Spielcasino, gemütlicher Holztisch und schwarzer Lack mit Gold, bei dem Bär, Fuchs und Hase auf den Bildkarten sitzen. Keine Werbung, keine Anmeldung, läuft ohne Internet.",
+  "description": "Durak heißt Dummkopf, und genau der willst du nicht sein: Wer zuletzt noch Karten auf der Hand hat, bekommt die Narrenkappe.\n\nGreif an, schlag zurück oder schieb den Angriff einfach weiter. Dir gegenüber sitzen Fuchs, Hase, Wolf und ihre Freunde, bis zu fünf auf einmal. Jeder spielt so stark, wie du willst, vom Anfänger bis zum Kartenhai. Weißt du nicht weiter, gibt dir die Lampe einen Rat.\n\nDu wählst 32, 36 oder 52 Karten und spielst im grünen Casino, am gemütlichen Holztisch oder auf schwarzem Lack mit Gold. Dort sind Bär, Fuchs und Hase sogar auf den Karten. Die Regeln stehen im Spiel, und eine angefangene Partie kannst du später fortsetzen.\n\nKeine Werbung, keine Anmeldung, läuft ohne Internet.",
   "screenshots": [
-    "1-gross-start.jpg",
-    "2-gross-spiel.jpg",
-    "3-gross-holztisch.jpg",
-    "4-gross-lack.jpg",
-    "5-klein-spiel.jpg"
+    "1-gross-startseite.jpg",
+    "2-gross-casino.jpg",
+    "3-gross-sechs-spieler.jpg",
+    "4-gross-lack-und-gold.jpg",
+    "5-gross-neues-spiel.jpg",
+    "6-klein-schieben.jpg",
+    "7-klein-lack-und-gold.jpg",
+    "8-klein-spielende.jpg"
   ]
 }
