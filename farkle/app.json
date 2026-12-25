@@ -14,5 +14,14 @@
   "news": [
     "Katzen-Modus: Auf Wunsch rennen Katzen statt Schweine, mit eigenem Design. Einschalten unter Optionen, Aussehen",
     "WLAN-Spiel: Mehrere Handys im selben WLAN spielen gemeinsam eine Partie"
+  ],
+  "description": "Würfeln, zittern, sichern: Farkle im Mittelalter, bei dem jeder Punkt dein Schwein näher ans Ziel bringt. Wer verliert, landet am Spieß.\n\nSpiele allein gegen freche Computergegner, zusammen an einem Handy oder mit mehreren Handys im selben WLAN. Du nimmst animierte Würfel oder echte am Tisch, dann zählt die App die Punkte. Dazu gibt es eine Kampagne mit 50 Leveln und fünf Bossen, Turniere und jeden Tag einen Tageswurf.\n\nRegeln, Zielpunkte und gezinkte Würfel stellst du ein, wie du magst. Dein Schwein bekommt Farben, Muster, Hüte und Rüstungen. Und im Katzen-Modus rennen Katzen statt Schweine. Keine Werbung, keine Anmeldung.",
+  "screenshots": [
+    "1-gross-start.jpg",
+    "2-gross-spiel.jpg",
+    "3-gross-katzen-modus.jpg",
+    "4-gross-sieg.jpg",
+    "5-klein-spiel.jpg",
+    "6-klein-kampagne.jpg"
   ]
 }
