@@ -1,14 +1,38 @@
-# store-apps
+# Aurora
 
-Fertige Apps und App-Liste für **Aurora** (hieß bis 0.4 „Dock“, der Ordner `dock` und der Paketname bleiben). Hier liegen kein Quellcode, keine Signaturschlüssel, keine Passwörter und keine API-Schlüssel.
+Ein kleiner App-Store mit selbst gemachten Apps und Spielen für Android. Kostenlos, ohne Werbung, ohne Anmeldung und ohne Tracking.
 
-## Aufbau
+**[Aurora herunterladen](https://raw.githubusercontent.com/DZElement/store-apps/main/dock/aurora.apk)** (ab Android 10)
+
+<img src="bilder/aurora.jpg" alt="Aurora auf dem kleinen und dem großen Bildschirm" width="720">
+
+## Das gibt es
+| | App | Was es ist |
+|---|---|---|
+| <img src="farkle/icon.png" width="56" alt=""> | **Farkle** | Würfelspiel im Mittelalter: Jeder Punkt bringt dein Schwein näher ans Ziel |
+| <img src="first-jump/icon.png" width="56" alt=""> | **First Jump** | Ruhiges Weltraumspiel: Erkunde Planeten und ferne Sterne in deinem Raumschiff |
+| <img src="neko-kami/icon.png" width="56" alt=""> | **Neko & Kami** | Snake im Look alter Handys, mit Geschichte in 20 Leveln |
+| <img src="miautokorrekt/icon.png" width="56" alt=""> | **Miautokorrekt** | Verbessert deine Texte. Braucht einen eigenen Claude-API-Schlüssel |
+
+## So geht es los
+1. Lade Aurora herunter und öffne die Datei.
+2. Fragt Android, ob dein Browser Apps installieren darf, erlaube es.
+3. Öffne Aurora, such dir eine App aus und tippe auf „Laden“. Updates zeigt dir Aurora selbst an.
+
+Samsung blockiert die Installation? Schalte in den Einstellungen „Automatische Sperre“ kurz aus und danach wieder ein.
+
+Aurora prüft vor jeder Installation, ob die Datei vollständig und unverändert ist.
+
+---
+
+# Für alle, die Apps bereitstellen
+Hier liegen nur fertige Apps, Bilder und die App-Liste. Kein Quellcode, keine Signaturschlüssel, keine Passwörter und keine API-Schlüssel.
+
+- [ANLEITUNG.md](ANLEITUNG.md): eine neue Version in den Store bringen
+- [EINLADUNG.md](EINLADUNG.md): Nachricht für neue Nutzer
 - `apps.json`: welche Apps Aurora zeigt, in dieser Reihenfolge
-- `<id>/app.json`: Angaben zu einer App, daneben Symbol und Bilder
-- Kleine APKs liegen im Ordner der App, große (ab etwa 10 MB) als [Release](../../releases)
-
-## Neue Version bereitstellen
-Schritt für Schritt in [ANLEITUNG.md](ANLEITUNG.md).
+- `<id>/app.json`: Angaben zu einer App, daneben Symbol, Bilder und kleine APKs. Große APKs (ab etwa 10 MB) liegen an einem Release
+- `dock` ist Aurora selbst, so hieß der Store bis 0.4
 
 ## Felder in app.json
 | Feld | Bedeutung |
