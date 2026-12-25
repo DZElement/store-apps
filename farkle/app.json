@@ -2,10 +2,17 @@
   "name": "Farkle",
   "kind": "Würfelspiel",
   "packageName": "de.farkle.schweinerennen",
-  "versionCode": 11,
-  "versionName": "2.3.1",
+  "versionCode": 13,
+  "versionName": "2.5",
   "minSdk": 26,
   "certSha256": "a4d0d39d01c9b45584551958a65af15361503830e2f84348e0e0f32c93b3f8b8",
   "icon": "icon.png",
-  "image": "bild.jpg"
+  "image": "bild.jpg",
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/farkle/farkle-13.apk",
+  "size": 435877,
+  "sha256": "ce3c9d89547ae1b649ee2c3ed54b68c7deb3bb469a704486c400a0909e514506",
+  "news": [
+    "Katzen-Modus: Auf Wunsch rennen Katzen statt Schweine, mit eigenem Design. Einschalten unter Optionen, Aussehen",
+    "WLAN-Spiel: Mehrere Handys im selben WLAN spielen gemeinsam eine Partie"
+  ]
 }
