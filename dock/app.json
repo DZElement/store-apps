@@ -2,16 +2,17 @@
   "name": "Aurora",
   "kind": "App-Store",
   "packageName": "de.dzelement.dock",
-  "versionCode": 6,
-  "versionName": "0.6",
+  "versionCode": 7,
+  "versionName": "0.7",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-6.apk",
-  "size": 611307,
-  "sha256": "0ba92ae92257c2d0d3eb8c9403cdcaccca7b9ebd979f947a2ec64ce37e508718",
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-7.apk",
+  "size": 751435,
+  "sha256": "92c6a4799d9f4423d9be78982621539157fa2f36bccc669f5c76c6ae51738d80",
   "certSha256": "e270aa8d09914c8815df7433683c50a75e6759295d5df9e0e47cfb2dbc601524",
   "news": [
-    "Produktseiten mit Bildern und Beschreibung",
-    "Bilder lassen sich antippen und groß ansehen"
+    "Apps lassen sich öffnen, auch wenn noch ein Update wartet",
+    "Klappt eine Installation nicht, sagt Aurora jetzt genauer, woran es liegt",
+    "Aurora bleibt nicht mehr bei „Wartet auf Android“ hängen"
   ],
   "icon": "icon.png"
 }
