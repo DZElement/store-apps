@@ -1,0 +1,16 @@
+{
+  "name": "Dock",
+  "kind": "App-Store",
+  "packageName": "de.dzelement.dock",
+  "versionCode": 2,
+  "versionName": "0.2",
+  "minSdk": 29,
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-2.apk",
+  "size": 527923,
+  "sha256": "329f8d2b2e874bb070b08b835a85fdaa8a0054124ec4abf3cb7a82174d500e40",
+  "certSha256": "e270aa8d09914c8815df7433683c50a75e6759295d5df9e0e47cfb2dbc601524",
+  "news": [
+    "Bei jeder installierten App steht jetzt die Version"
+  ],
+  "icon": "icon.png"
+}
