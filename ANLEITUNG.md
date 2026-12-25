@@ -18,7 +18,7 @@ Jedes Projekt trägt seine neue Version selbst ein. Du darfst dafür direkt auf 
 | `durak` | `de.dzelement.durak` | `e6661a74636a942642b9adaaa8951f796a2c337d84afa75f41c18397a3e3f53f` | |
 | `first-jump` | `de.dzelement.firstjump` | `f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b` | Groß: Die APK liegt als Release im Repo `first-jump`, hier ändert sich nur `app.json` |
 | `neko-kami` | `app.nekokami.snakes` | `3fbeb88b6499d6656a7d21eb94a42d44f9af65c5c5545b0377e0d0afdb72deb5` | |
-| `miautokorrekt` | `de.dzelement.miautokorrekt` | `a556f8c3ca5a60dd22fb336d35b601f09230f35f99c094bc6893b6ae125da5e3` | Nur die Lite-Version, die volle Version (`de.dzelement.korrektur`) ist eine eigene App und kommt nie in den Store. Kein API-Schlüssel in der APK |
+| `miautokorrekt` | `de.dzelement.korrektur` | `a556f8c3ca5a60dd22fb336d35b601f09230f35f99c094bc6893b6ae125da5e3` | Die volle Version. Die Lite-Version (`de.dzelement.miautokorrekt`) gibt es nicht mehr. Kein API-Schlüssel in der APK |
 
 ## Schritt 1: APK prüfen
 ```sh
