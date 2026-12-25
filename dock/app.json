@@ -2,15 +2,16 @@
   "name": "Dock",
   "kind": "App-Store",
   "packageName": "de.dzelement.dock",
-  "versionCode": 2,
-  "versionName": "0.2",
+  "versionCode": 3,
+  "versionName": "0.3",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-2.apk",
-  "size": 527923,
-  "sha256": "329f8d2b2e874bb070b08b835a85fdaa8a0054124ec4abf3cb7a82174d500e40",
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-3.apk",
+  "size": 528127,
+  "sha256": "5d2ce0f2aa09d21f8b5ec7a96c250dca2a646359ff2b03e6abb00864989c77a6",
   "certSha256": "e270aa8d09914c8815df7433683c50a75e6759295d5df9e0e47cfb2dbc601524",
   "news": [
-    "Bei jeder installierten App steht jetzt die Version"
+    "Bei jeder installierten App steht jetzt die Version",
+    "Eine volle Miautokorrekt-Version wird nicht durch Lite ersetzt"
   ],
   "icon": "icon.png"
 }

@@ -23,6 +23,7 @@ Paketname und Signaturschlüssel einer App bleiben immer gleich, sonst gehen Upd
 | `sha256`, `certSha256` | Prüfsumme der APK und des Signaturzertifikats, 64 Zeichen ohne Doppelpunkte |
 | `news` | Liste der Neuerungen |
 | `icon`, `image`, `screenshots` | Dateinamen im selben Ordner, `screenshots` ist eine Liste |
+| `variant` | freiwillig, zum Beispiel `-lite`: Updates nur, wenn der installierte `versionName` so endet |
 | `description` | Beschreibung auf der Produktseite |
 
 Ohne `apkUrl`, `size`, `sha256` und `certSha256` zeigt Dock die App als „Bald“ an. Stimmt eine Angabe nicht mit der APK überein, installiert Dock sie nicht.
