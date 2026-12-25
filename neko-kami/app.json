@@ -13,5 +13,13 @@
   "certSha256": "3fbeb88b6499d6656a7d21eb94a42d44f9af65c5c5545b0377e0d0afdb72deb5",
   "news": [
     "Erste Version als App"
+  ],
+  "description": "Snake wie auf alten Handys, nur mit mehr Seele: Neko wacht mitten in einem alten Handy auf und muss sich durch 20 Level nach draußen fressen.\n\nJedes Level hat seine eigene Idee, vom leeren Akku bis zum fiesen Klingelton. Und dann ist da noch Kami, die zweite Schlange, die dir das Futter wegschnappt. Du kannst auch als Kami spielen. Im freien Modus bestimmst du Tempo, Hindernisse und Extras selbst, spielst zu zweit oder baust eigene Karten.\n\nDazu gibt es 20 Erfolge, eigene Musik und ein paar versteckte Dinge. Du steuerst mit Wischen, Tasten oder Tastatur. Keine Werbung, keine Anmeldung, läuft ohne Internet.",
+  "screenshots": [
+    "1-gross-start.jpg",
+    "2-gross-geschichte.jpg",
+    "3-gross-spiel.jpg",
+    "4-klein-story.jpg",
+    "5-klein-start.jpg"
   ]
 }

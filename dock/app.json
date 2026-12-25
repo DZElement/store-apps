@@ -2,16 +2,16 @@
   "name": "Aurora",
   "kind": "App-Store",
   "packageName": "de.dzelement.dock",
-  "versionCode": 5,
-  "versionName": "0.5",
+  "versionCode": 6,
+  "versionName": "0.6",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-5.apk",
-  "size": 609263,
-  "sha256": "f497c9b96b381c35b31d45908498bda03baeee5c730916dc856db360616c8aef",
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-6.apk",
+  "size": 611307,
+  "sha256": "0ba92ae92257c2d0d3eb8c9403cdcaccca7b9ebd979f947a2ec64ce37e508718",
   "certSha256": "e270aa8d09914c8815df7433683c50a75e6759295d5df9e0e47cfb2dbc601524",
   "news": [
-    "Aus Dock wird Aurora, mit neuem Logo und Aussehen",
-    "Apps lassen sich auf ihrer Seite löschen"
+    "Produktseiten mit Bildern und Beschreibung",
+    "Bilder lassen sich antippen und groß ansehen"
   ],
   "icon": "icon.png"
 }
