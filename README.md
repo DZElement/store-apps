@@ -1,17 +1,14 @@
 # store-apps
 
-Fertige Apps und Spieleliste für **Dock**. Hier liegen kein Quellcode, keine Signaturschlüssel, keine Passwörter und keine API-Schlüssel.
+Fertige Apps und App-Liste für **Aurora** (hieß bis 0.4 „Dock“, der Ordner `dock` und der Paketname bleiben). Hier liegen kein Quellcode, keine Signaturschlüssel, keine Passwörter und keine API-Schlüssel.
 
 ## Aufbau
-- `apps.json`: welche Apps Dock zeigt, in dieser Reihenfolge
+- `apps.json`: welche Apps Aurora zeigt, in dieser Reihenfolge
 - `<id>/app.json`: Angaben zu einer App, daneben Symbol und Bilder
 - Kleine APKs liegen im Ordner der App, große (ab etwa 10 MB) als [Release](../../releases)
 
 ## Neue Version bereitstellen
-1. APK als `<id>/<id>-<versionCode>.apk` ablegen und die alte entfernen. Große APKs stattdessen an ein Release mit dem Tag `<id>-<versionCode>` hängen.
-2. Im selben Commit, bei einem Release erst danach, `<id>/app.json` ändern: `versionCode`, `versionName`, `apkUrl`, `size`, `sha256`, `news`.
-
-Paketname und Signaturschlüssel einer App bleiben immer gleich, sonst gehen Updates und Spielstände verloren.
+Schritt für Schritt in [ANLEITUNG.md](ANLEITUNG.md).
 
 ## Felder in app.json
 | Feld | Bedeutung |
@@ -26,4 +23,4 @@ Paketname und Signaturschlüssel einer App bleiben immer gleich, sonst gehen Upd
 | `variant` | freiwillig, zum Beispiel `-lite`: Updates nur, wenn der installierte `versionName` so endet |
 | `description` | Beschreibung auf der Produktseite |
 
-Ohne `apkUrl`, `size`, `sha256` und `certSha256` zeigt Dock die App als „Bald“ an. Stimmt eine Angabe nicht mit der APK überein, installiert Dock sie nicht.
+Ohne `apkUrl`, `size`, `sha256` und `certSha256` zeigt Aurora die App als „Bald“ an. Stimmt eine Angabe nicht mit der APK überein, installiert Aurora sie nicht.
