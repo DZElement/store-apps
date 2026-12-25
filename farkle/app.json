@@ -2,18 +2,20 @@
   "name": "Farkle",
   "kind": "Würfelspiel",
   "packageName": "de.farkle.schweinerennen",
-  "versionCode": 13,
-  "versionName": "2.5",
+  "versionCode": 14,
+  "versionName": "2.6",
   "minSdk": 26,
   "certSha256": "a4d0d39d01c9b45584551958a65af15361503830e2f84348e0e0f32c93b3f8b8",
   "icon": "icon.png",
   "image": "bild.jpg",
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/farkle/farkle-13.apk",
-  "size": 435877,
-  "sha256": "ce3c9d89547ae1b649ee2c3ed54b68c7deb3bb469a704486c400a0909e514506",
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/farkle/farkle-14.apk",
+  "size": 436821,
+  "sha256": "af9f3a372e6f51a36d8c2e51887365ef8d57c2788f4457c8e0beffe7facb65c3",
   "news": [
-    "Katzen-Modus: Auf Wunsch rennen Katzen statt Schweine, mit eigenem Design. Einschalten unter Optionen, Aussehen",
-    "WLAN-Spiel: Mehrere Handys im selben WLAN spielen gemeinsam eine Partie"
+    "WLAN-Spiel: Wer die Partie öffnet, kann die Tipps für alle festlegen, auch mitten im Spiel",
+    "Gleich aussehende Tiere bekommen im WLAN-Spiel verschiedene Farben",
+    "Die Tatzen auf dem Katzen-Teppich werden nicht mehr abgeschnitten",
+    "Für das WLAN-Spiel brauchen alle Handys Version 2.6"
   ],
   "description": "Würfeln, zittern, sichern: Farkle im Mittelalter, bei dem jeder Punkt dein Schwein näher ans Ziel bringt. Wer verliert, landet am Spieß.\n\nSpiele allein gegen freche Computergegner, zusammen an einem Handy oder mit mehreren Handys im selben WLAN. Du nimmst animierte Würfel oder echte am Tisch, dann zählt die App die Punkte. Dazu gibt es eine Kampagne mit 50 Leveln und fünf Bossen, Turniere und jeden Tag einen Tageswurf.\n\nRegeln, Zielpunkte und gezinkte Würfel stellst du ein, wie du magst. Dein Schwein bekommt Farben, Muster, Hüte und Rüstungen. Und im Katzen-Modus rennen Katzen statt Schweine. Keine Werbung, keine Anmeldung.",
   "screenshots": [
