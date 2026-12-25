@@ -1,0 +1,11 @@
+{
+  "name": "Farkle",
+  "kind": "Würfelspiel",
+  "packageName": "de.farkle.schweinerennen",
+  "versionCode": 11,
+  "versionName": "2.3.1",
+  "minSdk": 26,
+  "certSha256": "a4d0d39d01c9b45584551958a65af15361503830e2f84348e0e0f32c93b3f8b8",
+  "icon": "icon.png",
+  "image": "bild.jpg"
+}

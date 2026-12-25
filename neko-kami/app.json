@@ -1,0 +1,10 @@
+{
+  "name": "Neko & Kami",
+  "kind": "Snake",
+  "packageName": "app.nekokami.snakes",
+  "versionCode": 1,
+  "versionName": "1.0",
+  "minSdk": 26,
+  "icon": "icon.png",
+  "image": "bild.jpg"
+}

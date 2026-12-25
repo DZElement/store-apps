@@ -1,0 +1,17 @@
+{
+  "name": "First Jump",
+  "kind": "Weltraumspiel",
+  "packageName": "de.dzelement.firstjump",
+  "versionCode": 43,
+  "versionName": "0.3.43",
+  "minSdk": 29,
+  "apkUrl": "https://github.com/DZElement/first-jump/releases/download/v0.3.43/FirstJump-0.3.43.apk",
+  "size": 65125578,
+  "sha256": "28e2b8bce5c4500bff4a13ee5317d24ddac13e30b2a350bc473cc5be6769efa7",
+  "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
+  "news": [
+    "Esc öffnet das Menü, und mit E oder H kommt man von jedem Platz wieder herunter"
+  ],
+  "icon": "icon.png",
+  "image": "bild.jpg"
+}
