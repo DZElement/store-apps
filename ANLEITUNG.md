@@ -68,5 +68,8 @@ Auf einem echten Handy getestet: ja / nein
 
 Schlüssel und Passwörter gehören nie in diese Übergabe.
 
+## Nur für Aurora selbst
+`dock/aurora.apk` ist immer eine Kopie der neuesten Version. Darauf zeigt der feste Download-Link für neue Nutzer. Überschreib sie bei jeder Version im selben Commit. `apkUrl` zeigt weiter auf `dock-<versionCode>.apk`.
+
 ## Eine neue App
 Lass sie über den Store-Chat aufnehmen. Er braucht dazu den Block oben, ein quadratisches Symbol (PNG, etwa 256 Pixel) und ein Bild aus der App.
