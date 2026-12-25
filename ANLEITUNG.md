@@ -69,6 +69,24 @@ Auf einem echten Handy getestet: ja / nein
 
 Schlüssel und Passwörter gehören nie in diese Übergabe.
 
+## Private Apps
+Manche Apps sind nur für den Besitzer. Sie liegen verschlüsselt im Ordner `privat`, lesen kann sie nur sein Handy. Hat er gesagt, dass eine App privat ist, gelten die Schritte 1 und 2 oben **nicht**:
+
+- **Schreib in diesem Repo nirgends, welche App es ist**: nicht in Dateien, Ordnern, `apps.json`, Commit-Texten oder Branch-Namen. Leg die APK, `app.json` und Bilder nie unverschlüsselt hier ab, auch nicht kurz. Der Verlauf bleibt öffentlich.
+- Prüf die APK wie in Schritt 1. Paketname und Zertifikat müssen zur vorigen Version passen.
+- Leg im **privaten Repo der App** einen Ordner an, zum Beispiel `aurora/`, mit der APK, `app.json` und Symbol. Pflicht in `app.json`: `name`, `packageName`, `versionCode`, `versionName`, `minSdk`, `certSha256`. Dazu möglich: `kind`, `description`, `news`, `icon`, `image`, `screenshots`. Größe, Prüfsumme und Adresse trägt das Werkzeug ein.
+- Klon dieses Repo daneben und ruf dort auf:
+
+```sh
+pip install cryptography pillow
+python3 privat/einstellen.py /pfad/zum/ordner
+git add -A privat && git commit -m "Privater Bereich aktualisiert"
+```
+
+- Beim ersten Mal entsteht im Ordner der App `aurora-kennung.txt`. Check sie im privaten Repo der App ein. Fehlt sie beim nächsten Mal, erscheint die App doppelt.
+- Entfernen: `python3 privat/einstellen.py --weg KENNUNG`
+- `privat/handys.json` enthält die öffentlichen Codes der Handys, die mitlesen dürfen. Trag dort nur einen Code ein, den der Besitzer dir selbst gegeben hat. Nach einer Änderung müssen alle privaten Apps neu eingestellt werden.
+
 ## Nur für Aurora selbst
 `dock/aurora.apk` ist immer eine Kopie der neuesten Version. Darauf zeigt der feste Download-Link für neue Nutzer. Überschreib sie bei jeder Version im selben Commit. `apkUrl` zeigt weiter auf `dock-<versionCode>.apk`.
 

@@ -2,17 +2,16 @@
   "name": "Aurora",
   "kind": "App-Store",
   "packageName": "de.dzelement.dock",
-  "versionCode": 8,
-  "versionName": "0.8",
+  "versionCode": 9,
+  "versionName": "0.9",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-8.apk",
-  "size": 766923,
-  "sha256": "c0bb3b52f115dd7d523e6a1bcf96d76f71b5776795dcb6f3566a9800ec4ae5b1",
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-9.apk",
+  "size": 783275,
+  "sha256": "32672e2ef415eb863389d63ab42687d573c862744b78158cd8caf7c922ee43d1",
   "certSha256": "e270aa8d09914c8815df7433683c50a75e6759295d5df9e0e47cfb2dbc601524",
   "news": [
-    "Neuer Knopf „Alle aktualisieren“: holt alle Updates nacheinander",
-    "Neues Polarlicht-Bild oben, das wie ein Foto aussieht",
-    "Ab Android 12 fragt das Handy bei vielen Updates nicht mehr einzeln nach"
+    "Mit Tastatur bedient liegt kein grauer Schleier mehr über Aurora",
+    "Kleine Verbesserungen im Hintergrund"
   ],
   "icon": "icon.png"
 }
