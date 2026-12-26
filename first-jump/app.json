@@ -2,16 +2,16 @@
   "name": "First Jump",
   "kind": "Weltraumspiel",
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 64,
-  "versionName": "0.3.64",
+  "versionCode": 65,
+  "versionName": "0.3.65",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-64/first-jump-64.apk",
-  "size": 76458921,
-  "sha256": "53dcb21d0d2dec8cb03e0d13ec0dceb65eafd0f6ca69ee01de1d792133fa374c",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-65/first-jump-65.apk",
+  "size": 76459397,
+  "sha256": "f93701a65cad83ad2932791466fb0eea43eed99ac12fe778944bf570bcda503b",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Kein Freeze mehr, wenn du aus dem Cockpit kommst",
-    "Crew, Katzen und deine Kabine sind schon nach dem Ladebildschirm fertig"
+    "Kein lautes Pfeifen mehr, wenn der Düsenball im Knoten in einer Ecke klemmt",
+    "Türen und Luken flattern nicht mehr, wenn du genau an ihrem Rand schwebst"
   ],
   "icon": "icon.png",
   "image": "bild.jpg",
