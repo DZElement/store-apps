@@ -65,7 +65,7 @@ Schieb den Branch erst hoch, wenn der Besitzer die Version freigegeben hat: Er i
 1. Lade `https://github.com/DZElement/store-apps/releases/download/first-jump-63/first-jump-63.apk` ohne Anmeldung und vergleich die Prüfsumme.
 2. Ändere danach `app.json` auf `main`, mit dieser Adresse als `apkUrl`.
 
-Kommt kein Release, steht der Grund unter „Actions“ im Lauf „Große APK“. Lösch den Branch dann selbst und fang neu an.
+Kommt kein Release, steht der Grund unter „Actions“ im Lauf „Große APK“. Der Branch ist auch dann wieder weg, du kannst also neu anfangen.
 
 ## Falls das Schreiben nicht klappt
 Meist ist `DZElement/store-apps` in deinem Projekt noch nicht als Repo hinzugefügt. Bitte den Besitzer, das in den Projekteinstellungen nachzuholen. Geht es trotzdem nicht, übergib die Version:

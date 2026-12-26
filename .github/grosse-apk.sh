@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Läuft in grosse-apk.yml: prüft die APK des Branches und legt sie als Release ab.
 set -euo pipefail
+trap 'git push origin --delete "$BRANCH"' EXIT # auch nach einem Fehler, denn Chats dürfen keine Branches löschen
 fehler() { echo "::error::$1"; exit 1; }
 name="${BRANCH#apk/}"
 [[ "$name" =~ ^([a-z0-9-]{1,40})-([0-9]{1,9})$ ]] || fehler "Der Branch muss apk/<ordner>-<versionCode> heißen."
@@ -15,4 +16,3 @@ zert=$("${tools}apksigner" verify --print-certs "$apk" | sed -n 's/^.*certificat
 [ "$zert" = "$(jq -r .certSha256 "$id/app.json")" ] || fehler "Die APK ist anders signiert als bisher."
 gh release view "$name" > /dev/null 2>&1 && fehler "Das Release $name gibt es schon. Nimm einen höheren versionCode."
 gh release create "$name" "$apk" --target main --latest=false --title "$(jq -r .name "$id/app.json") $code" --notes "Kommt über Aurora aufs Handy."
-git push origin --delete "$BRANCH"
