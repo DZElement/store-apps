@@ -2,16 +2,16 @@
   "name": "First Jump",
   "kind": "Weltraumspiel",
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 65,
-  "versionName": "0.3.65",
+  "versionCode": 66,
+  "versionName": "0.3.66",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-65/first-jump-65.apk",
-  "size": 76459397,
-  "sha256": "f93701a65cad83ad2932791466fb0eea43eed99ac12fe778944bf570bcda503b",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-66/first-jump-66.apk",
+  "size": 76461525,
+  "sha256": "e6c8d7ab25aeedced9bd263f66509c61d8afb98c94894af0cd7d4b4ee0ce13f2",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Kein lautes Pfeifen mehr, wenn der Düsenball im Knoten in einer Ecke klemmt",
-    "Türen und Luken flattern nicht mehr, wenn du genau an ihrem Rand schwebst"
+    "„Licht aus“ an jeder Konsole: für den Raum, den Zentralteil oder das ganze Schiff",
+    "Lichtmenü im Cockpit: Seite „Licht“ auf jedem Monitor, mit Farben nur fürs Cockpit oder überall"
   ],
   "icon": "icon.png",
   "image": "bild.jpg",
