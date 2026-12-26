@@ -16,7 +16,7 @@ Jedes Projekt trägt seine neue Version selbst ein. Du darfst dafür direkt auf 
 |---|---|---|---|
 | `farkle` | `de.farkle.schweinerennen` | `a4d0d39d01c9b45584551958a65af15361503830e2f84348e0e0f32c93b3f8b8` | In `news` nichts über eine eigene Update-Suche schreiben |
 | `durak` | `de.dzelement.durak` | `e6661a74636a942642b9adaaa8951f796a2c337d84afa75f41c18397a3e3f53f` | |
-| `first-jump` | `de.dzelement.firstjump` | `f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b` | Groß: Die APK liegt als Release im Repo `first-jump`, hier ändert sich nur `app.json` |
+| `first-jump` | `de.dzelement.firstjump` | `f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b` | Groß, siehe „Große APKs“ |
 | `neko-kami` | `app.nekokami.snakes` | `3fbeb88b6499d6656a7d21eb94a42d44f9af65c5c5545b0377e0d0afdb72deb5` | |
 | `miautokorrekt` | `de.dzelement.miautokorrekt` | `a556f8c3ca5a60dd22fb336d35b601f09230f35f99c094bc6893b6ae125da5e3` | Die volle Version, unter dem Namen der früheren Lite-Version. Nie `de.dzelement.korrektur` nehmen, der Name ist bei Google nicht registriert. Kein API-Schlüssel in der APK |
 
@@ -31,7 +31,7 @@ Passt der Paketname oder das Zertifikat nicht zur Tabelle, stell die Version nic
 
 ## Schritt 2: Eintragen
 1. Hol den neuesten Stand von `main`.
-2. Leg die APK als `<ordner>/<ordner>-<versionCode>.apk` ab und entferne die vorige APK. Ab etwa 10 MB gehört sie stattdessen an ein GitHub-Release. Das Release muss fertig sein, bevor du `app.json` änderst.
+2. Leg die APK als `<ordner>/<ordner>-<versionCode>.apk` ab und entferne die vorige APK. Ab etwa 10 MB gilt stattdessen „Große APKs“ weiter unten.
 3. Ändere in `<ordner>/app.json` diese Felder und lass alle anderen stehen:
 
 ```json
@@ -48,6 +48,24 @@ Passt der Paketname oder das Zertifikat nicht zur Tabelle, stell die Version nic
 5. Aurora zeigt die neue Version innerhalb einer Minute, sobald sie auf `main` liegt. Lade die APK ohne Anmeldung von `apkUrl` und vergleich die Prüfsumme. Gib jeder APK einen neuen Dateinamen, denn unter einem alten liefert GitHub bis zu 5 Minuten lang die vorige Datei.
 
 `apkUrl` muss mit `https://github.com/DZElement/` oder `https://raw.githubusercontent.com/DZElement/store-apps/main/` beginnen und ohne Anmeldung abrufbar sein. Alles andere lehnt Aurora ab. Was die übrigen Felder bedeuten, steht im [README](README.md).
+
+## Große APKs
+Ab etwa 10 MB liegt die APK an einem Release dieses Repos, sonst wird es mit jeder Version größer. Chats dürfen keine Releases anlegen, das macht GitHub für dich. Beispiel für `first-jump`, versionCode 63:
+
+```sh
+git fetch origin main && git checkout -B apk/first-jump-63 origin/main
+cp /pfad/zur/fertigen.apk first-jump-63.apk
+git add first-jump-63.apk && git commit -m "First Jump 63"
+git push origin apk/first-jump-63
+git checkout main
+```
+
+Schieb den Branch erst hoch, wenn der Besitzer die Version freigegeben hat: Er ist öffentlich. GitHub prüft Paketname, Version und Signatur, legt das Release an und löscht den Branch. Das dauert etwa eine Minute. Dann:
+
+1. Lade `https://github.com/DZElement/store-apps/releases/download/first-jump-63/first-jump-63.apk` ohne Anmeldung und vergleich die Prüfsumme.
+2. Ändere danach `app.json` auf `main`, mit dieser Adresse als `apkUrl`.
+
+Kommt kein Release, steht der Grund unter „Actions“ im Lauf „Große APK“. Der Branch ist auch dann wieder weg, du kannst also neu anfangen.
 
 ## Falls das Schreiben nicht klappt
 Meist ist `DZElement/store-apps` in deinem Projekt noch nicht als Repo hinzugefügt. Bitte den Besitzer, das in den Projekteinstellungen nachzuholen. Geht es trotzdem nicht, übergib die Version:

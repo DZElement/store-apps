@@ -1,0 +1,22 @@
+# Legt eine große APK als Release ab. Claude-Chats dürfen selbst keine Releases anlegen, deshalb übernimmt das GitHub.
+# Ablauf: Ein Chat schiebt den Branch apk/<ordner>-<versionCode> hoch, darin <ordner>-<versionCode>.apk im Hauptordner.
+# Danach liegt sie unter releases/download/<ordner>-<versionCode>/<ordner>-<versionCode>.apk, und der Branch ist wieder weg.
+# In Aurora erscheint die Version erst, wenn app.json auf main geändert ist. Kostet nichts, weil dieses Repo öffentlich ist.
+name: Große APK
+on:
+  push:
+    branches: ['apk/**']
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.event.deleted == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prüfen und ablegen
+        env:
+          GH_TOKEN: '${{ github.token }}'
+          BRANCH: '${{ github.ref_name }}'
+        run: bash .github/grosse-apk.sh
