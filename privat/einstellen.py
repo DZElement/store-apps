@@ -1,19 +1,24 @@
 #!/usr/bin/env python3
 """Stellt eine App in den privaten Bereich von Aurora. Anleitung: ANLEITUNG.md, "Private Apps".
 
-    python3 privat/einstellen.py ORDNER            einstellen oder aktualisieren
-    python3 privat/einstellen.py --weg KENNUNG     entfernen
+    python3 privat/einstellen.py ORDNER --hoch         prüfen, verschlüsseln und veröffentlichen
+    python3 privat/einstellen.py ORDNER                dasselbe ohne Veröffentlichen
+    python3 privat/einstellen.py --weg KENNUNG --hoch  App entfernen
 
-ORDNER liegt außerhalb dieses Repos und enthält app.json, genau eine .apk und die in app.json genannten Bilder.
-Braucht: pip install cryptography pillow
+ORDNER liegt im privaten Repo der App, nie in diesem, und enthält app.json und die dort genannten Bilder. Das Feld "apk"
+nennt die APK, vom Ordner aus gesehen. Fehlt es, muss genau eine .apk im Ordner liegen. Paketname, Version und
+Mindest-Android liest das Werkzeug aus der APK und trägt sie in app.json ein.
+Braucht: pip install cryptography pillow pyaxmlparser
 """
-import base64, hashlib, io, json, os, re, secrets, sys
+import base64, hashlib, io, json, logging, re, secrets, subprocess, sys, time
+import urllib.request
 from pathlib import Path
 
 from cryptography.hazmat.primitives.asymmetric import ec
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 from cryptography.hazmat.primitives.serialization import Encoding, PublicFormat
 from PIL import Image
+from pyaxmlparser import APK
 
 HIER = Path(__file__).resolve().parent
 QUELLE = "https://raw.githubusercontent.com/DZElement/store-apps/main/privat/"
@@ -58,7 +63,51 @@ def index(aendern):
     datei.write_text(json.dumps({"apps": sorted(ids)}) + "\n")
 
 
+def git(*was, pruefe=True):
+    return subprocess.run(["git", "-C", str(HIER.parent), *was], check=pruefe, capture_output=True, text=True)
+
+
+def auf_stand():
+    """Vor dem Veröffentlichen: nichts Fremdes mitnehmen und auf dem neuesten Stand anfangen."""
+    if git("status", "--porcelain").stdout.strip():
+        sys.exit("In store-apps liegen noch andere Änderungen. Räum sie erst auf.")
+    if git("rev-parse", "--abbrev-ref", "HEAD").stdout.strip() != "main":
+        sys.exit("store-apps steht nicht auf dem Branch main.")
+    git("pull", "--ff-only", "origin", "main")
+
+
+def hoch(kennung):
+    """Commit mit neutralem Text, damit der öffentliche Verlauf nichts verrät."""
+    git("add", "-A", "privat")
+    if not git("status", "--porcelain").stdout.strip():
+        return print("Es gab nichts zu ändern.")
+    git("-c", "user.name=Claude", "-c", "user.email=noreply@anthropic.com", "commit", "-m", "Privater Bereich aktualisiert")
+    for versuch in range(4):
+        if git("push", "origin", "main", pruefe=False).returncode == 0:
+            break
+        time.sleep(3)
+        git("fetch", "origin", "main")
+        if git("rebase", "origin/main", pruefe=False).returncode:
+            git("rebase", "--abort", pruefe=False)
+            git("reset", "--hard", "origin/main")
+            sys.exit("Gleichzeitig hat ein anderer Chat etwas Privates geändert. Ruf das Werkzeug noch einmal auf.")
+    else:
+        sys.exit("Der Push klappt nicht. Fehlt diesem Projekt der Zugriff auf DZElement/store-apps?")
+    stand = git("rev-parse", "HEAD").stdout.strip()
+    for name in [f"{kennung}.bin", *[p.name for p in HIER.glob(kennung + "-*.bin")]]:
+        if not (HIER / name).exists():
+            continue
+        with urllib.request.urlopen(QUELLE.replace("/main/", f"/{stand}/") + name) as antwort:
+            if antwort.read() != (HIER / name).read_bytes():
+                sys.exit("Öffentlich liegt etwas anderes als hier. Prüf den letzten Commit.")
+    print("Veröffentlicht. Aurora zeigt es innerhalb einer Minute an, wenn der Bereich offen ist.")
+
+
 def main():
+    veroeffentlichen = "--hoch" in sys.argv
+    if veroeffentlichen:
+        sys.argv.remove("--hoch")
+        auf_stand()
     if len(sys.argv) == 3 and sys.argv[1] == "--weg":
         kennung = sys.argv[2]
         if not re.fullmatch("[0-9a-f]{16}", kennung):
@@ -66,8 +115,9 @@ def main():
         for alt in HIER.glob(kennung + "*.bin"):
             alt.unlink()
         index(lambda ids: ids.discard(kennung))
-        return print("Entfernt. Jetzt committen und pushen.")
-    if len(sys.argv) != 2:
+        print("Entfernt.")
+        return hoch(kennung) if veroeffentlichen else None
+    if len(sys.argv) != 2 or sys.argv[1].startswith("--"):
         sys.exit(__doc__)
     ordner = Path(sys.argv[1]).resolve()
     if HIER.parent in [ordner, *ordner.parents]:
@@ -77,16 +127,28 @@ def main():
         sys.exit("In privat/handys.json steht ein beschädigter Code. Ein Code hat 87 Zeichen.")
     if not codes:
         sys.exit("In privat/handys.json steht noch kein Code. Der Besitzer bekommt ihn in Aurora im privaten Bereich.")
-    apks = list(ordner.glob("*.apk"))
-    if len(apks) != 1:
-        sys.exit("Im Ordner muss genau eine .apk liegen.")
+    a = json.loads((ordner / "app.json").read_text())
+    apks = [ordner / a["apk"]] if a.get("apk") else list(ordner.glob("*.apk"))
+    if len(apks) != 1 or not apks[0].is_file():
+        sys.exit("APK nicht gefunden. Nenn sie in app.json im Feld apk oder leg genau eine .apk in den Ordner.")
     apk = apks[0].read_bytes()
     if len(apk) > 95 * 10**6:
         sys.exit("Die APK ist zu groß für dieses Repo (höchstens 95 MB). Frag im Store-Chat.")
-    a = json.loads((ordner / "app.json").read_text())
-    fehlt = [f for f in ("name", "packageName", "versionCode", "versionName", "minSdk", "certSha256") if not a.get(f)]
-    if fehlt:
-        sys.exit("In app.json fehlt: " + ", ".join(fehlt))
+    if not a.get("name"):
+        sys.exit("In app.json fehlt der Name.")
+    logging.disable(logging.CRITICAL)
+    drin = APK(str(apks[0]))
+    zert = [hashlib.sha256(z).hexdigest() for z in drin.get_certificates_der_v3() or drin.get_certificates_der_v2()]
+    if len(zert) != 1:
+        sys.exit("Die APK ist nicht signiert. Unsignierte Apps lassen sich nicht installieren.")
+    if a.get("packageName", drin.package) != drin.package or a.get("certSha256", zert[0]).lower() != zert[0]:
+        sys.exit("Paketname oder Zertifikat sind anders als bisher. Android würde das Update ablehnen. Hör auf und frag den Besitzer.")
+    if int(drin.version_code) < int(a.get("versionCode", 0)):
+        sys.exit("Der versionCode ist kleiner als bei der vorigen Version.")
+    a.update(packageName=drin.package, certSha256=zert[0], versionCode=int(drin.version_code), versionName=drin.version_name,
+             minSdk=int(drin.get_min_sdk_version() or 1))
+    (ordner / "app.json").write_text(json.dumps(a, ensure_ascii=False, indent=2) + "\n")
+    a.pop("apk", None)
 
     merker = ordner / "aurora-kennung.txt"
     kennung = merker.read_text().strip() if merker.exists() else secrets.token_hex(8)
@@ -107,8 +169,9 @@ def main():
     (HIER / f"{kennung}.bin").write_bytes(app_zu)
     index(lambda ids: ids.add(kennung))
     merker.write_text(kennung + "\n")
-    print(f"Fertig. Kennung {kennung} steht in {merker}, heb die Datei im privaten Repo der App auf.")
-    print("Commit-Text ohne Namen der App, zum Beispiel: Privater Bereich aktualisiert")
+    print(f"Version {a['versionName']} verschlüsselt. Check {ordner.name}/ im privaten Repo der App ein, auch aurora-kennung.txt.")
+    if veroeffentlichen:
+        hoch(kennung)
 
 
 if __name__ == "__main__":
