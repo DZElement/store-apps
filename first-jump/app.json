@@ -2,15 +2,16 @@
   "name": "First Jump",
   "kind": "Weltraumspiel",
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 63,
-  "versionName": "0.3.63",
+  "versionCode": 64,
+  "versionName": "0.3.64",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-63/first-jump-63.apk",
-  "size": 76457425,
-  "sha256": "9fd91dd95f56a5989bd181e57a358a6b9dd496d4004864cddcae28b55df56b74",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-64/first-jump-64.apk",
+  "size": 76458921,
+  "sha256": "53dcb21d0d2dec8cb03e0d13ec0dceb65eafd0f6ca69ee01de1d792133fa374c",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Updates kommen jetzt über Aurora: Der Knopf im Hauptmenü öffnet gleich die richtige Seite"
+    "Kein Freeze mehr, wenn du aus dem Cockpit kommst",
+    "Crew, Katzen und deine Kabine sind schon nach dem Ladebildschirm fertig"
   ],
   "icon": "icon.png",
   "image": "bild.jpg",
