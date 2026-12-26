@@ -2,16 +2,15 @@
   "name": "Aurora",
   "kind": "App-Store",
   "packageName": "de.dzelement.dock",
-  "versionCode": 10,
-  "versionName": "0.10",
+  "versionCode": 11,
+  "versionName": "0.11",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-10.apk",
-  "size": 785303,
-  "sha256": "f6cf83bfaaaadff00d94ec67b992ddb792808116b288afbf6bc98b631c49051e",
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-11.apk",
+  "size": 785439,
+  "sha256": "5ebe18796af2f5d2b9bc7e0e8ed4744ce6510dce62482915cbe120e826798d86",
   "certSha256": "e270aa8d09914c8815df7433683c50a75e6759295d5df9e0e47cfb2dbc601524",
   "news": [
-    "Neue Versionen erscheinen sofort, nicht erst nach ein paar Minuten",
-    "Aurora sieht von allein nach Neuem, solange es offen ist und wenn du zurückkommst"
+    "Ein Update für Aurora selbst steht jetzt ganz oben"
   ],
   "icon": "icon.png"
 }
