@@ -2,17 +2,15 @@
   "name": "First Jump",
   "kind": "Weltraumspiel",
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 62,
-  "versionName": "0.3.62",
+  "versionCode": 63,
+  "versionName": "0.3.63",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/first-jump/releases/download/v0.3.62/FirstJump-0.3.62.apk",
-  "size": 76463609,
-  "sha256": "3d2ba0c40caf1af1e261a0c69af9f9708c71b2d1d273acd01d6dfdad887bd4eb",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-63/first-jump-63.apk",
+  "size": 76457425,
+  "sha256": "9fd91dd95f56a5989bd181e57a358a6b9dd496d4004864cddcae28b55df56b74",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Dein getaufter Schiffsname steht jetzt überall: in allen Texten, im Logbuch, auf Bildschirmen, Schildern und Plakaten",
-    "Umtaufen geht jederzeit in der Schleuse, alles ändert sich mit",
-    "Seit 0.3.61: an der Staffelei selbst malen"
+    "Updates kommen jetzt über Aurora: Der Knopf im Hauptmenü öffnet gleich die richtige Seite"
   ],
   "icon": "icon.png",
   "image": "bild.jpg",
