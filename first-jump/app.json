@@ -2,16 +2,16 @@
   "name": "First Jump",
   "kind": "Weltraumspiel",
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 69,
-  "versionName": "0.3.69",
+  "versionCode": 70,
+  "versionName": "0.3.70",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-69/first-jump-69.apk",
-  "size": 76469202,
-  "sha256": "13a0132f037a4e7215942b99114f93c1cd86d111a1391a1087bce0c8bc58cb50",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-70/first-jump-70.apk",
+  "size": 76469302,
+  "sha256": "f0ce96e5d3300f9dd6fdc60409e674e4e36d8e5eda10845e8dcee76feebedd9a",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Dösen ist keine Taste mehr auf dem Cockpit-Monitor",
-    "Dafür sitzt vorn am Pilotensitz ein Griff: Schau nach unten und tippe ihn unterwegs an"
+    "Kein Dauerrauschen mehr in der Umlaufbahn, etwa bei Barnards Stern",
+    "Die Steuerdüsen klingen leiser"
   ],
   "icon": "icon.png",
   "image": "bild.jpg",
