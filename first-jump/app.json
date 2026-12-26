@@ -2,16 +2,16 @@
   "name": "First Jump",
   "kind": "Weltraumspiel",
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 70,
-  "versionName": "0.3.70",
+  "versionCode": 71,
+  "versionName": "0.3.71",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-70/first-jump-70.apk",
-  "size": 76469302,
-  "sha256": "f0ce96e5d3300f9dd6fdc60409e674e4e36d8e5eda10845e8dcee76feebedd9a",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-71/first-jump-71.apk",
+  "size": 76482505,
+  "sha256": "177fc3c654f06071177eee94963637a57de6b7d72dfa01a4917c967342a1189f",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Kein Dauerrauschen mehr in der Umlaufbahn, etwa bei Barnards Stern",
-    "Die Steuerdüsen klingen leiser"
+    "Entwirf dein eigenes Logo: am Zeichenbrett hinten links in der Werkstatt, mit Vorlagen, Formen und Stift",
+    "Das Logo klebt am Rumpf und weht auf deiner Flagge, auf Gipfeln und als Deko an der Wand"
   ],
   "icon": "icon.png",
   "image": "bild.jpg",
