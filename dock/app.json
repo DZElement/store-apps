@@ -2,16 +2,16 @@
   "name": "Aurora",
   "kind": "App-Store",
   "packageName": "de.dzelement.dock",
-  "versionCode": 9,
-  "versionName": "0.9",
+  "versionCode": 10,
+  "versionName": "0.10",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-9.apk",
-  "size": 783275,
-  "sha256": "32672e2ef415eb863389d63ab42687d573c862744b78158cd8caf7c922ee43d1",
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-10.apk",
+  "size": 785303,
+  "sha256": "f6cf83bfaaaadff00d94ec67b992ddb792808116b288afbf6bc98b631c49051e",
   "certSha256": "e270aa8d09914c8815df7433683c50a75e6759295d5df9e0e47cfb2dbc601524",
   "news": [
-    "Mit Tastatur bedient liegt kein grauer Schleier mehr über Aurora",
-    "Kleine Verbesserungen im Hintergrund"
+    "Neue Versionen erscheinen sofort, nicht erst nach ein paar Minuten",
+    "Aurora sieht von allein nach Neuem, solange es offen ist und wenn du zurückkommst"
   ],
   "icon": "icon.png"
 }

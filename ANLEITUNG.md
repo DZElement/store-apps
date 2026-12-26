@@ -45,7 +45,7 @@ Passt der Paketname oder das Zertifikat nicht zur Tabelle, stell die Version nic
 ```
 
 4. APK und `app.json` kommen in **denselben Commit** auf `main`.
-5. Warte bis zu 5 Minuten, lade die APK ohne Anmeldung von `apkUrl` und vergleich die Prüfsumme.
+5. Aurora zeigt die neue Version innerhalb einer Minute, sobald sie auf `main` liegt. Lade die APK ohne Anmeldung von `apkUrl` und vergleich die Prüfsumme. Gib jeder APK einen neuen Dateinamen, denn unter einem alten liefert GitHub bis zu 5 Minuten lang die vorige Datei.
 
 `apkUrl` muss mit `https://github.com/DZElement/` oder `https://raw.githubusercontent.com/DZElement/store-apps/main/` beginnen und ohne Anmeldung abrufbar sein. Alles andere lehnt Aurora ab. Was die übrigen Felder bedeuten, steht im [README](README.md).
 
