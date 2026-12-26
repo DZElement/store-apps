@@ -2,16 +2,16 @@
   "name": "First Jump",
   "kind": "Weltraumspiel",
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 71,
-  "versionName": "0.3.71",
+  "versionCode": 72,
+  "versionName": "0.3.72",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-71/first-jump-71.apk",
-  "size": 76482505,
-  "sha256": "177fc3c654f06071177eee94963637a57de6b7d72dfa01a4917c967342a1189f",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-72/first-jump-72.apk",
+  "size": 76482973,
+  "sha256": "9dc54ee8710f8e61c6068d3ae2f3444aa5d188e63b0dcd723f97bb3c17d69606",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Entwirf dein eigenes Logo: am Zeichenbrett hinten links in der Werkstatt, mit Vorlagen, Formen und Stift",
-    "Das Logo klebt am Rumpf und weht auf deiner Flagge, auf Gipfeln und als Deko an der Wand"
+    "Der Wassertank im Lager steht jetzt an der Wand, mit Sichtfenster und richtig angeschlossenen Rohren",
+    "Mehr Platz vor dem Aufzug im Lager"
   ],
   "icon": "icon.png",
   "image": "bild.jpg",
