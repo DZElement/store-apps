@@ -425,6 +425,16 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 43,
+   "versionName": "1.1.43",
+   "date": "2026-12-27",
+   "news": [
+    "100 verschiedene Katzen statt 17, jede mit eigenem Outfit",
+    "Alle 100 gefangenen Fehler kommt eine neue Katze, immer im gleichen Abstand",
+    "Die Rangliste öffnet gleich bei deiner aktuellen Katze"
+   ]
+  },
+  {
    "versionCode": 42,
    "versionName": "1.1.42",
    "date": "2026-12-27",
