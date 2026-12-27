@@ -427,6 +427,15 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 44,
+   "versionName": "1.1.44",
+   "date": "2026-12-27",
+   "news": [
+    "Such dir deine Katze selbst aus: alle, die du schon frei hast, sind wählbar",
+    "Wenn du nichts aussuchst, wechselt sie wie bisher mit dem Rang"
+   ]
+  },
+  {
    "versionCode": 43,
    "versionName": "1.1.43",
    "date": "2026-12-27",
