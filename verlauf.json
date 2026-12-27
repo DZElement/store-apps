@@ -504,6 +504,16 @@
  ],
  "dock": [
   {
+   "versionCode": 12,
+   "versionName": "0.12",
+   "date": "2026-12-27",
+   "news": [
+    "Fehler oder Wunsch melden: Der Knopf steht jetzt bei jeder App, App-Version und Handymodell sind schon eingetragen",
+    "Frühere Neuigkeiten: Auf jeder App-Seite kannst du nachlesen, was in älteren Versionen neu war",
+    "Aufgeräumt: Benachrichtigungen und Suche liegen jetzt oben rechts hinter dem Zahnrad"
+   ]
+  },
+  {
    "versionCode": 11,
    "versionName": "0.11",
    "date": "2026-12-26",
