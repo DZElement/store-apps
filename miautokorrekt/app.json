@@ -2,19 +2,20 @@
   "name": "Miautokorrekt",
   "kind": "Textkorrektur",
   "packageName": "de.dzelement.miautokorrekt",
-  "versionCode": 39,
-  "versionName": "1.1.39",
+  "versionCode": 42,
+  "versionName": "1.1.42",
   "minSdk": 29,
   "certSha256": "a556f8c3ca5a60dd22fb336d35b601f09230f35f99c094bc6893b6ae125da5e3",
   "icon": "icon.png",
   "image": "titel.jpg",
   "description": "Deine Schreibkatze: Miautokorrekt macht aus schnell getippten Nachrichten fehlerfreie Texte.\n\nMarkier irgendwo einen Text und tippe im Menü auf „Korrigieren“, oder kopier ihn und öffne die App. Auf Wunsch klingt er danach auch glatter, förmlicher, lockerer oder kürzer, oder er wird übersetzt. Was sich geändert hat, siehst du farbig. Dann setzt du den neuen Text mit einem Tipp ein.\n\nMit der Feld-Erkennung schwebt beim Schreiben eine Katze über der Tastatur: antippen, und der Text wird direkt im Feld korrigiert. Dafür braucht die App die Bedienungshilfe, die du selbst in den Einstellungen einschaltest.\n\nWichtig: Zum Korrigieren braucht die App einen eigenen Claude-API-Schlüssel und Internet. Den Schlüssel trägst du einmal in den Einstellungen ein. Jede Korrektur kostet einen kleinen Betrag, oft weniger als einen Cent. Dein Text wird dafür an Claude geschickt.",
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/miautokorrekt/miautokorrekt-39.apk",
-  "size": 2514028,
-  "sha256": "4066ead7c42b14c91d5f1e351ed4048c69d866d670d930e80ba6605f231a020b",
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/miautokorrekt/miautokorrekt-42.apk",
+  "size": 2533944,
+  "sha256": "fcf544de3f4a54c8687d0b3e44b67459209ed7456a2399bc8adfcfa9fd9e644b",
   "news": [
-    "Miautokorrekt gibt es jetzt auch für Windows 11",
-    "Abgleich mit dem PC: Wörterbuch, Stil, Werkzeuge, Einstellungen, Statistik und Verlauf bleiben auf beiden Geräten gleich. Einrichten unter ⚙"
+    "Einstellungen aufgeräumt: kurze Startseite statt langer Liste, jedes Thema hat eine eigene Seite",
+    "Einrichtung führt dich in Schritten 1, 2, 3",
+    "Abgleich mit dem PC ist Schritt für Schritt erklärt, auch für weitere Geräte"
   ],
   "screenshots": [
     "5-gross-glaetten.jpg",
