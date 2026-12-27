@@ -425,6 +425,16 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 42,
+   "versionName": "1.1.42",
+   "date": "2026-12-27",
+   "news": [
+    "Einstellungen aufgeräumt: kurze Startseite statt langer Liste, jedes Thema hat eine eigene Seite",
+    "Einrichtung führt dich in Schritten 1, 2, 3",
+    "Abgleich mit dem PC ist Schritt für Schritt erklärt, auch für weitere Geräte"
+   ]
+  },
+  {
    "versionCode": 39,
    "versionName": "1.1.39",
    "date": "2026-12-27",
