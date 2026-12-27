@@ -1,0 +1,596 @@
+{
+ "first-jump": [
+  {
+   "versionCode": 75,
+   "versionName": "0.3.75",
+   "date": "2026-12-26",
+   "news": [
+    "Schon beim Laden siehst du dein Schiff um die Erde kreisen"
+   ]
+  },
+  {
+   "versionCode": 74,
+   "versionName": "0.3.74",
+   "date": "2026-12-26",
+   "news": [
+    "Der Aufzug wartet kurz, bis der Ring dein Ziel bringt, dann fährt er gerade los",
+    "Auf der Karte in der Kabine siehst du, wie sich der Ring dreht",
+    "Solange die Kabine wartet, kannst du noch ein anderes Ziel antippen"
+   ]
+  },
+  {
+   "versionCode": 73,
+   "versionName": "0.3.73",
+   "date": "2026-12-26",
+   "news": [
+    "Keine unsichtbaren Wände mehr beim Fahren: Der Rover stößt nur an, wo wirklich ein Felsen steht, und hoppelt weich über kleine Steine",
+    "Der Klappstuhl hängt jetzt im Laderaum der Landefähre: mitnehmen und aufstellen, wo du willst"
+   ]
+  },
+  {
+   "versionCode": 72,
+   "versionName": "0.3.72",
+   "date": "2026-12-26",
+   "news": [
+    "Der Wassertank im Lager steht jetzt an der Wand, mit Sichtfenster und richtig angeschlossenen Rohren",
+    "Mehr Platz vor dem Aufzug im Lager"
+   ]
+  },
+  {
+   "versionCode": 71,
+   "versionName": "0.3.71",
+   "date": "2026-12-26",
+   "news": [
+    "Entwirf dein eigenes Logo: am Zeichenbrett hinten links in der Werkstatt, mit Vorlagen, Formen und Stift",
+    "Das Logo klebt am Rumpf und weht auf deiner Flagge, auf Gipfeln und als Deko an der Wand"
+   ]
+  },
+  {
+   "versionCode": 70,
+   "versionName": "0.3.70",
+   "date": "2026-12-26",
+   "news": [
+    "Kein Dauerrauschen mehr in der Umlaufbahn, etwa bei Barnards Stern",
+    "Die Steuerdüsen klingen leiser"
+   ]
+  },
+  {
+   "versionCode": 69,
+   "versionName": "0.3.69",
+   "date": "2026-12-26",
+   "news": [
+    "Dösen ist keine Taste mehr auf dem Cockpit-Monitor",
+    "Dafür sitzt vorn am Pilotensitz ein Griff: Schau nach unten und tippe ihn unterwegs an"
+   ]
+  },
+  {
+   "versionCode": 68,
+   "versionName": "0.3.68",
+   "date": "2026-12-26",
+   "news": [
+    "Der Aufzug fährt jetzt ruhig geradeaus, nichts wirbelt mehr herum",
+    "Dein Blick bleibt, wo du hinschaust, auch beim Ein- und Aussteigen",
+    "In der Glasröhre ziehen die Sterne nur noch langsam vorbei"
+   ]
+  },
+  {
+   "versionCode": 67,
+   "versionName": "0.3.67",
+   "date": "2026-12-26",
+   "news": [
+    "Kratzbaum, Federangel und Körbchen im Wohnzimmer: Kami und Neko klettern, kratzen und spielen damit",
+    "Katzenklo im Bad: Sie benutzen es wirklich, du machst sauber",
+    "Kugelbahn im Sportraum und ein Karton im Lager"
+   ]
+  },
+  {
+   "versionCode": 66,
+   "versionName": "0.3.66",
+   "date": "2026-12-26",
+   "news": [
+    "„Licht aus“ an jeder Konsole: für den Raum, den Zentralteil oder das ganze Schiff",
+    "Lichtmenü im Cockpit: Seite „Licht“ auf jedem Monitor, mit Farben nur fürs Cockpit oder überall"
+   ]
+  },
+  {
+   "versionCode": 65,
+   "versionName": "0.3.65",
+   "date": "2026-12-26",
+   "news": [
+    "Kein lautes Pfeifen mehr, wenn der Düsenball im Knoten in einer Ecke klemmt",
+    "Türen und Luken flattern nicht mehr, wenn du genau an ihrem Rand schwebst"
+   ]
+  },
+  {
+   "versionCode": 64,
+   "versionName": "0.3.64",
+   "date": "2026-12-26",
+   "news": [
+    "Kein Freeze mehr, wenn du aus dem Cockpit kommst",
+    "Crew, Katzen und deine Kabine sind schon nach dem Ladebildschirm fertig"
+   ]
+  },
+  {
+   "versionCode": 63,
+   "versionName": "0.3.63",
+   "date": "2026-12-26",
+   "news": [
+    "Updates kommen jetzt über Aurora: Der Knopf im Hauptmenü öffnet gleich die richtige Seite"
+   ]
+  },
+  {
+   "versionCode": 62,
+   "versionName": "0.3.62",
+   "date": "2026-12-26",
+   "news": [
+    "Dein getaufter Schiffsname steht jetzt überall: in allen Texten, im Logbuch, auf Bildschirmen, Schildern und Plakaten",
+    "Umtaufen geht jederzeit in der Schleuse, alles ändert sich mit",
+    "Seit 0.3.61: an der Staffelei selbst malen"
+   ]
+  },
+  {
+   "versionCode": 61,
+   "versionName": "0.3.61",
+   "date": "2026-12-26",
+   "news": [
+    "An der Staffelei im Atelier malst du jetzt selbst: mit Ölfarbe, Aquarell und Stift, frei oder nach einer Vorlage",
+    "Deine Bilder kommen in die Mappe, an die Wand im Atelier und als Deko in jeden Raum, auch in die Kabine",
+    "Seit 0.3.60: Der rote Knopf am Spielautomaten ist frei, und am Modellschiff klingelt eine kleine Uhr, wenn der Kleber trocken ist"
+   ]
+  },
+  {
+   "versionCode": 59,
+   "versionName": "0.3.59",
+   "date": "2026-12-26",
+   "news": [
+    "Das Puzzle im Atelier legst du jetzt selbst: 12, 24, 48, 70 oder 100 Teile, sieben Bilder",
+    "Jedes Bild merkt sich, wie weit du bist. „Rand“ und „Vorlage“ helfen beim Legen",
+    "Seit 0.3.58: Kami und Neko rudern beim Schweben mit den Beinen"
+   ]
+  },
+  {
+   "versionCode": 58,
+   "versionName": "0.3.58",
+   "date": "2026-12-26",
+   "news": [
+    "Kami und Neko rudern beim Schweben mit den Beinen, jede in ihrem eigenen Takt",
+    "Die beiden sind jetzt schon beim Laden dabei, der erste Blick auf sie stockt nicht mehr",
+    "Seit 0.3.57: Konsolen für Licht und Musik in jedem Raum"
+   ]
+  },
+  {
+   "versionCode": 57,
+   "versionName": "0.3.57",
+   "date": "2026-12-26",
+   "news": [
+    "Eine Konsole für Licht und Musik in jedem Raum im Wohnring und an drei Stellen im Zentralteil",
+    "Jeder Raum kann seine eigene Lichtfarbe haben, oder du stellst sie fürs ganze Schiff ein",
+    "Die kleinen Radios in den Räumen sind dafür weg"
+   ]
+  },
+  {
+   "versionCode": 56,
+   "versionName": "0.3.56",
+   "date": "2026-12-26",
+   "news": [
+    "Neuer Ladebildschirm: Das ganze Schiff ist fertig, bevor es losgeht",
+    "Dafür ruckelt es nach dem Start im Kartenraum nicht mehr"
+   ]
+  },
+  {
+   "versionCode": 55,
+   "versionName": "0.3.55",
+   "date": "2026-12-26",
+   "news": [
+    "Das Teleskop hat einen eigenen Raum: die Sternwarte, oben am hinteren Knoten des zentralen Tunnels",
+    "Die Kuppel hat einen Spalt aus Glas, den du öffnen und schließen kannst",
+    "Am Zielpult richtet sich das Teleskop auf dein Reiseziel, dazu gibt es Rotlicht"
+   ]
+  },
+  {
+   "versionCode": 54,
+   "versionName": "0.3.54",
+   "date": "2026-12-26",
+   "news": [
+    "Auftragsziele sind jetzt klar markiert: Vier Lichtwinkel legen sich genau um das Ding",
+    "Pfeile an den Türen und auf dem Merkzettel zeigen dir den Weg",
+    "Bei jedem Handgriff packt deine Hand sichtbar mit an, auch draußen im Raumanzug"
+   ]
+  },
+  {
+   "versionCode": 53,
+   "versionName": "0.3.53",
+   "date": "2026-12-26",
+   "news": [
+    "Neues Lichtpult: Stell Farbe und Helligkeit im ganzen Schiff ein, für Lampen und Lichtleisten",
+    "Sechs fertige Stimmungen wie Polarlicht und Neonstadt, dazu ein wandernder Regenbogen",
+    "Du findest es in der Ankunft rechts vom Ringplan und auf dem Gang vor deiner Kabine"
+   ]
+  },
+  {
+   "versionCode": 52,
+   "versionName": "0.3.52",
+   "date": "2026-12-26",
+   "news": [
+    "Acht neue Orte im Erinnerungsraum: Herbstwald, Hamburg, Venedig, Rom, Chinesischer Garten, Shanghai bei Nacht, Abendrot am Meer und Winterwald",
+    "Die Kinoleinwand rollt jetzt aus dem Boden hoch, der schwebende Kasten ist weg"
+   ]
+  },
+  {
+   "versionCode": 51,
+   "versionName": "0.3.51",
+   "date": "2026-12-25",
+   "news": [
+    "Schönere Aufzugfahrt: Die Kabine schwenkt frei, fährt weich an und bremst sanft",
+    "Nichts ragt mehr durch die Kabine, egal wohin du schaust",
+    "Dein Blick folgt dem Ziel, bis du dich selbst umsiehst"
+   ]
+  },
+  {
+   "versionCode": 50,
+   "versionName": "0.3.50",
+   "date": "2026-12-25",
+   "news": [
+    "Kami und Neko haben jetzt ihren eigenen Kopf: Jede läuft, sitzt und schaut für sich",
+    "Bleibst du stehen, putzt sich die eine, während die andere um dich herumstreift",
+    "Das Katzenfell braucht weniger Leistung und sieht genauso aus"
+   ]
+  }
+ ],
+ "farkle": [
+  {
+   "versionCode": 20,
+   "versionName": "2.7",
+   "date": "2026-12-27",
+   "news": [
+    "Eisgipfel neu: Du spielst mit sechs Würfeln, einer friert ein und behält beim nächsten Wurf seine Zahl",
+    "Finsterforst: Der erste Wurf ist jetzt frei vom Fluch",
+    "Frost gibt es auch im freien Spiel als Sonderwürfel",
+    "Wer im Ziel ist, steht jetzt ganz hinter der Ziellinie"
+   ]
+  },
+  {
+   "versionCode": 19,
+   "versionName": "2.6.5",
+   "date": "2026-12-26",
+   "news": [
+    "Im Katzen-Modus sagt niemand mehr „Oink“",
+    "Die Katzen haben ein neues, längeres Miauen"
+   ]
+  },
+  {
+   "versionCode": 18,
+   "versionName": "2.6.4",
+   "date": "2026-12-25",
+   "news": [
+    "Die Wertungstabelle ist leichter zu lesen: gleiche Würfel, Straßen und alle sechs stehen jeweils zusammen",
+    "Tipp im Spiel auf die Tabelle, dann siehst du die Regeln groß mit Würfelbildern"
+   ]
+  },
+  {
+   "versionCode": 17,
+   "versionName": "2.6.3",
+   "date": "2026-12-25",
+   "news": [
+    "Tipp im Spiel auf die Wertungstabelle, dann siehst du die Regeln groß mit Würfelbildern",
+    "Die Straßen stehen in der Tabelle jetzt beieinander und sind klar benannt"
+   ]
+  },
+  {
+   "versionCode": 16,
+   "versionName": "2.6.2",
+   "date": "2026-12-25",
+   "news": [
+    "Tipp im Spiel auf die Wertungstabelle, dann siehst du sie groß",
+    "Seit 2.6.1: Farkle läuft auch auf Handys mit älterem Android System WebView richtig"
+   ]
+  },
+  {
+   "versionCode": 15,
+   "versionName": "2.6.1",
+   "date": "2026-12-25",
+   "news": [
+    "Farkle läuft jetzt auch auf Handys mit älterem Android System WebView richtig",
+    "Klare Meldung, wenn dem Handy etwas zum Starten fehlt",
+    "Seit 2.6: Wer eine WLAN-Partie öffnet, kann die Tipps für alle festlegen. Dafür brauchen alle mindestens 2.6"
+   ]
+  },
+  {
+   "versionCode": 14,
+   "versionName": "2.6",
+   "date": "2026-12-25",
+   "news": [
+    "WLAN-Spiel: Wer die Partie öffnet, kann die Tipps für alle festlegen, auch mitten im Spiel",
+    "Gleich aussehende Tiere bekommen im WLAN-Spiel verschiedene Farben",
+    "Die Tatzen auf dem Katzen-Teppich werden nicht mehr abgeschnitten",
+    "Für das WLAN-Spiel brauchen alle Handys Version 2.6"
+   ]
+  },
+  {
+   "versionCode": 13,
+   "versionName": "2.5",
+   "date": "2026-12-25",
+   "news": [
+    "Katzen-Modus: Auf Wunsch rennen Katzen statt Schweine, mit eigenem Design. Einschalten unter Optionen, Aussehen",
+    "WLAN-Spiel: Mehrere Handys im selben WLAN spielen gemeinsam eine Partie"
+   ]
+  }
+ ],
+ "durak": [
+  {
+   "versionCode": 9,
+   "versionName": "2.0",
+   "date": "2026-12-26",
+   "news": [
+    "Turnier über 3, 5 oder 7 Runden mit Punktetafel und Pokal",
+    "Schummel-Durak: heimlich falsch legen und andere beim Mogeln erwischen",
+    "Zwei gegen zwei, auch über WLAN",
+    "Hüte, Kartenrücken und zwei neue Tische zum Freischalten",
+    "Bilanz mit Serien und 29 Abzeichen"
+   ]
+  },
+  {
+   "versionCode": 8,
+   "versionName": "1.5.2",
+   "date": "2026-12-25",
+   "news": [
+    "Der Sortier-Knopf sitzt jetzt unten neben der Lampe",
+    "Tischauswahl: alle vier Tische gleich groß",
+    "Wollknäuel, Würfel und andere Sachen lassen sich über den ganzen Tisch ziehen"
+   ]
+  },
+  {
+   "versionCode": 7,
+   "versionName": "1.5.1",
+   "date": "2026-12-25",
+   "news": [
+    "Wollknäuel, Würfel und alle anderen Sachen folgen dem Finger über den ganzen Tisch",
+    "Losgelassen rollen sie an einen freien Platz und verdecken keine Karten mehr",
+    "Der Wollfaden fällt locker"
+   ]
+  },
+  {
+   "versionCode": 6,
+   "versionName": "1.5",
+   "date": "2026-12-25",
+   "news": [
+    "Figuren mit Mienen und frechen Sprüchen, dazu Sachen auf dem Tisch zum Schubsen",
+    "Spielen lernen: Katze Mieze führt durch eine Übungsrunde",
+    "Neue Kartengeräusche und leise Musik für jeden Tisch",
+    "Emotes im WLAN-Spiel, Angriffspfeil und Vorspulen",
+    "Karten nach Höhe sortiert, Pik und Kreuz im Katzen-Deck klar verschieden"
+   ]
+  },
+  {
+   "versionCode": 5,
+   "versionName": "1.4",
+   "date": "2026-12-25",
+   "news": [
+    "Zusammen spielen: jeder am eigenen Handy, im WLAN oder Hotspot, ohne Internet",
+    "iPhones spielen im Browser mit, einfach den Code scannen",
+    "Wer kurz die Verbindung verliert, kommt an seinen Platz zurück"
+   ]
+  },
+  {
+   "versionCode": 4,
+   "versionName": "1.3",
+   "date": "2026-12-25",
+   "news": [
+    "Neues Design Katzentisch: Das ganze Deck besteht aus Katzen",
+    "Handkarten lassen sich durch Ziehen umsortieren",
+    "Die App sagt jetzt, warum du nichts mehr nachlegen kannst und warum du angreifst"
+   ]
+  },
+  {
+   "versionCode": 2,
+   "versionName": "1.1",
+   "date": "2026-12-25",
+   "news": [
+    "Erste Version"
+   ]
+  }
+ ],
+ "neko-kami": [
+  {
+   "versionCode": 3,
+   "versionName": "1.1.1",
+   "date": "2026-12-25",
+   "news": [
+    "Bei Touch wischst du jetzt von Anfang an direkt auf dem Spielfeld, und das Feld ist größer",
+    "12 Skins für Neko und Kami und 8 neue Displayfarben: Jeder Erfolg schaltet etwas frei",
+    "Aufgeräumtes Menü mit großem Weiterspielen-Knopf",
+    "Spürbare Vibration beim Fressen und bei Treffern, abschaltbar",
+    "Auf- und Zuklappen mitten im Spiel: Das Spielfeld zieht mit um"
+   ]
+  },
+  {
+   "versionCode": 2,
+   "versionName": "1.1",
+   "date": "2026-12-25",
+   "news": [
+    "12 Skins für Neko und Kami und 8 neue Displayfarben: Jeder Erfolg schaltet etwas frei",
+    "Aufgeräumtes Menü mit großem Weiterspielen-Knopf",
+    "Spürbare Vibration beim Fressen und bei Treffern, abschaltbar",
+    "Auf- und Zuklappen mitten im Spiel: Das Spielfeld zieht mit um"
+   ]
+  },
+  {
+   "versionCode": 1,
+   "versionName": "1.0",
+   "date": "2026-12-25",
+   "news": [
+    "Erste Version als App"
+   ]
+  }
+ ],
+ "miautokorrekt": [
+  {
+   "versionCode": 38,
+   "versionName": "1.1.38",
+   "date": "2026-12-26",
+   "news": [
+    "Verbrauch: Die App zeigt, was du diesen Monat ungefähr verbraucht hast, jeden Monat neu ab 0",
+    "Restbetrag und Guthaben-Feld sind weg, dafür führt unter ⚙ ein Link zu deinem Guthaben bei Claude"
+   ]
+  },
+  {
+   "versionCode": 36,
+   "versionName": "1.1.36",
+   "date": "2026-12-26",
+   "news": [
+    "Samsung DeX: Die Katze kommt sofort und sitzt auf dem richtigen Bildschirm direkt am Textfeld",
+    "Maus: Klick auf die Katze korrigiert, Rechtsklick öffnet das Fenster",
+    "Externe Tastatur: Strg+Shift+Y korrigiert, das geht mit einer Hand (abschaltbar unter ⚙)"
+   ]
+  },
+  {
+   "versionCode": 35,
+   "versionName": "1.1.35",
+   "date": "2026-12-26",
+   "news": [
+    "Samsung DeX: Die Katze kommt sofort und sitzt auf dem richtigen Bildschirm direkt am Textfeld",
+    "Maus: Klick auf die Katze korrigiert, Rechtsklick öffnet das Fenster",
+    "Neu für externe Tastaturen: Strg+Alt+K korrigiert, abschaltbar unter ⚙"
+   ]
+  },
+  {
+   "versionCode": 34,
+   "versionName": "1.1.34",
+   "date": "2026-12-26",
+   "news": [
+    "Antworten: Nachricht kopieren, „Antworten“ antippen und aus drei Vorschlägen wählen",
+    "Sag mit ein paar Stichworten, was in der Antwort stehen soll",
+    "Mein Stil: Die Katze lernt aus deinem Verlauf, wie du schreibst. Korrekturen und Antworten klingen dann mehr nach dir (⚙ → Mein Stil)"
+   ]
+  },
+  {
+   "versionCode": 33,
+   "versionName": "1.1.33",
+   "date": "2026-12-25",
+   "news": [
+    "Jetzt die volle Version mit schwebender Katze: korrigiert direkt im Textfeld",
+    "Hattest du die Lite-Version? Sie wird mit diesem Update zur vollen Version",
+    "Hattest du schon die volle Version (bis 1.1.32)? Die neue erscheint daneben. Übertrag deine Sicherung und lösch dann die alte",
+    "Updates öffnen sich jetzt direkt in Aurora"
+   ]
+  },
+  {
+   "versionCode": 32,
+   "versionName": "1.1.32",
+   "date": "2026-12-25",
+   "news": [
+    "Jetzt die volle Version mit schwebender Katze: korrigiert direkt im Textfeld",
+    "Die Lite-Version gibt es nicht mehr. Hast du sie noch, lösch sie einfach"
+   ]
+  },
+  {
+   "versionCode": 31,
+   "versionName": "1.1.31-lite",
+   "date": "2026-12-25",
+   "news": [
+    "Klare Meldung, wenn das Monatslimit erreicht oder das Guthaben leer ist",
+    "Updates kommen über Aurora"
+   ]
+  },
+  {
+   "versionCode": 30,
+   "versionName": "1.1.30-lite",
+   "date": "2026-12-25",
+   "news": [
+    "Updates kommen jetzt über Aurora",
+    "Klare Meldung, wenn das Monatslimit erreicht oder das Guthaben leer ist"
+   ]
+  }
+ ],
+ "dock": [
+  {
+   "versionCode": 11,
+   "versionName": "0.11",
+   "date": "2026-12-26",
+   "news": [
+    "Ein Update für Aurora selbst steht jetzt ganz oben"
+   ]
+  },
+  {
+   "versionCode": 10,
+   "versionName": "0.10",
+   "date": "2026-12-26",
+   "news": [
+    "Neue Versionen erscheinen sofort, nicht erst nach ein paar Minuten",
+    "Aurora sieht von allein nach Neuem, solange es offen ist und wenn du zurückkommst"
+   ]
+  },
+  {
+   "versionCode": 9,
+   "versionName": "0.9",
+   "date": "2026-12-25",
+   "news": [
+    "Mit Tastatur bedient liegt kein grauer Schleier mehr über Aurora",
+    "Kleine Verbesserungen im Hintergrund"
+   ]
+  },
+  {
+   "versionCode": 8,
+   "versionName": "0.8",
+   "date": "2026-12-25",
+   "news": [
+    "Neuer Knopf „Alle aktualisieren“: holt alle Updates nacheinander",
+    "Neues Polarlicht-Bild oben, das wie ein Foto aussieht",
+    "Ab Android 12 fragt das Handy bei vielen Updates nicht mehr einzeln nach"
+   ]
+  },
+  {
+   "versionCode": 7,
+   "versionName": "0.7",
+   "date": "2026-12-25",
+   "news": [
+    "Apps lassen sich öffnen, auch wenn noch ein Update wartet",
+    "Klappt eine Installation nicht, sagt Aurora jetzt genauer, woran es liegt",
+    "Aurora bleibt nicht mehr bei „Wartet auf Android“ hängen"
+   ]
+  },
+  {
+   "versionCode": 6,
+   "versionName": "0.6",
+   "date": "2026-12-25",
+   "news": [
+    "Produktseiten mit Bildern und Beschreibung",
+    "Bilder lassen sich antippen und groß ansehen"
+   ]
+  },
+  {
+   "versionCode": 5,
+   "versionName": "0.5",
+   "date": "2026-12-25",
+   "news": [
+    "Aus Dock wird Aurora, mit neuem Logo und Aussehen",
+    "Apps lassen sich auf ihrer Seite löschen"
+   ]
+  },
+  {
+   "versionCode": 4,
+   "versionName": "0.4",
+   "date": "2026-12-25",
+   "news": [
+    "Kein Absturz mehr beim Einschalten der Benachrichtigungen"
+   ]
+  },
+  {
+   "versionCode": 3,
+   "versionName": "0.3",
+   "date": "2026-12-25",
+   "news": [
+    "Bei jeder installierten App steht jetzt die Version",
+    "Eine volle Miautokorrekt-Version wird nicht durch Lite ersetzt"
+   ]
+  },
+  {
+   "versionCode": 2,
+   "versionName": "0.2",
+   "date": "2026-12-25",
+   "news": [
+    "Bei jeder installierten App steht jetzt die Version"
+   ]
+  }
+ ]
+}
