@@ -103,6 +103,17 @@ def hoch(kennung):
     print("Veröffentlicht. Aurora zeigt es innerhalb einer Minute an, wenn der Bereich offen ist.")
 
 
+def merke_verlauf(ordner, a):
+    """Frühere Neuigkeiten, neueste zuerst. Sie stehen in verlauf.json im privaten Repo und kommen nur verschlüsselt hierher."""
+    datei = ordner / "verlauf.json"
+    alt = json.loads(datei.read_text()) if datei.exists() else []
+    gleich = next((v for v in alt if v["versionCode"] == a["versionCode"]), {})
+    jetzt = {"versionCode": a["versionCode"], "versionName": a["versionName"], "date": gleich.get("date", time.strftime("%Y-%m-%d")), "news": a.get("news", [])}
+    neu = sorted([jetzt, *(v for v in alt if v is not gleich)], key=lambda v: -v["versionCode"])[:25]
+    datei.write_text(json.dumps(neu, ensure_ascii=False, indent=1) + "\n")
+    return neu
+
+
 def main():
     veroeffentlichen = "--hoch" in sys.argv
     if veroeffentlichen:
@@ -149,6 +160,7 @@ def main():
              minSdk=int(drin.get_min_sdk_version() or 1))
     (ordner / "app.json").write_text(json.dumps(a, ensure_ascii=False, indent=2) + "\n")
     a.pop("apk", None)
+    a["history"] = merke_verlauf(ordner, a)
 
     merker = ordner / "aurora-kennung.txt"
     kennung = merker.read_text().strip() if merker.exists() else secrets.token_hex(8)
@@ -169,7 +181,7 @@ def main():
     (HIER / f"{kennung}.bin").write_bytes(app_zu)
     index(lambda ids: ids.add(kennung))
     merker.write_text(kennung + "\n")
-    print(f"Version {a['versionName']} verschlüsselt. Check {ordner.name}/ im privaten Repo der App ein, auch aurora-kennung.txt.")
+    print(f"Version {a['versionName']} verschlüsselt. Check {ordner.name}/ im privaten Repo der App ein, auch aurora-kennung.txt und verlauf.json.")
     if veroeffentlichen:
         hoch(kennung)
 

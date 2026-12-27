@@ -34,6 +34,7 @@ Hier liegen nur fertige Apps, Bilder und die App-Liste. Kein Quellcode, keine Si
 - `apps.json`: welche Apps Aurora zeigt, in dieser Reihenfolge
 - `<id>/app.json`: Angaben zu einer App, daneben Symbol, Bilder und kleine APKs. Große APKs (ab etwa 10 MB) liegen an einem Release
 - `dock` ist Aurora selbst, so hieß der Store bis 0.4
+- `verlauf.json`: was in früheren Versionen neu war. GitHub schreibt sie nach jeder Änderung neu (`.github/verlauf.py`)
 
 ## Felder in app.json
 | Feld | Bedeutung |

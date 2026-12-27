@@ -44,7 +44,7 @@ Passt der Paketname oder das Zertifikat nicht zur Tabelle, stell die Version nic
 "news": ["Was neu ist, kurz und für Spieler verständlich"]
 ```
 
-4. APK und `app.json` kommen in **denselben Commit** auf `main`.
+4. APK und `app.json` kommen in **denselben Commit** auf `main`. Kurz danach ergänzt GitHub selbst `verlauf.json`, daraus zeigt Aurora die früheren Neuigkeiten. Schreib in `news` deshalb nur, was in dieser Version neu ist, und nichts über ältere.
 5. Aurora zeigt die neue Version innerhalb einer Minute, sobald sie auf `main` liegt. Lade die APK ohne Anmeldung von `apkUrl` und vergleich die Prüfsumme. Gib jeder APK einen neuen Dateinamen, denn unter einem alten liefert GitHub bis zu 5 Minuten lang die vorige Datei.
 
 `apkUrl` muss mit `https://github.com/DZElement/` oder `https://raw.githubusercontent.com/DZElement/store-apps/main/` beginnen und ohne Anmeldung abrufbar sein. Alles andere lehnt Aurora ab. Was die übrigen Felder bedeuten, steht im [README](README.md).
@@ -106,7 +106,7 @@ Im **privaten Repo der App** liegt ein Ordner mit `app.json`, dem Symbol und nac
 }
 ```
 
-`apk` gilt vom Ordner aus. Möglich sind auch `image` und `screenshots`. Den Rest trägt das Werkzeug ein. Ohne `aurora-kennung.txt` erscheint die App doppelt, also immer mit einchecken.
+`apk` gilt vom Ordner aus. Möglich sind auch `image` und `screenshots`. Den Rest trägt das Werkzeug ein, auch `verlauf.json` mit den früheren Neuigkeiten. Ohne `aurora-kennung.txt` erscheint die App doppelt, also immer mit einchecken.
 
 ### Jede neue Version
 1. Die fertige, **signierte** APK liegt im Repo der App. Baut GitHub sie, warte, bis sie dort angekommen ist, und hol den neuesten Stand.
