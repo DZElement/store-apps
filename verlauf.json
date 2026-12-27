@@ -504,6 +504,15 @@
  ],
  "dock": [
   {
+   "versionCode": 13,
+   "versionName": "0.13",
+   "date": "2026-12-27",
+   "news": [
+    "„Fehler oder Wunsch melden“ steht jetzt oben bei „Öffnen“",
+    "App-Seiten beginnen immer ganz oben"
+   ]
+  },
+  {
    "versionCode": 12,
    "versionName": "0.12",
    "date": "2026-12-27",
