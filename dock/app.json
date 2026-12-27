@@ -2,15 +2,19 @@
   "name": "Aurora",
   "kind": "App-Store",
   "packageName": "de.dzelement.dock",
-  "versionCode": 11,
-  "versionName": "0.11",
+  "versionCode": 12,
+  "versionName": "0.12",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-11.apk",
-  "size": 785439,
-  "sha256": "5ebe18796af2f5d2b9bc7e0e8ed4744ce6510dce62482915cbe120e826798d86",
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-12.apk",
+  "size": 864024,
+  "sha256": "f4e5b78114d9ded6242442666f91ea0b610953bf693261454809102b41af2a80",
   "certSha256": "e270aa8d09914c8815df7433683c50a75e6759295d5df9e0e47cfb2dbc601524",
   "news": [
-    "Ein Update für Aurora selbst steht jetzt ganz oben"
+    "Fehler oder Wunsch melden: Der Knopf steht jetzt bei jeder App, App-Version und Handymodell sind schon eingetragen",
+    "Frühere Neuigkeiten: Auf jeder App-Seite kannst du nachlesen, was in älteren Versionen neu war",
+    "Aufgeräumt: Benachrichtigungen und Suche liegen jetzt oben rechts hinter dem Zahnrad"
   ],
-  "icon": "icon.png"
+  "icon": "icon.png",
+  "image": "bild.jpg",
+  "description": "Hier findest du alle Apps an einem Ort: laden, aktualisieren, öffnen und löschen. Ohne Anmeldung, ohne Werbung und ohne Tracking."
 }
