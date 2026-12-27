@@ -425,6 +425,15 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 39,
+   "versionName": "1.1.39",
+   "date": "2026-12-27",
+   "news": [
+    "Miautokorrekt gibt es jetzt auch für Windows 11",
+    "Abgleich mit dem PC: Wörterbuch, Stil, Werkzeuge, Einstellungen, Statistik und Verlauf bleiben auf beiden Geräten gleich. Einrichten unter ⚙"
+   ]
+  },
+  {
    "versionCode": 38,
    "versionName": "1.1.38",
    "date": "2026-12-26",
