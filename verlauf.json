@@ -1,6 +1,18 @@
 {
  "first-jump": [
   {
+   "versionCode": 76,
+   "versionName": "0.3.76",
+   "date": "2026-12-27",
+   "news": [
+    "Zu viert an Bord: Freunde im selben WLAN kommen auf dein Schiff und fliegen mit",
+    "Kartentisch im Bad: Mau-Mau für zwei bis vier",
+    "Kugelwurf im Lager, mit der Schwerkraft des Rings",
+    "Funkenjagd im schwerelosen Rückgrat, dazu Schwebeball mit Mitspielern",
+    "Bist du allein, spielen Edda, Tarek und Juna mit"
+   ]
+  },
+  {
    "versionCode": 75,
    "versionName": "0.3.75",
    "date": "2026-12-26",
@@ -224,16 +236,6 @@
     "Schönere Aufzugfahrt: Die Kabine schwenkt frei, fährt weich an und bremst sanft",
     "Nichts ragt mehr durch die Kabine, egal wohin du schaust",
     "Dein Blick folgt dem Ziel, bis du dich selbst umsiehst"
-   ]
-  },
-  {
-   "versionCode": 50,
-   "versionName": "0.3.50",
-   "date": "2026-12-25",
-   "news": [
-    "Kami und Neko haben jetzt ihren eigenen Kopf: Jede läuft, sitzt und schaut für sich",
-    "Bleibst du stehen, putzt sich die eine, während die andere um dich herumstreift",
-    "Das Katzenfell braucht weniger Leistung und sieht genauso aus"
    ]
   }
  ],
