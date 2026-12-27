@@ -504,6 +504,14 @@
  ],
  "dock": [
   {
+   "versionCode": 14,
+   "versionName": "0.14",
+   "date": "2026-12-27",
+   "news": [
+    "Auf der Startseite nach unten wischen sucht sofort nach Updates"
+   ]
+  },
+  {
    "versionCode": 13,
    "versionName": "0.13",
    "date": "2026-12-27",
