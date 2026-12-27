@@ -2,16 +2,15 @@
   "name": "Aurora",
   "kind": "App-Store",
   "packageName": "de.dzelement.dock",
-  "versionCode": 13,
-  "versionName": "0.13",
+  "versionCode": 14,
+  "versionName": "0.14",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-13.apk",
-  "size": 863996,
-  "sha256": "bcf7effd1f16ba25c79b2091043de17fad0a4c461531a77c30a4ed01188cbcab",
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-14.apk",
+  "size": 864912,
+  "sha256": "00cf60f86389cb137c669671f7ab19b978e6fbda0225dbef53dead50eff6a8f1",
   "certSha256": "e270aa8d09914c8815df7433683c50a75e6759295d5df9e0e47cfb2dbc601524",
   "news": [
-    "„Fehler oder Wunsch melden“ steht jetzt oben bei „Öffnen“",
-    "App-Seiten beginnen immer ganz oben"
+    "Auf der Startseite nach unten wischen sucht sofort nach Updates"
   ],
   "icon": "icon.png",
   "image": "bild.jpg",
