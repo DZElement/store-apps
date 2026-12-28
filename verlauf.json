@@ -1,6 +1,16 @@
 {
  "first-jump": [
   {
+   "versionCode": 98,
+   "versionName": "0.3.98",
+   "date": "2026-12-28",
+   "news": [
+    "Paketstation in der Drohnenbucht: Eine gelbe Postdrohne bringt Pakete von der Erde, in der Schleuse liegt nichts mehr herum",
+    "Jede Probe hat jetzt einen Grund: ins Regal stellen, weiterfliegen und später das Ergebnis ablesen",
+    "Was die Drohnen draußen auflesen, kommt als Kapsel in dieselbe Station"
+   ]
+  },
+  {
    "versionCode": 97,
    "versionName": "0.3.97",
    "date": "2026-12-28",
@@ -221,15 +231,6 @@
     "Der Aufzug wartet kurz, bis der Ring dein Ziel bringt, dann fährt er gerade los",
     "Auf der Karte in der Kabine siehst du, wie sich der Ring dreht",
     "Solange die Kabine wartet, kannst du noch ein anderes Ziel antippen"
-   ]
-  },
-  {
-   "versionCode": 73,
-   "versionName": "0.3.73",
-   "date": "2026-12-26",
-   "news": [
-    "Keine unsichtbaren Wände mehr beim Fahren: Der Rover stößt nur an, wo wirklich ein Felsen steht, und hoppelt weich über kleine Steine",
-    "Der Klappstuhl hängt jetzt im Laderaum der Landefähre: mitnehmen und aufstellen, wo du willst"
    ]
   }
  ],
