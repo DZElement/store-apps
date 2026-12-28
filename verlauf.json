@@ -1,6 +1,15 @@
 {
  "first-jump": [
   {
+   "versionCode": 82,
+   "versionName": "0.3.82",
+   "date": "2026-12-28",
+   "news": [
+    "Kein schrilles Piepen mehr bei Ankunft, vollem Tank und Abtasten: Die Töne sind jetzt tief und weich",
+    "Das Gluckern beim Tanken ist leiser und wird mit der Zeit seltener"
+   ]
+  },
+  {
    "versionCode": 81,
    "versionName": "0.3.81",
    "date": "2026-12-28",
@@ -226,15 +235,6 @@
     "Eine Konsole für Licht und Musik in jedem Raum im Wohnring und an drei Stellen im Zentralteil",
     "Jeder Raum kann seine eigene Lichtfarbe haben, oder du stellst sie fürs ganze Schiff ein",
     "Die kleinen Radios in den Räumen sind dafür weg"
-   ]
-  },
-  {
-   "versionCode": 56,
-   "versionName": "0.3.56",
-   "date": "2026-12-26",
-   "news": [
-    "Neuer Ladebildschirm: Das ganze Schiff ist fertig, bevor es losgeht",
-    "Dafür ruckelt es nach dem Start im Kartenraum nicht mehr"
    ]
   }
  ],
