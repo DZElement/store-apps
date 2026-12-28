@@ -6,7 +6,7 @@
   "versionName": "1.1.2",
   "minSdk": 26,
   "icon": "icon.png",
-  "image": "bild.jpg",
+  "image": "titel.jpg",
   "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/neko-kami/neko-kami-4.apk",
   "size": 105854,
   "sha256": "4a651684035a869ce8d1dec75376f61a4386e3b2b991a78f3dd2a1fd5c0ba31a",
@@ -16,10 +16,10 @@
   ],
   "description": "Snake wie auf alten Handys, nur mit mehr Seele: Neko wacht mitten in einem alten Handy auf und muss sich durch 20 Level nach draußen fressen.\n\nJedes Level hat seine eigene Idee, vom leeren Akku bis zum fiesen Klingelton. Und dann ist da noch Kami, die zweite Schlange, die dir das Futter wegschnappt. Du kannst auch als Kami spielen. Im freien Modus bestimmst du Tempo, Hindernisse und Extras selbst, spielst zu zweit oder baust eigene Karten.\n\nDazu gibt es 20 Erfolge, eigene Musik und ein paar versteckte Dinge. Du steuerst mit Wischen, Tasten oder Tastatur. Keine Werbung, keine Anmeldung, läuft ohne Internet.",
   "screenshots": [
-    "1-gross-start.jpg",
-    "2-gross-geschichte.jpg",
-    "3-gross-spiel.jpg",
-    "4-klein-story.jpg",
-    "5-klein-start.jpg"
+    "1-gross-story.jpg",
+    "2-gross-extras.jpg",
+    "3-gross-zu-zweit.jpg",
+    "4-klein-labyrinth.jpg",
+    "5-klein-team.jpg"
   ]
 }
