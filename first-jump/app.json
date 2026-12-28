@@ -2,17 +2,15 @@
   "name": "First Jump",
   "kind": "Weltraumspiel",
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 88,
-  "versionName": "0.3.88",
+  "versionCode": 89,
+  "versionName": "0.3.89",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-88/first-jump-88.apk",
-  "size": 86228294,
-  "sha256": "42afeb6f0614f259c2db79318a9d019d4e982a5ec33f7a5722dcdedc128b0bc8",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-89/first-jump-89.apk",
+  "size": 86228610,
+  "sha256": "b1596cf81485afbe1b98e1aa9eaba774cddbc5515ca475c5ccc88cea0a60162b",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Das Radio im Cockpit und an den Konsolen läuft wieder, auch wenn dein Schiff einen eigenen Namen hat",
-    "Seite STERNE im Cockpit: „Besucht“ zeigt alle Sterne, bei denen du schon warst. Antippen, „Reise starten“, fertig",
-    "Das Sternenverzeichnis im Kartenraum kann die besuchten Sterne zuerst zeigen"
+    "Im Hyperraum steht kein Kreis mit harter Kante mehr, die Farben gehen fließend ineinander über"
   ],
   "icon": "icon.png",
   "image": "bild.jpg",
