@@ -3,6 +3,10 @@ import json
 import subprocess
 
 GRENZE = 25  # Versionen je App
+# Nachträglich geänderte Texte. Sie gelten statt der Fassung aus dem Git-Verlauf
+ERSATZ = {
+    ("miautokorrekt", 51): ["Vorbereitet für Strg+Shift+Y in Samsung DeX"],
+}
 
 
 def git(*was):
@@ -23,6 +27,8 @@ def versionen(app):
             alle[code]["date"] = tag
         elif eintrag["news"]:
             alle[code] = eintrag
+    for code in alle:
+        alle[code]["news"] = ERSATZ.get((app, code), alle[code]["news"])
     return [{"versionCode": c, **alle[c]} for c in sorted(alle, reverse=True)][:GRENZE]
 
 
