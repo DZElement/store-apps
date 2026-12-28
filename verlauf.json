@@ -1,6 +1,15 @@
 {
  "first-jump": [
   {
+   "versionCode": 78,
+   "versionName": "0.3.78",
+   "date": "2026-12-28",
+   "news": [
+    "Im Cockpit siehst du jetzt, was schon abgetastet ist: Ein grüner Haken steht auf den Seiten System, Flug und Ziel",
+    "System und Sterne zählen mit, wie viel du in einem System schon geschafft hast"
+   ]
+  },
+  {
    "versionCode": 77,
    "versionName": "0.3.77",
    "date": "2026-12-28",
@@ -227,15 +236,6 @@
     "Neues Lichtpult: Stell Farbe und Helligkeit im ganzen Schiff ein, für Lampen und Lichtleisten",
     "Sechs fertige Stimmungen wie Polarlicht und Neonstadt, dazu ein wandernder Regenbogen",
     "Du findest es in der Ankunft rechts vom Ringplan und auf dem Gang vor deiner Kabine"
-   ]
-  },
-  {
-   "versionCode": 52,
-   "versionName": "0.3.52",
-   "date": "2026-12-26",
-   "news": [
-    "Acht neue Orte im Erinnerungsraum: Herbstwald, Hamburg, Venedig, Rom, Chinesischer Garten, Shanghai bei Nacht, Abendrot am Meer und Winterwald",
-    "Die Kinoleinwand rollt jetzt aus dem Boden hoch, der schwebende Kasten ist weg"
    ]
   }
  ],
