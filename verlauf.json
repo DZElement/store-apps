@@ -1,6 +1,14 @@
 {
  "first-jump": [
   {
+   "versionCode": 99,
+   "versionName": "0.3.99",
+   "date": "2026-12-28",
+   "news": [
+    "Die Ladeanzeige endet jetzt bei 100 %"
+   ]
+  },
+  {
    "versionCode": 98,
    "versionName": "0.3.98",
    "date": "2026-12-28",
@@ -221,16 +229,6 @@
    "date": "2026-12-26",
    "news": [
     "Schon beim Laden siehst du dein Schiff um die Erde kreisen"
-   ]
-  },
-  {
-   "versionCode": 74,
-   "versionName": "0.3.74",
-   "date": "2026-12-26",
-   "news": [
-    "Der Aufzug wartet kurz, bis der Ring dein Ziel bringt, dann fährt er gerade los",
-    "Auf der Karte in der Kabine siehst du, wie sich der Ring dreht",
-    "Solange die Kabine wartet, kannst du noch ein anderes Ziel antippen"
    ]
   }
  ],
