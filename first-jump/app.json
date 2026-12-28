@@ -2,15 +2,15 @@
   "name": "First Jump",
   "kind": "Weltraumspiel",
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 91,
-  "versionName": "0.3.91",
+  "versionCode": 92,
+  "versionName": "0.3.92",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-91/first-jump-91.apk",
-  "size": 86233103,
-  "sha256": "20b7563003740e84b30c9e70b4d3d0c820c1515f783647861fbd6b944aa300f9",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-92/first-jump-92.apk",
+  "size": 86233379,
+  "sha256": "4d42bdfff99e9c9cfb64d946e07ed8abbe3bffb8e692d2b3e5bab749722e41ec",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Über den Fenstern im Wohnring ist kein Spalt mehr, durch den man nach draußen sieht"
+    "Im Orbit bleibt das Schiff genau so stehen, wie du es drehst: immer dieselbe Seite zum Himmelskörper, auch wenn du durchs Schiff läufst oder später weiterspielst"
   ],
   "icon": "icon.png",
   "image": "bild.jpg",
