@@ -1,6 +1,16 @@
 {
  "first-jump": [
   {
+   "versionCode": 81,
+   "versionName": "0.3.81",
+   "date": "2026-12-28",
+   "news": [
+    "Kälteschlafkammer für Kami und Neko: Auf langen Reisen schlafen sie jetzt zusammengerollt mit",
+    "Nach dem Aufwachen haben beide sehr großen Hunger",
+    "Antippen ruft sie auch ohne Reise zum Probeliegen"
+   ]
+  },
+  {
    "versionCode": 80,
    "versionName": "0.3.80",
    "date": "2026-12-28",
@@ -225,16 +235,6 @@
    "news": [
     "Neuer Ladebildschirm: Das ganze Schiff ist fertig, bevor es losgeht",
     "Dafür ruckelt es nach dem Start im Kartenraum nicht mehr"
-   ]
-  },
-  {
-   "versionCode": 55,
-   "versionName": "0.3.55",
-   "date": "2026-12-26",
-   "news": [
-    "Das Teleskop hat einen eigenen Raum: die Sternwarte, oben am hinteren Knoten des zentralen Tunnels",
-    "Die Kuppel hat einen Spalt aus Glas, den du öffnen und schließen kannst",
-    "Am Zielpult richtet sich das Teleskop auf dein Reiseziel, dazu gibt es Rotlicht"
    ]
   }
  ],
