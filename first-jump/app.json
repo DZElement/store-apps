@@ -3,16 +3,16 @@
   "kind": "Weltraumspiel",
   "wip": true,
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 101,
-  "versionName": "0.3.101",
+  "versionCode": 102,
+  "versionName": "0.3.102",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-101/first-jump-101.apk",
-  "size": 86287296,
-  "sha256": "a3ce392970e0e6e193401f7d5562c9b26985e3eae9fbbdccc48079af3805718b",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-102/first-jump-102.apk",
+  "size": 93193344,
+  "sha256": "0776295ad8f3c7dabecf93d4f7e0e1a6a2127488804fa96eadd951be6b159253",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Gleitschiene: Der Griff bleibt während der Fahrt oben an der Schiene, der Blick nach vorn ist frei",
-    "In der drehenden Aufzughalle bleibt man nicht mehr neben dem Durchgang an der Wand hängen"
+    "Dritte Reihe Postkarten im Erinnerungsraum: Shibuya, Times Square, Central Park im Schnee, ein Wasserfall, der Petersplatz bei Nacht und ein Hafen am See",
+    "Zwei Karten führen weiter weg: Steh auf dem Mond neben dem Wagen von Apollo 17 und auf dem Mars neben dem Rover Spirit"
   ],
   "icon": "icon.png",
   "image": "bild.jpg",
