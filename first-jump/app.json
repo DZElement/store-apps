@@ -2,17 +2,15 @@
   "name": "First Jump",
   "kind": "Weltraumspiel",
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 90,
-  "versionName": "0.3.90",
+  "versionCode": 91,
+  "versionName": "0.3.91",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-90/first-jump-90.apk",
-  "size": 86233135,
-  "sha256": "f96bb8e5f27b34e51bfe52dea4644cac83cedc78c2c5de001c8ec9664ee21380",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-91/first-jump-91.apk",
+  "size": 86233103,
+  "sha256": "20b7563003740e84b30c9e70b4d3d0c820c1515f783647861fbd6b944aa300f9",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Briefe liest und beantwortest du jetzt an Funkpost-Konsolen: in deiner Kabine, im Sportraum, bei den Crewkabinen und im Rückgrat",
-    "Im Cockpit gibt es dafür die neue Monitorseite „Post“",
-    "So kommt die Post an Bord: Eine kleine Postsonde springt dem Schiff nach und funkt die Briefe herüber. Der Briefkasten ist weg"
+    "Über den Fenstern im Wohnring ist kein Spalt mehr, durch den man nach draußen sieht"
   ],
   "icon": "icon.png",
   "image": "bild.jpg",
