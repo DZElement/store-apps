@@ -2,17 +2,18 @@
   "name": "Neko & Kami",
   "kind": "Snake",
   "packageName": "app.nekokami.snakes",
-  "versionCode": 4,
-  "versionName": "1.1.2",
+  "versionCode": 5,
+  "versionName": "1.1.3",
   "minSdk": 26,
   "icon": "icon.png",
   "image": "titel.jpg",
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/neko-kami/neko-kami-4.apk",
-  "size": 105854,
-  "sha256": "4a651684035a869ce8d1dec75376f61a4386e3b2b991a78f3dd2a1fd5c0ba31a",
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/neko-kami/neko-kami-5.apk",
+  "size": 106298,
+  "sha256": "19f591a9a0c3c7506e3181a9e3da069f00bda6a962fa49d313f91bfda78814df",
   "certSha256": "3fbeb88b6499d6656a7d21eb94a42d44f9af65c5c5545b0377e0d0afdb72deb5",
   "news": [
-    "Neuer Knopf BEENDEN im Hauptmenü: Er schließt das Spiel ganz. Läuft gerade eine Runde, fragt er vorher nach"
+    "Story: Solange ein Infofenster offen ist, steht das Spiel still. Tippe, dann geht es los",
+    "Der Bonus-Balken verdeckt oben keine Herzen und keine Punkte mehr"
   ],
   "description": "Snake wie auf alten Handys, nur mit mehr Seele: Neko wacht mitten in einem alten Handy auf und muss sich durch 20 Level nach draußen fressen.\n\nJedes Level hat seine eigene Idee, vom leeren Akku bis zum fiesen Klingelton. Und dann ist da noch Kami, die zweite Schlange, die dir das Futter wegschnappt. Du kannst auch als Kami spielen. Im freien Modus bestimmst du Tempo, Hindernisse und Extras selbst, spielst zu zweit oder baust eigene Karten.\n\nDazu gibt es 20 Erfolge, eigene Musik und ein paar versteckte Dinge. Du steuerst mit Wischen, Tasten oder Tastatur. Keine Werbung, keine Anmeldung, läuft ohne Internet.",
   "screenshots": [
