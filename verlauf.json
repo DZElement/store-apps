@@ -1,6 +1,14 @@
 {
  "first-jump": [
   {
+   "versionCode": 96,
+   "versionName": "0.3.96",
+   "date": "2026-12-28",
+   "news": [
+    "Im anderen Zugvogel-Schiff ist der Weg nach vorn wieder frei, das Abenteuer geht weiter"
+   ]
+  },
+  {
    "versionCode": 95,
    "versionName": "0.3.95",
    "date": "2026-12-28",
@@ -222,15 +230,6 @@
    "news": [
     "Der Wassertank im Lager steht jetzt an der Wand, mit Sichtfenster und richtig angeschlossenen Rohren",
     "Mehr Platz vor dem Aufzug im Lager"
-   ]
-  },
-  {
-   "versionCode": 71,
-   "versionName": "0.3.71",
-   "date": "2026-12-26",
-   "news": [
-    "Entwirf dein eigenes Logo: am Zeichenbrett hinten links in der Werkstatt, mit Vorlagen, Formen und Stift",
-    "Das Logo klebt am Rumpf und weht auf deiner Flagge, auf Gipfeln und als Deko an der Wand"
    ]
   }
  ],
