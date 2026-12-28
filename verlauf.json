@@ -629,6 +629,14 @@
  ],
  "dock": [
   {
+   "versionCode": 15,
+   "versionName": "0.15",
+   "date": "2026-12-28",
+   "news": [
+    "Neuer Knopf oben neben dem Zahnrad: Damit beendest du Aurora"
+   ]
+  },
+  {
    "versionCode": 14,
    "versionName": "0.14",
    "date": "2026-12-27",
