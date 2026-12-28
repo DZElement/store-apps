@@ -1,6 +1,15 @@
 {
  "first-jump": [
   {
+   "versionCode": 79,
+   "versionName": "0.3.79",
+   "date": "2026-12-28",
+   "news": [
+    "Blinkt dir ein fremdes Boot zu, antwortest du mit der leuchtenden Taste „Blinken“ auf dem Pult. Die Monitore bleiben frei",
+    "Im Cockpit siehst du, was schon abgetastet ist: grüne Haken auf System, Flug und Ziel"
+   ]
+  },
+  {
    "versionCode": 78,
    "versionName": "0.3.78",
    "date": "2026-12-28",
@@ -226,16 +235,6 @@
     "Auftragsziele sind jetzt klar markiert: Vier Lichtwinkel legen sich genau um das Ding",
     "Pfeile an den Türen und auf dem Merkzettel zeigen dir den Weg",
     "Bei jedem Handgriff packt deine Hand sichtbar mit an, auch draußen im Raumanzug"
-   ]
-  },
-  {
-   "versionCode": 53,
-   "versionName": "0.3.53",
-   "date": "2026-12-26",
-   "news": [
-    "Neues Lichtpult: Stell Farbe und Helligkeit im ganzen Schiff ein, für Lampen und Lichtleisten",
-    "Sechs fertige Stimmungen wie Polarlicht und Neonstadt, dazu ein wandernder Regenbogen",
-    "Du findest es in der Ankunft rechts vom Ringplan und auf dem Gang vor deiner Kabine"
    ]
   }
  ],
