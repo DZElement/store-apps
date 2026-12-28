@@ -3,16 +3,15 @@
   "kind": "Weltraumspiel",
   "wip": true,
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 95,
-  "versionName": "0.3.95",
+  "versionCode": 96,
+  "versionName": "0.3.96",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-95/first-jump-95.apk",
-  "size": 86268483,
-  "sha256": "ca3a8a4efcdbfc0a77a3dc8cf15a1e1d62431d65127d4b7411e5b91808b25c72",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-96/first-jump-96.apk",
+  "size": 86268615,
+  "sha256": "6932709127247a25203bd9a1e5f0609a25a7b2259976792b1e8f0f1cc4932218",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Neuer Spielraum hinter der linken Luke am Heck: Würfelball im Glaswürfel für bis zu vier Mitspieler, allein spielt die Crew mit",
-    "Neue Drohnenbucht hinter der unteren Luke: Steuere eine Drohne selbst ums Schiff und hol Eis für den Tank"
+    "Im anderen Zugvogel-Schiff ist der Weg nach vorn wieder frei, das Abenteuer geht weiter"
   ],
   "icon": "icon.png",
   "image": "bild.jpg",
