@@ -427,6 +427,14 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 47,
+   "versionName": "1.1.47",
+   "date": "2026-12-28",
+   "news": [
+    "Eine neue Katze gibt es jetzt alle 500 gefangenen Fehler statt alle 100. Dein Zähler bleibt, deine Katze kann dadurch ein paar Stufen zurückfallen"
+   ]
+  },
+  {
    "versionCode": 46,
    "versionName": "1.1.46",
    "date": "2026-12-28",
