@@ -1,6 +1,16 @@
 {
  "first-jump": [
   {
+   "versionCode": 83,
+   "versionName": "0.3.83",
+   "date": "2026-12-28",
+   "news": [
+    "Der Maschinenraum öffnet sich in eine große Halle: Dort schwebt der Sprungkern zwischen kreisenden Ringen und Blitzen",
+    "Am Kernpult fährst du den Kern selbst hoch. Kommst du nah heran, greifen die Blitze nach deiner Hand",
+    "Der Kern dreht auf, wenn das Schiff fliegt oder springt"
+   ]
+  },
+  {
    "versionCode": 82,
    "versionName": "0.3.82",
    "date": "2026-12-28",
@@ -225,16 +235,6 @@
     "Kami und Neko rudern beim Schweben mit den Beinen, jede in ihrem eigenen Takt",
     "Die beiden sind jetzt schon beim Laden dabei, der erste Blick auf sie stockt nicht mehr",
     "Seit 0.3.57: Konsolen für Licht und Musik in jedem Raum"
-   ]
-  },
-  {
-   "versionCode": 57,
-   "versionName": "0.3.57",
-   "date": "2026-12-26",
-   "news": [
-    "Eine Konsole für Licht und Musik in jedem Raum im Wohnring und an drei Stellen im Zentralteil",
-    "Jeder Raum kann seine eigene Lichtfarbe haben, oder du stellst sie fürs ganze Schiff ein",
-    "Die kleinen Radios in den Räumen sind dafür weg"
    ]
   }
  ],
