@@ -427,6 +427,16 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 49,
+   "versionName": "1.1.49",
+   "date": "2026-12-28",
+   "news": [
+    "Die Live-Korrektur lässt keine Sätze mehr aus, nur weil vor dem Punkt ein Leerzeichen steht oder du einen Satz weiterschreibst",
+    "Eindeutige Fragen bekommen ein Fragezeichen, auch wenn du einen Punkt getippt hast",
+    "Neu unter „Live-Korrektur“: Du siehst, was mit den letzten Sätzen passiert ist"
+   ]
+  },
+  {
    "versionCode": 48,
    "versionName": "1.1.48",
    "date": "2026-12-28",
