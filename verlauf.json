@@ -1,6 +1,15 @@
 {
  "first-jump": [
   {
+   "versionCode": 100,
+   "versionName": "0.3.100",
+   "date": "2026-12-28",
+   "news": [
+    "Aufzug B hält jetzt direkt in der Krankenstation, die Kälteschlafkammern stehen gleich gegenüber",
+    "Sport ist dafür einen Raum weiter gezogen und hat eine Bank am neuen Fenster bekommen"
+   ]
+  },
+  {
    "versionCode": 99,
    "versionName": "0.3.99",
    "date": "2026-12-28",
@@ -221,14 +230,6 @@
     "Kugelwurf im Lager, mit der Schwerkraft des Rings",
     "Funkenjagd im schwerelosen Rückgrat, dazu Schwebeball mit Mitspielern",
     "Bist du allein, spielen Edda, Tarek und Juna mit"
-   ]
-  },
-  {
-   "versionCode": 75,
-   "versionName": "0.3.75",
-   "date": "2026-12-26",
-   "news": [
-    "Schon beim Laden siehst du dein Schiff um die Erde kreisen"
    ]
   }
  ],
