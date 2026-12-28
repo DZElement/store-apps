@@ -2,15 +2,15 @@
   "name": "Durak",
   "kind": "Kartenspiel",
   "packageName": "de.dzelement.durak",
-  "versionCode": 10,
-  "versionName": "2.0.1",
+  "versionCode": 11,
+  "versionName": "2.1",
   "minSdk": 26,
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/durak/durak-10.apk",
-  "size": 4232451,
-  "sha256": "c13143d29aec1b598c8c14bd836272e8f569766313b3d781a12cd56ea6a4fdb2",
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/durak/durak-11.apk",
+  "size": 4232831,
+  "sha256": "22f2def6e8b553bc8bc1b303d5528689e623a46a531e0cbed077b569fb5d5660",
   "certSha256": "e6661a74636a942642b9adaaa8951f796a2c337d84afa75f41c18397a3e3f53f",
   "news": [
-    "„Neues Spiel“ ist auf dem aufgeklappten Handy oben nicht mehr abgeschnitten"
+    "Neuer Knopf „Beenden“ im Hauptmenü: schließt die App ganz, deine angefangene Partie bleibt gespeichert"
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
