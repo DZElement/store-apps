@@ -427,6 +427,15 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 48,
+   "versionName": "1.1.48",
+   "date": "2026-12-28",
+   "news": [
+    "Neu: Live-Korrektur. In Apps, die du auswählst, korrigiert Claude jeden fertigen Satz von selbst, sobald du kurz Pause machst. Einschalten unter ⚙ → „Live-Korrektur“",
+    "„Rückgängig“ ist jetzt auch neben langen Meldungen ganz zu sehen"
+   ]
+  },
+  {
    "versionCode": 47,
    "versionName": "1.1.47",
    "date": "2026-12-28",
