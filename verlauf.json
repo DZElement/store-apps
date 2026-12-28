@@ -320,6 +320,14 @@
  ],
  "durak": [
   {
+   "versionCode": 10,
+   "versionName": "2.0.1",
+   "date": "2026-12-28",
+   "news": [
+    "„Neues Spiel“ ist auf dem aufgeklappten Handy oben nicht mehr abgeschnitten"
+   ]
+  },
+  {
    "versionCode": 9,
    "versionName": "2.0",
    "date": "2026-12-26",
