@@ -2,15 +2,15 @@
   "name": "Aurora",
   "kind": "App-Store",
   "packageName": "de.dzelement.dock",
-  "versionCode": 14,
-  "versionName": "0.14",
+  "versionCode": 15,
+  "versionName": "0.15",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-14.apk",
-  "size": 864912,
-  "sha256": "00cf60f86389cb137c669671f7ab19b978e6fbda0225dbef53dead50eff6a8f1",
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-15.apk",
+  "size": 865476,
+  "sha256": "71d5a33f06480f9212c13664800901378aa6ec3b892ea13a2b52809c9aa12b2f",
   "certSha256": "e270aa8d09914c8815df7433683c50a75e6759295d5df9e0e47cfb2dbc601524",
   "news": [
-    "Auf der Startseite nach unten wischen sucht sofort nach Updates"
+    "Neuer Knopf oben neben dem Zahnrad: Damit beendest du Aurora"
   ],
   "icon": "icon.png",
   "image": "bild.jpg",
