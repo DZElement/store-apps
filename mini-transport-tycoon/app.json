@@ -3,11 +3,16 @@
   "kind": "Aufbauspiel",
   "wip": true,
   "packageName": "de.dzelement.minitransporttycoon",
-  "versionCode": 82,
+  "versionCode": 83,
   "versionName": "0.76",
   "minSdk": 24,
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-83/mini-transport-tycoon-83.apk",
+  "size": 66650575,
+  "sha256": "9b385add18b67ae94decab600e7bd116a6b862e6b4828c1ad547af6e995dfd32",
   "certSha256": "83ecb41ca0e11bf493ae6c1f991c16beaf7c47ed0112a5152cd31f4b408ac014",
-  "news": [],
+  "news": [
+    "Erste Version in Aurora"
+  ],
   "icon": "icon.png",
   "image": "bild.jpg",
   "screenshots": [
