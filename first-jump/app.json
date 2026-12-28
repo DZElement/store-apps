@@ -3,17 +3,15 @@
   "kind": "Weltraumspiel",
   "wip": true,
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 98,
-  "versionName": "0.3.98",
+  "versionCode": 99,
+  "versionName": "0.3.99",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-98/first-jump-98.apk",
-  "size": 86286552,
-  "sha256": "5639c7e44b65f17b88f8d88fe5be0b6a5f0567c2c49fde06928e6be3d2a16d37",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-99/first-jump-99.apk",
+  "size": 86286660,
+  "sha256": "fa5a53c62d60980ce69e7cd57379f2dd39d35a44e31fe1cec341b8142be65ac3",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Paketstation in der Drohnenbucht: Eine gelbe Postdrohne bringt Pakete von der Erde, in der Schleuse liegt nichts mehr herum",
-    "Jede Probe hat jetzt einen Grund: ins Regal stellen, weiterfliegen und später das Ergebnis ablesen",
-    "Was die Drohnen draußen auflesen, kommt als Kapsel in dieselbe Station"
+    "Die Ladeanzeige endet jetzt bei 100 %"
   ],
   "icon": "icon.png",
   "image": "bild.jpg",
