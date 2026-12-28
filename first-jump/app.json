@@ -3,15 +3,16 @@
   "kind": "Weltraumspiel",
   "wip": true,
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 99,
-  "versionName": "0.3.99",
+  "versionCode": 100,
+  "versionName": "0.3.100",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-99/first-jump-99.apk",
-  "size": 86286660,
-  "sha256": "fa5a53c62d60980ce69e7cd57379f2dd39d35a44e31fe1cec341b8142be65ac3",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-100/first-jump-100.apk",
+  "size": 86286896,
+  "sha256": "9e74856319cc9f4702e6dd2006a464fefd0827d3c9ace08eaa6980641a9ddc2f",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Die Ladeanzeige endet jetzt bei 100 %"
+    "Aufzug B hält jetzt direkt in der Krankenstation, die Kälteschlafkammern stehen gleich gegenüber",
+    "Sport ist dafür einen Raum weiter gezogen und hat eine Bank am neuen Fenster bekommen"
   ],
   "icon": "icon.png",
   "image": "bild.jpg",
