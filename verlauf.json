@@ -772,5 +772,14 @@
    ]
   }
  ],
- "mini-transport-tycoon": []
+ "mini-transport-tycoon": [
+  {
+   "versionCode": 83,
+   "versionName": "0.76",
+   "date": "2026-12-28",
+   "news": [
+    "Erste Version in Aurora"
+   ]
+  }
+ ]
 }
