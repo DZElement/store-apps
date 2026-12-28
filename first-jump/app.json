@@ -2,15 +2,16 @@
   "name": "First Jump",
   "kind": "Weltraumspiel",
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 85,
-  "versionName": "0.3.85",
+  "versionCode": 86,
+  "versionName": "0.3.86",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-85/first-jump-85.apk",
-  "size": 86221348,
-  "sha256": "0e2512f7b637c40ccdca72632c2a3416124dd583cc467f198b9e44ae804da886",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-86/first-jump-86.apk",
+  "size": 86221748,
+  "sha256": "7e082cfc8ed172d66a6695c6658c0bfd9ab53fa5f209e89d7de67e300336f357",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Im Erinnerungsraum steht das Pult für Licht und Musik nicht mehr vor der Kinoleinwand, sondern am Rand beim Gang"
+    "Große Fenster nach vorne: In elf Räumen im Wohnring blickst du jetzt auf bis zu vier Metern Breite in Flugrichtung hinaus",
+    "Bilder, Uhr und Becher haben dafür neue Plätze an der Wand"
   ],
   "icon": "icon.png",
   "image": "bild.jpg",
