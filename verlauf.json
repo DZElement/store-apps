@@ -1,6 +1,14 @@
 {
  "first-jump": [
   {
+   "versionCode": 89,
+   "versionName": "0.3.89",
+   "date": "2026-12-28",
+   "news": [
+    "Im Hyperraum steht kein Kreis mit harter Kante mehr, die Farben gehen fließend ineinander über"
+   ]
+  },
+  {
    "versionCode": 88,
    "versionName": "0.3.88",
    "date": "2026-12-28",
@@ -225,15 +233,6 @@
    "news": [
     "Kein lautes Pfeifen mehr, wenn der Düsenball im Knoten in einer Ecke klemmt",
     "Türen und Luken flattern nicht mehr, wenn du genau an ihrem Rand schwebst"
-   ]
-  },
-  {
-   "versionCode": 64,
-   "versionName": "0.3.64",
-   "date": "2026-12-26",
-   "news": [
-    "Kein Freeze mehr, wenn du aus dem Cockpit kommst",
-    "Crew, Katzen und deine Kabine sind schon nach dem Ladebildschirm fertig"
    ]
   }
  ],
