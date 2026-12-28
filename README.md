@@ -48,5 +48,6 @@ Hier liegen nur fertige Apps, Bilder und die App-Liste. Kein Quellcode, keine Si
 | `icon`, `image`, `screenshots` | Dateinamen im selben Ordner, `screenshots` ist eine Liste |
 | `variant` | freiwillig, zum Beispiel `-lite`: Updates nur, wenn der installierte `versionName` so endet |
 | `description` | Beschreibung auf der Produktseite |
+| `wip` | freiwillig, `true`: Die App steht ganz unten im Bereich „Heavy Work in Progress“ (ab Aurora 0.16, ältere Versionen zeigen sie als normale App) |
 
 Ohne `apkUrl`, `size`, `sha256` und `certSha256` zeigt Aurora die App als „Bald“ an. Stimmt eine Angabe nicht mit der APK überein, installiert Aurora sie nicht.

@@ -2,15 +2,15 @@
   "name": "Aurora",
   "kind": "App-Store",
   "packageName": "de.dzelement.dock",
-  "versionCode": 15,
-  "versionName": "0.15",
+  "versionCode": 16,
+  "versionName": "0.16",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-15.apk",
-  "size": 865476,
-  "sha256": "71d5a33f06480f9212c13664800901378aa6ec3b892ea13a2b52809c9aa12b2f",
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-16.apk",
+  "size": 865712,
+  "sha256": "5911aa3e3b71968ddcb38c67ccf5f359c2106de0f4cbb7bed2ff2785f66725f5",
   "certSha256": "e270aa8d09914c8815df7433683c50a75e6759295d5df9e0e47cfb2dbc601524",
   "news": [
-    "Neuer Knopf oben neben dem Zahnrad: Damit beendest du Aurora"
+    "Neuer Bereich ganz unten: „Heavy Work in Progress“ für Apps, an denen noch gebaut wird. Er erscheint, sobald die erste App darin liegt"
   ],
   "icon": "icon.png",
   "image": "bild.jpg",
