@@ -460,6 +460,14 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 52,
+   "versionName": "1.1.52",
+   "date": "2026-12-28",
+   "news": [
+    "Neuer Knopf „Beenden“ ganz unten in den Einstellungen (⚙): Die App geht zu, und die Katze macht Pause, bis du Miautokorrekt wieder öffnest"
+   ]
+  },
+  {
    "versionCode": 51,
    "versionName": "1.1.51",
    "date": "2026-12-28",
