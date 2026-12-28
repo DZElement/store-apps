@@ -2,20 +2,18 @@
   "name": "Miautokorrekt",
   "kind": "Textkorrektur",
   "packageName": "de.dzelement.miautokorrekt",
-  "versionCode": 49,
-  "versionName": "1.1.49",
+  "versionCode": 51,
+  "versionName": "1.1.51",
   "minSdk": 29,
   "certSha256": "a556f8c3ca5a60dd22fb336d35b601f09230f35f99c094bc6893b6ae125da5e3",
   "icon": "icon.png",
   "image": "titel.jpg",
   "description": "Deine Schreibkatze: Miautokorrekt macht aus schnell getippten Nachrichten fehlerfreie Texte.\n\nMarkier irgendwo einen Text und tippe im Menü auf „Korrigieren“, oder kopier ihn und öffne die App. Auf Wunsch klingt er danach auch glatter, förmlicher, lockerer oder kürzer, oder er wird übersetzt. Was sich geändert hat, siehst du farbig. Dann setzt du den neuen Text mit einem Tipp ein.\n\nMit der Feld-Erkennung schwebt beim Schreiben eine Katze über der Tastatur: antippen, und der Text wird direkt im Feld korrigiert. Dafür braucht die App die Bedienungshilfe, die du selbst in den Einstellungen einschaltest.\n\nWichtig: Zum Korrigieren braucht die App einen eigenen Claude-API-Schlüssel und Internet. Den Schlüssel trägst du einmal in den Einstellungen ein. Jede Korrektur kostet einen kleinen Betrag, oft weniger als einen Cent. Dein Text wird dafür an Claude geschickt.",
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/miautokorrekt/miautokorrekt-49.apk",
-  "size": 2783380,
-  "sha256": "a79041565c11d23e493bb0819157021c767b9220eaf7167ae935bfefee82807c",
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/miautokorrekt/miautokorrekt-51.apk",
+  "size": 2786780,
+  "sha256": "196c3ac4373117fcbe032d4411911ffaced54d08f8eb43724ce33358e291c178",
   "news": [
-    "Die Live-Korrektur lässt keine Sätze mehr aus, nur weil vor dem Punkt ein Leerzeichen steht oder du einen Satz weiterschreibst",
-    "Eindeutige Fragen bekommen ein Fragezeichen, auch wenn du einen Punkt getippt hast",
-    "Neu unter „Live-Korrektur“: Du siehst, was mit den letzten Sätzen passiert ist"
+    "Vorbereitet für Strg+Shift+Y in DeX: Die App DeX-Schalter kann die Korrektur jetzt anstoßen, sobald sie das auch unterstützt"
   ],
   "screenshots": [
     "5-gross-glaetten.jpg",
