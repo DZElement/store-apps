@@ -410,6 +410,15 @@
  ],
  "neko-kami": [
   {
+   "versionCode": 5,
+   "versionName": "1.1.3",
+   "date": "2026-12-28",
+   "news": [
+    "Story: Solange ein Infofenster offen ist, steht das Spiel still. Tippe, dann geht es los",
+    "Der Bonus-Balken verdeckt oben keine Herzen und keine Punkte mehr"
+   ]
+  },
+  {
    "versionCode": 4,
    "versionName": "1.1.2",
    "date": "2026-12-28",
