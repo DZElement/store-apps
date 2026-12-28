@@ -1,6 +1,16 @@
 {
  "first-jump": [
   {
+   "versionCode": 80,
+   "versionName": "0.3.80",
+   "date": "2026-12-28",
+   "news": [
+    "In der Aussichtskuppel klopft es: Leuchtende Wesen kommen ans Glas. Wer kommt, hängt vom Ort und von der Farbe der neuen Lampe ab",
+    "Besuchst du sie öfter, werden sie Freunde. Das Gästebuch an der Wand merkt sich alle",
+    "Am Fensterrahmen wächst etwas, während du weg bist"
+   ]
+  },
+  {
    "versionCode": 79,
    "versionName": "0.3.79",
    "date": "2026-12-28",
@@ -225,16 +235,6 @@
     "Das Teleskop hat einen eigenen Raum: die Sternwarte, oben am hinteren Knoten des zentralen Tunnels",
     "Die Kuppel hat einen Spalt aus Glas, den du öffnen und schließen kannst",
     "Am Zielpult richtet sich das Teleskop auf dein Reiseziel, dazu gibt es Rotlicht"
-   ]
-  },
-  {
-   "versionCode": 54,
-   "versionName": "0.3.54",
-   "date": "2026-12-26",
-   "news": [
-    "Auftragsziele sind jetzt klar markiert: Vier Lichtwinkel legen sich genau um das Ding",
-    "Pfeile an den Türen und auf dem Merkzettel zeigen dir den Weg",
-    "Bei jedem Handgriff packt deine Hand sichtbar mit an, auch draußen im Raumanzug"
    ]
   }
  ],
