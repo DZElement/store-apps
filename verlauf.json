@@ -1,6 +1,16 @@
 {
  "first-jump": [
   {
+   "versionCode": 90,
+   "versionName": "0.3.90",
+   "date": "2026-12-28",
+   "news": [
+    "Briefe liest und beantwortest du jetzt an Funkpost-Konsolen: in deiner Kabine, im Sportraum, bei den Crewkabinen und im Rückgrat",
+    "Im Cockpit gibt es dafür die neue Monitorseite „Post“",
+    "So kommt die Post an Bord: Eine kleine Postsonde springt dem Schiff nach und funkt die Briefe herüber. Der Briefkasten ist weg"
+   ]
+  },
+  {
    "versionCode": 89,
    "versionName": "0.3.89",
    "date": "2026-12-28",
@@ -224,15 +234,6 @@
    "news": [
     "„Licht aus“ an jeder Konsole: für den Raum, den Zentralteil oder das ganze Schiff",
     "Lichtmenü im Cockpit: Seite „Licht“ auf jedem Monitor, mit Farben nur fürs Cockpit oder überall"
-   ]
-  },
-  {
-   "versionCode": 65,
-   "versionName": "0.3.65",
-   "date": "2026-12-26",
-   "news": [
-    "Kein lautes Pfeifen mehr, wenn der Düsenball im Knoten in einer Ecke klemmt",
-    "Türen und Luken flattern nicht mehr, wenn du genau an ihrem Rand schwebst"
    ]
   }
  ],
