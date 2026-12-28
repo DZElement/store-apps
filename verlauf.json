@@ -640,6 +640,14 @@
  ],
  "dock": [
   {
+   "versionCode": 16,
+   "versionName": "0.16",
+   "date": "2026-12-28",
+   "news": [
+    "Neuer Bereich ganz unten: „Heavy Work in Progress“ für Apps, an denen noch gebaut wird. Er erscheint, sobald die erste App darin liegt"
+   ]
+  },
+  {
    "versionCode": 15,
    "versionName": "0.15",
    "date": "2026-12-28",
