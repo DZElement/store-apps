@@ -1,0 +1,19 @@
+{
+  "name": "Mini Transport Tycoon",
+  "kind": "Aufbauspiel",
+  "wip": true,
+  "packageName": "de.dzelement.minitransporttycoon",
+  "versionCode": 82,
+  "versionName": "0.76",
+  "minSdk": 24,
+  "certSha256": "83ecb41ca0e11bf493ae6c1f991c16beaf7c47ed0112a5152cd31f4b408ac014",
+  "news": [],
+  "icon": "icon.png",
+  "image": "bild.jpg",
+  "screenshots": [
+    "1-park.jpg",
+    "2-zukunft.jpg",
+    "3-gegenwart.jpg"
+  ],
+  "description": "Bau Straßen, Schienen und Linien und sieh zu, wie aus kleinen Dörfern große Städte werden.\n\nDu fängst mit Kutschen an und kommst über fünf Zeitalter bis in die nahe Zukunft. Unterwegs kommen Busse, LKW, Züge, Fähren, Flugzeuge, U-Bahn und Flugtaxis dazu. Orte, die du gut anschließt, wachsen, und alles sieht so aus wie in seiner Zeit. Aufträge und große Projekte bringen dich ins nächste Zeitalter.\n\nDas Spiel ist noch mitten in der Entwicklung: Es ändert sich oft, und es kann Fehler geben. Keine Werbung, keine Anmeldung, läuft ohne Internet."
+}

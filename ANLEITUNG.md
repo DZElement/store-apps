@@ -19,6 +19,7 @@ Jedes Projekt trägt seine neue Version selbst ein. Du darfst dafür direkt auf 
 | `first-jump` | `de.dzelement.firstjump` | `f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b` | Groß, siehe „Große APKs“ |
 | `neko-kami` | `app.nekokami.snakes` | `3fbeb88b6499d6656a7d21eb94a42d44f9af65c5c5545b0377e0d0afdb72deb5` | |
 | `miautokorrekt` | `de.dzelement.miautokorrekt` | `a556f8c3ca5a60dd22fb336d35b601f09230f35f99c094bc6893b6ae125da5e3` | Die volle Version, unter dem Namen der früheren Lite-Version. Nie `de.dzelement.korrektur` nehmen, der Name ist bei Google nicht registriert. Kein API-Schlüssel in der APK |
+| `mini-transport-tycoon` | `de.dzelement.minitransporttycoon` | `83ecb41ca0e11bf493ae6c1f991c16beaf7c47ed0112a5152cd31f4b408ac014` | Groß, siehe „Große APKs“. `"wip": true` stehen lassen, das hält die App unter „Heavy Work in Progress“ |
 
 ## Schritt 1: APK prüfen
 ```sh
