@@ -1,6 +1,15 @@
 {
  "first-jump": [
   {
+   "versionCode": 101,
+   "versionName": "0.3.101",
+   "date": "2026-12-28",
+   "news": [
+    "Gleitschiene: Der Griff bleibt während der Fahrt oben an der Schiene, der Blick nach vorn ist frei",
+    "In der drehenden Aufzughalle bleibt man nicht mehr neben dem Durchgang an der Wand hängen"
+   ]
+  },
+  {
    "versionCode": 100,
    "versionName": "0.3.100",
    "date": "2026-12-28",
@@ -218,18 +227,6 @@
     "Im Hauptmenü gibt es jetzt „Beenden“: Das Spiel speichert und schließt sich",
     "Seid ihr zu mehreren an Bord, verabschiedet es dich vorher von den anderen",
     "Auf schmalen Bildschirmen im Querformat passt das ganze Hauptmenü ins Bild"
-   ]
-  },
-  {
-   "versionCode": 76,
-   "versionName": "0.3.76",
-   "date": "2026-12-27",
-   "news": [
-    "Zu viert an Bord: Freunde im selben WLAN kommen auf dein Schiff und fliegen mit",
-    "Kartentisch im Bad: Mau-Mau für zwei bis vier",
-    "Kugelwurf im Lager, mit der Schwerkraft des Rings",
-    "Funkenjagd im schwerelosen Rückgrat, dazu Schwebeball mit Mitspielern",
-    "Bist du allein, spielen Edda, Tarek und Juna mit"
    ]
   }
  ],
