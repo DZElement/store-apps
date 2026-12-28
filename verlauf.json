@@ -427,6 +427,15 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 45,
+   "versionName": "1.1.45",
+   "date": "2026-12-28",
+   "news": [
+    "Strg+Shift+Y klappt jetzt auch, wenn das Handy deine deutsche Tastatur für eine englische hält",
+    "Neu unter „Katze und Tasten“: Tastenkombination testen"
+   ]
+  },
+  {
    "versionCode": 44,
    "versionName": "1.1.44",
    "date": "2026-12-27",
