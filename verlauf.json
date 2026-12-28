@@ -1,6 +1,17 @@
 {
  "first-jump": [
   {
+   "versionCode": 84,
+   "versionName": "0.3.84",
+   "date": "2026-12-28",
+   "news": [
+    "Schach, Dame und Mühle gegen Freunde im selben WLAN: Einer sitzt auf dem Sofa, einer auf dem neuen Hocker gegenüber",
+    "Vom Hocker aus spielst du auch allein die dunklen Steine gegen den Computer",
+    "Signale klingen beim Suchen weich und tief, statt zu piepen",
+    "Wer zusammen spielt, braucht auf allen Handys diese Version"
+   ]
+  },
+  {
    "versionCode": 83,
    "versionName": "0.3.83",
    "date": "2026-12-28",
@@ -225,16 +236,6 @@
     "Das Puzzle im Atelier legst du jetzt selbst: 12, 24, 48, 70 oder 100 Teile, sieben Bilder",
     "Jedes Bild merkt sich, wie weit du bist. „Rand“ und „Vorlage“ helfen beim Legen",
     "Seit 0.3.58: Kami und Neko rudern beim Schweben mit den Beinen"
-   ]
-  },
-  {
-   "versionCode": 58,
-   "versionName": "0.3.58",
-   "date": "2026-12-26",
-   "news": [
-    "Kami und Neko rudern beim Schweben mit den Beinen, jede in ihrem eigenen Takt",
-    "Die beiden sind jetzt schon beim Laden dabei, der erste Blick auf sie stockt nicht mehr",
-    "Seit 0.3.57: Konsolen für Licht und Musik in jedem Raum"
    ]
   }
  ],
