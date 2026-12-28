@@ -1,6 +1,14 @@
 {
  "first-jump": [
   {
+   "versionCode": 92,
+   "versionName": "0.3.92",
+   "date": "2026-12-28",
+   "news": [
+    "Im Orbit bleibt das Schiff genau so stehen, wie du es drehst: immer dieselbe Seite zum Himmelskörper, auch wenn du durchs Schiff läufst oder später weiterspielst"
+   ]
+  },
+  {
    "versionCode": 91,
    "versionName": "0.3.91",
    "date": "2026-12-28",
@@ -223,16 +231,6 @@
     "Der Aufzug fährt jetzt ruhig geradeaus, nichts wirbelt mehr herum",
     "Dein Blick bleibt, wo du hinschaust, auch beim Ein- und Aussteigen",
     "In der Glasröhre ziehen die Sterne nur noch langsam vorbei"
-   ]
-  },
-  {
-   "versionCode": 67,
-   "versionName": "0.3.67",
-   "date": "2026-12-26",
-   "news": [
-    "Kratzbaum, Federangel und Körbchen im Wohnzimmer: Kami und Neko klettern, kratzen und spielen damit",
-    "Katzenklo im Bad: Sie benutzen es wirklich, du machst sauber",
-    "Kugelbahn im Sportraum und ein Karton im Lager"
    ]
   }
  ],
