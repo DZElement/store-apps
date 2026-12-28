@@ -1,6 +1,15 @@
 {
  "first-jump": [
   {
+   "versionCode": 94,
+   "versionName": "0.3.94",
+   "date": "2026-12-28",
+   "news": [
+    "Das Spiel startet wieder, auch mit älteren Spielständen. Dein Fortschritt bleibt erhalten",
+    "Klappt der Start einmal nicht, gibt es jetzt einen Knopf zum Neuladen"
+   ]
+  },
+  {
    "versionCode": 93,
    "versionName": "0.3.93",
    "date": "2026-12-28",
@@ -222,15 +231,6 @@
    "news": [
     "Kein Dauerrauschen mehr in der Umlaufbahn, etwa bei Barnards Stern",
     "Die Steuerdüsen klingen leiser"
-   ]
-  },
-  {
-   "versionCode": 69,
-   "versionName": "0.3.69",
-   "date": "2026-12-26",
-   "news": [
-    "Dösen ist keine Taste mehr auf dem Cockpit-Monitor",
-    "Dafür sitzt vorn am Pilotensitz ein Griff: Schau nach unten und tippe ihn unterwegs an"
    ]
   }
  ],
