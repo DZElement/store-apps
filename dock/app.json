@@ -14,5 +14,12 @@
   ],
   "icon": "icon.png",
   "image": "bild.jpg",
+  "screenshots": [
+    "1-gross-start.jpg",
+    "2-gross-app-seite.jpg",
+    "3-klein-updates.jpg",
+    "4-klein-laden.jpg",
+    "5-klein-neuigkeiten.jpg"
+  ],
   "description": "Hier findest du alle Apps an einem Ort: laden, aktualisieren, öffnen und löschen. Ohne Anmeldung, ohne Werbung und ohne Tracking."
 }
