@@ -15,13 +15,13 @@
     "Zwei Karten führen weiter weg: Steh auf dem Mond neben dem Wagen von Apollo 17 und auf dem Mars neben dem Rover Spirit"
   ],
   "icon": "icon.png",
-  "image": "bild.jpg",
+  "image": "titel.jpg",
   "description": "Dein Raumschiff, dein Zuhause: Erkunde Planeten und ferne Sterne in deinem Tempo.\n\nDu lebst an Bord der Zugvogel, dem ersten Schiff der Menschheit für die weite Reise. Fliege durch das Sonnensystem und zu 86 benachbarten Sternsystemen, lande mit der Fähre Spatz auf fremden Welten und fahre dort mit dem Rover Floh. Dazwischen richtest du deine Kabine ein, kochst, spielst Schach oder schaust mit der Crew aus dem Fenster. Ein ruhiges Spiel ohne Zeitdruck. Es läuft komplett ohne Internet, mit Fingern, Gamepad oder Tastatur und Maus.",
   "screenshots": [
-    "1-gross-cockpit-erde.jpg",
-    "2-gross-mars-landung.jpg",
-    "3-gross-wohnzimmer.jpg",
-    "4-klein-hauptmenue.jpg",
-    "5-klein-cockpit-erde.jpg"
+    "1-gross-rover-mars.jpg",
+    "2-gross-crew-kombuese.jpg",
+    "3-gross-gewaechshaus.jpg",
+    "4-klein-cockpit-jupiter.jpg",
+    "5-klein-kartenraum.jpg"
   ]
 }
