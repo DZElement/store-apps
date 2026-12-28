@@ -2,16 +2,16 @@
   "name": "First Jump",
   "kind": "Weltraumspiel",
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 78,
-  "versionName": "0.3.78",
+  "versionCode": 79,
+  "versionName": "0.3.79",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-78/first-jump-78.apk",
-  "size": 86144737,
-  "sha256": "773e9eb6920c1061768784d6b00b2cbaed09d05e9f697f5e73478c6732a2da3a",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-79/first-jump-79.apk",
+  "size": 86145349,
+  "sha256": "1f0a466ccee5215364e949164b78c85a7bf07840cce07bc0c40abfd02111a5be",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Im Cockpit siehst du jetzt, was schon abgetastet ist: Ein grüner Haken steht auf den Seiten System, Flug und Ziel",
-    "System und Sterne zählen mit, wie viel du in einem System schon geschafft hast"
+    "Blinkt dir ein fremdes Boot zu, antwortest du mit der leuchtenden Taste „Blinken“ auf dem Pult. Die Monitore bleiben frei",
+    "Im Cockpit siehst du, was schon abgetastet ist: grüne Haken auf System, Flug und Ziel"
   ],
   "icon": "icon.png",
   "image": "bild.jpg",
