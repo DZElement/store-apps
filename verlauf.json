@@ -427,6 +427,14 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 46,
+   "versionName": "1.1.46",
+   "date": "2026-12-28",
+   "news": [
+    "Der Tastentest sagt jetzt, ob Strg+Shift+Y direkt von deiner Tastatur kommt oder von einer anderen App weitergereicht wird"
+   ]
+  },
+  {
    "versionCode": 45,
    "versionName": "1.1.45",
    "date": "2026-12-28",
