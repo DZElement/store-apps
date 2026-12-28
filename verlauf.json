@@ -1,6 +1,16 @@
 {
  "first-jump": [
   {
+   "versionCode": 88,
+   "versionName": "0.3.88",
+   "date": "2026-12-28",
+   "news": [
+    "Das Radio im Cockpit und an den Konsolen läuft wieder, auch wenn dein Schiff einen eigenen Namen hat",
+    "Seite STERNE im Cockpit: „Besucht“ zeigt alle Sterne, bei denen du schon warst. Antippen, „Reise starten“, fertig",
+    "Das Sternenverzeichnis im Kartenraum kann die besuchten Sterne zuerst zeigen"
+   ]
+  },
+  {
    "versionCode": 87,
    "versionName": "0.3.87",
    "date": "2026-12-28",
@@ -224,14 +234,6 @@
    "news": [
     "Kein Freeze mehr, wenn du aus dem Cockpit kommst",
     "Crew, Katzen und deine Kabine sind schon nach dem Ladebildschirm fertig"
-   ]
-  },
-  {
-   "versionCode": 63,
-   "versionName": "0.3.63",
-   "date": "2026-12-26",
-   "news": [
-    "Updates kommen jetzt über Aurora: Der Knopf im Hauptmenü öffnet gleich die richtige Seite"
    ]
   }
  ],
