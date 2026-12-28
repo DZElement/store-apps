@@ -411,6 +411,14 @@
  ],
  "neko-kami": [
   {
+   "versionCode": 4,
+   "versionName": "1.1.2",
+   "date": "2026-12-28",
+   "news": [
+    "Neuer Knopf BEENDEN im Hauptmenü: Er schließt das Spiel ganz. Läuft gerade eine Runde, fragt er vorher nach"
+   ]
+  },
+  {
    "versionCode": 3,
    "versionName": "1.1.1",
    "date": "2026-12-25",
