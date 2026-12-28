@@ -1,6 +1,15 @@
 {
  "first-jump": [
   {
+   "versionCode": 86,
+   "versionName": "0.3.86",
+   "date": "2026-12-28",
+   "news": [
+    "Große Fenster nach vorne: In elf Räumen im Wohnring blickst du jetzt auf bis zu vier Metern Breite in Flugrichtung hinaus",
+    "Bilder, Uhr und Becher haben dafür neue Plätze an der Wand"
+   ]
+  },
+  {
    "versionCode": 85,
    "versionName": "0.3.85",
    "date": "2026-12-28",
@@ -224,16 +233,6 @@
     "Dein getaufter Schiffsname steht jetzt überall: in allen Texten, im Logbuch, auf Bildschirmen, Schildern und Plakaten",
     "Umtaufen geht jederzeit in der Schleuse, alles ändert sich mit",
     "Seit 0.3.61: an der Staffelei selbst malen"
-   ]
-  },
-  {
-   "versionCode": 61,
-   "versionName": "0.3.61",
-   "date": "2026-12-26",
-   "news": [
-    "An der Staffelei im Atelier malst du jetzt selbst: mit Ölfarbe, Aquarell und Stift, frei oder nach einer Vorlage",
-    "Deine Bilder kommen in die Mappe, an die Wand im Atelier und als Deko in jeden Raum, auch in die Kabine",
-    "Seit 0.3.60: Der rote Knopf am Spielautomaten ist frei, und am Modellschiff klingelt eine kleine Uhr, wenn der Kleber trocken ist"
    ]
   }
  ],
