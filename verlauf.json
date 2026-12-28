@@ -1,6 +1,15 @@
 {
  "first-jump": [
   {
+   "versionCode": 102,
+   "versionName": "0.3.102",
+   "date": "2026-12-28",
+   "news": [
+    "Dritte Reihe Postkarten im Erinnerungsraum: Shibuya, Times Square, Central Park im Schnee, ein Wasserfall, der Petersplatz bei Nacht und ein Hafen am See",
+    "Zwei Karten führen weiter weg: Steh auf dem Mond neben dem Wagen von Apollo 17 und auf dem Mars neben dem Rover Spirit"
+   ]
+  },
+  {
    "versionCode": 101,
    "versionName": "0.3.101",
    "date": "2026-12-28",
@@ -217,16 +226,6 @@
    "news": [
     "Im Cockpit siehst du jetzt, was schon abgetastet ist: Ein grüner Haken steht auf den Seiten System, Flug und Ziel",
     "System und Sterne zählen mit, wie viel du in einem System schon geschafft hast"
-   ]
-  },
-  {
-   "versionCode": 77,
-   "versionName": "0.3.77",
-   "date": "2026-12-28",
-   "news": [
-    "Im Hauptmenü gibt es jetzt „Beenden“: Das Spiel speichert und schließt sich",
-    "Seid ihr zu mehreren an Bord, verabschiedet es dich vorher von den anderen",
-    "Auf schmalen Bildschirmen im Querformat passt das ganze Hauptmenü ins Bild"
    ]
   }
  ],
