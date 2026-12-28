@@ -1,6 +1,16 @@
 {
  "first-jump": [
   {
+   "versionCode": 103,
+   "versionName": "0.3.103",
+   "date": "2026-12-28",
+   "news": [
+    "Edda, Tarek und Juna arbeiten jetzt auch: Sie wischen, reparieren, schleppen Kisten, putzen das Aquarium und lesen Werte ab",
+    "Tippst du sie dabei an, erzählen sie etwas dazu, mit 15 neuen gesprochenen Sätzen",
+    "Neu im Schiff: Wartungsklappen zum Öffnen in den Wänden und eine Ecke im Lager für Werkzeugkasten, Wischer und Vorratskiste"
+   ]
+  },
+  {
    "versionCode": 102,
    "versionName": "0.3.102",
    "date": "2026-12-28",
@@ -217,15 +227,6 @@
    "news": [
     "Blinkt dir ein fremdes Boot zu, antwortest du mit der leuchtenden Taste „Blinken“ auf dem Pult. Die Monitore bleiben frei",
     "Im Cockpit siehst du, was schon abgetastet ist: grüne Haken auf System, Flug und Ziel"
-   ]
-  },
-  {
-   "versionCode": 78,
-   "versionName": "0.3.78",
-   "date": "2026-12-28",
-   "news": [
-    "Im Cockpit siehst du jetzt, was schon abgetastet ist: Ein grüner Haken steht auf den Seiten System, Flug und Ziel",
-    "System und Sterne zählen mit, wie viel du in einem System schon geschafft hast"
    ]
   }
  ],
