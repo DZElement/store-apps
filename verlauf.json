@@ -1,6 +1,16 @@
 {
  "first-jump": [
   {
+   "versionCode": 93,
+   "versionName": "0.3.93",
+   "date": "2026-12-28",
+   "news": [
+    "Liegt Kami oder Neko auf deinem Schoß, kannst du sie streicheln: Knopf „Streicheln“ oder die Katze antippen",
+    "Gedrückt halten krault weiter, bis sie sich auf den Rücken dreht",
+    "Im Bett liegen die Katzen jetzt auf der Decke statt darin"
+   ]
+  },
+  {
    "versionCode": 92,
    "versionName": "0.3.92",
    "date": "2026-12-28",
@@ -221,16 +231,6 @@
    "news": [
     "Dösen ist keine Taste mehr auf dem Cockpit-Monitor",
     "Dafür sitzt vorn am Pilotensitz ein Griff: Schau nach unten und tippe ihn unterwegs an"
-   ]
-  },
-  {
-   "versionCode": 68,
-   "versionName": "0.3.68",
-   "date": "2026-12-26",
-   "news": [
-    "Der Aufzug fährt jetzt ruhig geradeaus, nichts wirbelt mehr herum",
-    "Dein Blick bleibt, wo du hinschaust, auch beim Ein- und Aussteigen",
-    "In der Glasröhre ziehen die Sterne nur noch langsam vorbei"
    ]
   }
  ],
