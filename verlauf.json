@@ -1,6 +1,15 @@
 {
  "first-jump": [
   {
+   "versionCode": 95,
+   "versionName": "0.3.95",
+   "date": "2026-12-28",
+   "news": [
+    "Neuer Spielraum hinter der linken Luke am Heck: Würfelball im Glaswürfel für bis zu vier Mitspieler, allein spielt die Crew mit",
+    "Neue Drohnenbucht hinter der unteren Luke: Steuere eine Drohne selbst ums Schiff und hol Eis für den Tank"
+   ]
+  },
+  {
    "versionCode": 94,
    "versionName": "0.3.94",
    "date": "2026-12-28",
@@ -222,15 +231,6 @@
    "news": [
     "Entwirf dein eigenes Logo: am Zeichenbrett hinten links in der Werkstatt, mit Vorlagen, Formen und Stift",
     "Das Logo klebt am Rumpf und weht auf deiner Flagge, auf Gipfeln und als Deko an der Wand"
-   ]
-  },
-  {
-   "versionCode": 70,
-   "versionName": "0.3.70",
-   "date": "2026-12-26",
-   "news": [
-    "Kein Dauerrauschen mehr in der Umlaufbahn, etwa bei Barnards Stern",
-    "Die Steuerdüsen klingen leiser"
    ]
   }
  ],
