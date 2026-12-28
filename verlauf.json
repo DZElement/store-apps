@@ -1,6 +1,14 @@
 {
  "first-jump": [
   {
+   "versionCode": 91,
+   "versionName": "0.3.91",
+   "date": "2026-12-28",
+   "news": [
+    "Über den Fenstern im Wohnring ist kein Spalt mehr, durch den man nach draußen sieht"
+   ]
+  },
+  {
    "versionCode": 90,
    "versionName": "0.3.90",
    "date": "2026-12-28",
@@ -225,15 +233,6 @@
     "Kratzbaum, Federangel und Körbchen im Wohnzimmer: Kami und Neko klettern, kratzen und spielen damit",
     "Katzenklo im Bad: Sie benutzen es wirklich, du machst sauber",
     "Kugelbahn im Sportraum und ein Karton im Lager"
-   ]
-  },
-  {
-   "versionCode": 66,
-   "versionName": "0.3.66",
-   "date": "2026-12-26",
-   "news": [
-    "„Licht aus“ an jeder Konsole: für den Raum, den Zentralteil oder das ganze Schiff",
-    "Lichtmenü im Cockpit: Seite „Licht“ auf jedem Monitor, mit Farben nur fürs Cockpit oder überall"
    ]
   }
  ],
