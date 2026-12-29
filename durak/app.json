@@ -2,17 +2,15 @@
   "name": "Durak",
   "kind": "Kartenspiel",
   "packageName": "de.dzelement.durak",
-  "versionCode": 12,
-  "versionName": "2.2",
+  "versionCode": 13,
+  "versionName": "2.3",
   "minSdk": 26,
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/durak/durak-12.apk",
-  "size": 4325146,
-  "sha256": "4676181a2882fa1abed9920c2a17d1f0b0e8815ff2ba716e42157c5e4fe1524d",
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/durak/durak-13.apk",
+  "size": 4329701,
+  "sha256": "7adbed170e5c69f34831aba8c0cb71dcb653d0ddead4b18d422b28c30f7f6dc4",
   "certSha256": "e6661a74636a942642b9adaaa8951f796a2c337d84afa75f41c18397a3e3f53f",
   "news": [
-    "Durak spricht jetzt sechs Sprachen: Deutsch, Englisch, Spanisch, Französisch, brasilianisches Portugiesisch und Russisch",
-    "Beim ersten Start gilt die Sprache deines Handys, umstellen kannst du sie in den Optionen",
-    "Sprüche am Ende einer Partie bleiben auf schmalen Handys ganz im Bild"
+    "Neue Seite „Lizenzen“ in den Optionen: Sie zeigt, wer Schriften, Klänge und andere Teile von Durak gemacht hat"
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
