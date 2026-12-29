@@ -2,19 +2,19 @@
   "name": "Neko & Kami",
   "kind": "Snake",
   "packageName": "app.nekokami.snakes",
-  "versionCode": 6,
-  "versionName": "1.2",
+  "versionCode": 7,
+  "versionName": "1.2.1",
   "minSdk": 26,
   "icon": "icon.png",
   "image": "titel.jpg",
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/neko-kami/neko-kami-6.apk",
-  "size": 148667,
-  "sha256": "caed35b6fbb8ba053ff6f28ca293dfb63af9469a5e348d44e4a1ca7510f0488b",
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/neko-kami/neko-kami-7.apk",
+  "size": 152875,
+  "sha256": "cd1ef95f00107056eae010a3b184c9b3383ed4b604480d9a4faaf37883fcfd7e",
   "certSha256": "3fbeb88b6499d6656a7d21eb94a42d44f9af65c5c5545b0377e0d0afdb72deb5",
   "news": [
-    "Das Spiel spricht jetzt sechs Sprachen: Deutsch, Englisch, Spanisch, Russisch, brasilianisches Portugiesisch und Französisch",
-    "Beim Start gilt die Sprache deines Handys. Umstellen kannst du sie in den EINSTELLUNGEN",
-    "Kapitelkarten im flachen Querformat: Bild und Text stehen nebeneinander und überlappen nicht mehr"
+    "Der fiese Klingelton in Level 14 hat eine neue, eigene Melodie",
+    "Neu unter MEHR: die Seite LIZENZEN, auch ohne Internet lesbar",
+    "Kleine Textänderungen in allen sechs Sprachen"
   ],
   "description": "Snake wie auf alten Handys, nur mit mehr Seele: Neko wacht mitten in einem alten Handy auf und muss sich durch 20 Level nach draußen fressen.\n\nJedes Level hat seine eigene Idee, vom leeren Akku bis zum fiesen Klingelton. Und dann ist da noch Kami, die zweite Schlange, die dir das Futter wegschnappt. Du kannst auch als Kami spielen. Im freien Modus bestimmst du Tempo, Hindernisse und Extras selbst, spielst zu zweit oder baust eigene Karten.\n\nDazu gibt es 20 Erfolge, eigene Musik und ein paar versteckte Dinge. Du steuerst mit Wischen, Tasten oder Tastatur. Keine Werbung, keine Anmeldung, läuft ohne Internet.",
   "screenshots": [
