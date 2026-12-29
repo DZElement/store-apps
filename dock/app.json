@@ -2,15 +2,15 @@
   "name": "Aurora",
   "kind": "App-Store",
   "packageName": "de.dzelement.dock",
-  "versionCode": 16,
-  "versionName": "0.16",
+  "versionCode": 17,
+  "versionName": "0.17",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-16.apk",
-  "size": 865712,
-  "sha256": "5911aa3e3b71968ddcb38c67ccf5f359c2106de0f4cbb7bed2ff2785f66725f5",
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-17.apk",
+  "size": 867579,
+  "sha256": "03c213f2179e657c9a8636ac13fb85ae9d8350f9f6f71a84c06a9cc8b549bcd0",
   "certSha256": "e270aa8d09914c8815df7433683c50a75e6759295d5df9e0e47cfb2dbc601524",
   "news": [
-    "Neuer Bereich ganz unten: „Heavy Work in Progress“ für Apps, an denen noch gebaut wird. Er erscheint, sobald die erste App darin liegt"
+    "Neue Seite „Lizenzen“ hinter dem Zahnrad: Sie zeigt, welche Schrift und welche Symbole Aurora benutzt. Auch ohne Internet lesbar"
   ],
   "icon": "icon.png",
   "image": "bild.jpg",

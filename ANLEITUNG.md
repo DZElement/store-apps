@@ -9,6 +9,8 @@ Jedes Projekt trägt seine neue Version selbst ein. Du darfst dafür direkt auf 
 - **Der Paketname bleibt gleich.**
 - **Der Signaturschlüssel bleibt gleich.** Erzeuge nie einen neuen. Ist er nicht auffindbar, hör auf und frag den Besitzer.
 - **`versionCode` steigt bei jeder Version**, sonst erscheint kein Update.
+- **Keine fremden Marken und nichts aus fremden Spielen** in Namen, Texten, Bildern und Neuigkeiten, auch keine Vergleiche damit.
+- **Lizenzen:** Die App zeigt alles, was sie von anderen mitbringt, auf einer Seite „Lizenzen“, ohne Internet lesbar.
 - Ändere nur den Ordner deiner eigenen App. Überschreib keine fremden Commits: kein Force-Push. Wird dein Push abgelehnt, hol `main` neu und versuch es noch einmal.
 
 ## Die Apps
