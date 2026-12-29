@@ -15,4 +15,4 @@ paket=$("${tools}aapt2" dump badging "$apk" | sed -n "s/^package: name='\([^']*\
 zert=$("${tools}apksigner" verify --print-certs "$apk" | sed -n 's/^.*certificate SHA-256 digest: //p' | sort -u)
 [ "$zert" = "$(jq -r .certSha256 "$id/app.json")" ] || fehler "Die APK ist anders signiert als bisher."
 gh release view "$name" > /dev/null 2>&1 && fehler "Das Release $name gibt es schon. Nimm einen höheren versionCode."
-gh release create "$name" "$apk" --target main --latest=false --title "$(jq -r .name "$id/app.json") $code" --notes "Kommt über Aurora aufs Handy."
+gh release create "$name" "$apk" --target main --latest=false --title "$(jq -r .name "$id/app.json") $code" --notes "Kommt über Appavia aufs Handy."

@@ -1,4 +1,4 @@
-# Hält verlauf.json aktuell. Daraus zeigt Aurora, was in früheren Versionen einer App neu war.
+# Hält verlauf.json aktuell. Daraus zeigt Appavia, was in früheren Versionen einer App neu war.
 # Die App-Chats müssen dafür nichts tun. Von Hand ändern bringt nichts, die Datei wird jedes Mal neu geschrieben.
 name: Verlauf
 on:

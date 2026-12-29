@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Stellt eine App in den privaten Bereich von Aurora. Anleitung: ANLEITUNG.md, "Private Apps".
+"""Stellt eine App in den privaten Bereich von Appavia. Anleitung: ANLEITUNG.md, "Private Apps".
 
     python3 privat/einstellen.py ORDNER --hoch         prüfen, verschlüsseln und veröffentlichen
     python3 privat/einstellen.py ORDNER                dasselbe ohne Veröffentlichen
@@ -100,7 +100,7 @@ def hoch(kennung):
         with urllib.request.urlopen(QUELLE.replace("/main/", f"/{stand}/") + name) as antwort:
             if antwort.read() != (HIER / name).read_bytes():
                 sys.exit("Öffentlich liegt etwas anderes als hier. Prüf den letzten Commit.")
-    print("Veröffentlicht. Aurora zeigt es innerhalb einer Minute an, wenn der Bereich offen ist.")
+    print("Veröffentlicht. Appavia zeigt es innerhalb einer Minute an, wenn der Bereich offen ist.")
 
 
 def merke_verlauf(ordner, a):
@@ -137,7 +137,7 @@ def main():
     if not all(re.fullmatch("[A-Za-z0-9_-]{87}", c) for c in codes):
         sys.exit("In privat/handys.json steht ein beschädigter Code. Ein Code hat 87 Zeichen.")
     if not codes:
-        sys.exit("In privat/handys.json steht noch kein Code. Der Besitzer bekommt ihn in Aurora im privaten Bereich.")
+        sys.exit("In privat/handys.json steht noch kein Code. Der Besitzer bekommt ihn in Appavia im privaten Bereich.")
     a = json.loads((ordner / "app.json").read_text())
     apks = [ordner / a["apk"]] if a.get("apk") else list(ordner.glob("*.apk"))
     if len(apks) != 1 or not apks[0].is_file():

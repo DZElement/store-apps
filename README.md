@@ -1,28 +1,29 @@
-# Aurora
+# Appavia
 
 Ein kleiner App-Store mit selbst gemachten Apps und Spielen für Android. Kostenlos, ohne Werbung, ohne Anmeldung und ohne Tracking.
 
-**[Aurora herunterladen](https://raw.githubusercontent.com/DZElement/store-apps/main/dock/aurora.apk)** (ab Android 10)
+**[Appavia herunterladen](https://raw.githubusercontent.com/DZElement/store-apps/main/dock/aurora.apk)** (ab Android 10)
 
-<img src="bilder/aurora.jpg" alt="Aurora auf dem kleinen und dem großen Bildschirm" width="720">
+<img src="bilder/appavia.jpg" alt="Appavia auf dem kleinen und dem großen Bildschirm" width="720">
 
 ## Das gibt es
 | | App | Was es ist |
 |---|---|---|
 | <img src="farkle/icon.png" width="56" alt=""> | **Farkle** | Würfelspiel im Mittelalter: Jeder Punkt bringt dein Schwein näher ans Ziel |
 | <img src="durak/icon.png" width="56" alt=""> | **Durak** | Kartenspiel: Werde alle Karten los, sonst bist du der Dummkopf mit der Narrenkappe |
-| <img src="first-jump/icon.png" width="56" alt=""> | **First Jump** | Ruhiges Weltraumspiel: Erkunde Planeten und ferne Sterne in deinem Raumschiff |
+| <img src="first-jump/icon.png" width="56" alt=""> | **Ad Auroram – First Jump** | Ruhiges Weltraumspiel: Erkunde Planeten und ferne Sterne in deinem Raumschiff |
 | <img src="neko-kami/icon.png" width="56" alt=""> | **Neko & Kami** | Snake im Look alter Handys, mit Geschichte in 20 Leveln |
 | <img src="miautokorrekt/icon.png" width="56" alt=""> | **Miautokorrekt** | Verbessert deine Texte. Braucht einen eigenen Claude-API-Schlüssel |
+| <img src="mini-transport-tycoon/icon.png" width="56" alt=""> | **Traffolino** | Aufbauspiel: Aus kleinen Dörfern werden mit Straßen, Schienen und Linien große Städte. Noch in Arbeit |
 
 ## So geht es los
-1. Lade Aurora herunter und öffne die Datei.
+1. Lade Appavia herunter und öffne die Datei.
 2. Fragt Android, ob dein Browser Apps installieren darf, erlaube es.
-3. Öffne Aurora, such dir eine App aus und tippe auf „Laden“. Updates zeigt dir Aurora selbst an.
+3. Öffne Appavia, such dir eine App aus und tippe auf „Laden“. Updates zeigt dir Appavia selbst an.
 
 Samsung blockiert die Installation? Schalte in den Einstellungen „Automatische Sperre“ kurz aus und danach wieder ein.
 
-Aurora prüft vor jeder Installation, ob die Datei vollständig und unverändert ist.
+Appavia prüft vor jeder Installation, ob die Datei vollständig und unverändert ist.
 
 ---
 
@@ -31,9 +32,9 @@ Hier liegen nur fertige Apps, Bilder und die App-Liste. Kein Quellcode, keine Si
 
 - [ANLEITUNG.md](ANLEITUNG.md): eine neue Version in den Store bringen
 - [EINLADUNG.md](EINLADUNG.md): Nachricht für neue Nutzer
-- `apps.json`: welche Apps Aurora zeigt, in dieser Reihenfolge
+- `apps.json`: welche Apps Appavia zeigt, in dieser Reihenfolge
 - `<id>/app.json`: Angaben zu einer App, daneben Symbol, Bilder und kleine APKs. Große APKs (ab etwa 10 MB) liegen an einem Release
-- `dock` ist Aurora selbst, so hieß der Store bis 0.4
+- `dock` ist Appavia selbst, so hieß der Store bis 0.4, bis 0.17 dann Aurora. Deshalb heißt auch die Datei `dock/aurora.apk` noch so
 - `verlauf.json`: was in früheren Versionen neu war. GitHub schreibt sie nach jeder Änderung neu (`.github/verlauf.py`)
 
 ## Felder in app.json
@@ -48,6 +49,6 @@ Hier liegen nur fertige Apps, Bilder und die App-Liste. Kein Quellcode, keine Si
 | `icon`, `image`, `screenshots` | Dateinamen im selben Ordner, `screenshots` ist eine Liste |
 | `variant` | freiwillig, zum Beispiel `-lite`: Updates nur, wenn der installierte `versionName` so endet |
 | `description` | Beschreibung auf der Produktseite |
-| `wip` | freiwillig, `true`: Die App steht ganz unten im Bereich „Heavy Work in Progress“ (ab Aurora 0.16, ältere Versionen zeigen sie als normale App) |
+| `wip` | freiwillig, `true`: Die App steht ganz unten im Bereich „Heavy Work in Progress“ (ab Appavia 0.16, ältere Versionen zeigen sie als normale App) |
 
-Ohne `apkUrl`, `size`, `sha256` und `certSha256` zeigt Aurora die App als „Bald“ an. Stimmt eine Angabe nicht mit der APK überein, installiert Aurora sie nicht.
+Ohne `apkUrl`, `size`, `sha256` und `certSha256` zeigt Appavia die App als „Bald“ an. Stimmt eine Angabe nicht mit der APK überein, installiert Appavia sie nicht.

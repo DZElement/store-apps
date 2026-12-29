@@ -1,6 +1,6 @@
 # Neue Version in den Store bringen
 
-Für die Claude-Chats der einzelnen App-Projekte. Der Store heißt **Aurora** (bis 0.4 „Dock“) und liest dieses Repo. Was hier auf `main` liegt, wird den Nutzern innerhalb weniger Minuten angeboten.
+Für die Claude-Chats der einzelnen App-Projekte. Der Store heißt **Appavia** (bis 0.4 „Dock“, bis 0.17 „Aurora“; Dateien und Adressen mit `dock` und `aurora` heißen weiter so) und liest dieses Repo. Was hier auf `main` liegt, wird den Nutzern innerhalb weniger Minuten angeboten.
 
 Jedes Projekt trägt seine neue Version selbst ein. Du darfst dafür direkt auf `main` schreiben, aber nur im Ordner deiner eigenen App. Stell nur eine Version bereit, die der Besitzer in deinem Chat freigegeben hat.
 
@@ -47,18 +47,18 @@ Passt der Paketname oder das Zertifikat nicht zur Tabelle, stell die Version nic
 "news": ["Was neu ist, kurz und für Spieler verständlich"]
 ```
 
-4. APK und `app.json` kommen in **denselben Commit** auf `main`. Kurz danach ergänzt GitHub selbst `verlauf.json`, daraus zeigt Aurora die früheren Neuigkeiten. Schreib in `news` deshalb nur, was in dieser Version neu ist, und nichts über ältere.
-5. Aurora zeigt die neue Version innerhalb einer Minute, sobald sie auf `main` liegt. Lade die APK ohne Anmeldung von `apkUrl` und vergleich die Prüfsumme. Gib jeder APK einen neuen Dateinamen, denn unter einem alten liefert GitHub bis zu 5 Minuten lang die vorige Datei.
+4. APK und `app.json` kommen in **denselben Commit** auf `main`. Kurz danach ergänzt GitHub selbst `verlauf.json`, daraus zeigt Appavia die früheren Neuigkeiten. Schreib in `news` deshalb nur, was in dieser Version neu ist, und nichts über ältere.
+5. Appavia zeigt die neue Version innerhalb einer Minute, sobald sie auf `main` liegt. Lade die APK ohne Anmeldung von `apkUrl` und vergleich die Prüfsumme. Gib jeder APK einen neuen Dateinamen, denn unter einem alten liefert GitHub bis zu 5 Minuten lang die vorige Datei.
 
-`apkUrl` muss mit `https://github.com/DZElement/` oder `https://raw.githubusercontent.com/DZElement/store-apps/main/` beginnen und ohne Anmeldung abrufbar sein. Alles andere lehnt Aurora ab. Was die übrigen Felder bedeuten, steht im [README](README.md).
+`apkUrl` muss mit `https://github.com/DZElement/` oder `https://raw.githubusercontent.com/DZElement/store-apps/main/` beginnen und ohne Anmeldung abrufbar sein. Alles andere lehnt Appavia ab. Was die übrigen Felder bedeuten, steht im [README](README.md).
 
 ## Große APKs
-Ab etwa 10 MB liegt die APK an einem Release dieses Repos, sonst wird es mit jeder Version größer. Chats dürfen keine Releases anlegen, das macht GitHub für dich. Beispiel für `first-jump`, versionCode 63:
+Ab etwa 10 MB liegt die APK an einem Release dieses Repos, sonst wird es mit jeder Version größer. Chats dürfen keine Releases anlegen, das macht GitHub für dich. Beispiel für `first-jump` (Ad Auroram), versionCode 63:
 
 ```sh
 git fetch origin main && git checkout -B apk/first-jump-63 origin/main
 cp /pfad/zur/fertigen.apk first-jump-63.apk
-git add first-jump-63.apk && git commit -m "First Jump 63"
+git add first-jump-63.apk && git commit -m "Ad Auroram 63"
 git push origin apk/first-jump-63
 git checkout main
 ```
@@ -76,7 +76,7 @@ Meist ist `DZElement/store-apps` in deinem Projekt noch nicht als Repo hinzugef�
 Leg die fertige APK in das Repo deiner App, zum Beispiel unter `apk/`, und gib dem Besitzer diesen Block zum Einfügen in den Chat des Store-Projekts:
 
 ```
-Neue Version für Aurora
+Neue Version für Appavia
 App:
 Repo, Branch und Pfad der APK:
 Paketname:
@@ -129,7 +129,7 @@ Entfernen: `python3 privat/einstellen.py --weg KENNUNG --hoch`
 
 `privat/handys.json` enthält die öffentlichen Codes der Handys, die mitlesen dürfen. Trag dort nur einen Code ein, den der Besitzer dir selbst gegeben hat. Nach einer Änderung müssen alle privaten Apps neu eingestellt werden.
 
-## Nur für Aurora selbst
+## Nur für Appavia selbst
 `dock/aurora.apk` ist immer eine Kopie der neuesten Version. Darauf zeigt der feste Download-Link für neue Nutzer. Überschreib sie bei jeder Version im selben Commit. `apkUrl` zeigt weiter auf `dock-<versionCode>.apk`.
 
 ## Eine neue App

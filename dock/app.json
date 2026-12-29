@@ -1,16 +1,17 @@
 {
-  "name": "Aurora",
+  "name": "Appavia",
   "kind": "App-Store",
   "packageName": "de.dzelement.dock",
-  "versionCode": 17,
-  "versionName": "0.17",
+  "versionCode": 18,
+  "versionName": "0.18",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-17.apk",
-  "size": 867579,
-  "sha256": "03c213f2179e657c9a8636ac13fb85ae9d8350f9f6f71a84c06a9cc8b549bcd0",
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-18.apk",
+  "size": 1217918,
+  "sha256": "ef271653410400149a40e3e28a178968be1e9ebfd7c8c4fc62e96b552d7009db",
   "certSha256": "e270aa8d09914c8815df7433683c50a75e6759295d5df9e0e47cfb2dbc601524",
   "news": [
-    "Neue Seite „Lizenzen“ hinter dem Zahnrad: Sie zeigt, welche Schrift und welche Symbole Aurora benutzt. Auch ohne Internet lesbar"
+    "Aurora heißt jetzt Appavia, weil es schon einen anderen Store mit dem Namen Aurora gibt. Deine Apps, Einstellungen und der Download-Link bleiben gleich",
+    "Traffolino und Ad Auroram stehen mit neuen Namen und Bildern bereit, auch wenn du gerade offline bist"
   ],
   "icon": "icon.png",
   "image": "bild.jpg",
