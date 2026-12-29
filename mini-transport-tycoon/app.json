@@ -3,17 +3,15 @@
   "kind": "Aufbauspiel",
   "wip": true,
   "packageName": "de.dzelement.traffolino",
-  "versionCode": 104,
-  "versionName": "0.97",
+  "versionCode": 105,
+  "versionName": "0.98",
   "minSdk": 24,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-104/mini-transport-tycoon-104.apk",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-105/mini-transport-tycoon-105.apk",
   "size": 97268505,
-  "sha256": "0d45504d70524502632f4ac365b5dd97f399fecbf2d9bd0809b7f39b0bb78c08",
+  "sha256": "0b43c5d10c5849452348f607a9e5e3e17f0f25d82c1d3ed2c339747e8e99728f",
   "certSha256": "83ecb41ca0e11bf493ae6c1f991c16beaf7c47ed0112a5152cd31f4b408ac014",
   "news": [
-    "Warenaufträge sind kleiner, je länger die Warenkette ist",
-    "Beim Zeitalterwechsel steht jetzt, was mit alten Wagen und Häusern passiert",
-    "Ein Tipp auf einen Halt unter dem Ortsnamen öffnet seine Karte"
+    "Rechts oben steht jetzt auch die Rechenzeit in Millisekunden, das hilft bei der Suche nach Rucklern"
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
