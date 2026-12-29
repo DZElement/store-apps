@@ -3,16 +3,16 @@
   "kind": "Weltraumspiel",
   "wip": true,
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 130,
-  "versionName": "0.3.130",
+  "versionCode": 131,
+  "versionName": "0.3.131",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-130/first-jump-130.apk",
-  "size": 94422577,
-  "sha256": "64981272949e27fbad766f2ee13e96d53c704e642651ffb0a41037becd62cfe0",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-131/first-jump-131.apk",
+  "size": 94425575,
+  "sha256": "b6e52f88af42b51cc8347b811c4f740a4b4d158241d7eb7239a3c72a55957d57",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Das Aquarium im Wohnzimmer ist jetzt ein kleines Korallenriff mit Salzwasser: neue Fische, Seepferdchen, Seestern, Korallen und Seegras",
-    "Auch Korallen und Pflanzen lassen sich antippen, manche zucken dabei zusammen"
+    "Der Greifarm an der Werkstatt ist jetzt drinnen und draußen derselbe: Er sitzt außen am Schiff, und beim Weltraumspaziergang siehst du ihn samt Korb",
+    "Aus dem Werkstattfenster schaust du frei ins All, vorher stand dort eine Wand"
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
