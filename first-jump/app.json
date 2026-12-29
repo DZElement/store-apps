@@ -10,7 +10,9 @@
   "size": 95557465,
   "sha256": "47d599bde15114908268c8acedd9d20b21cc471e480e7d66183dbb335c7d256c",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
-  "news": "Schönerer Bug: Das Schiff hat vorn eine glatte, durchgehende Form, das Glas spiegelt, und dahinter siehst du von außen das echte Cockpit.",
+  "news": [
+    "Schönerer Bug: Das Schiff hat vorn eine glatte, durchgehende Form, das Glas spiegelt, und dahinter siehst du von außen das echte Cockpit."
+  ],
   "icon": "icon.png",
   "image": "titel.jpg",
   "description": "Dein Raumschiff, dein Zuhause: Erkunde Planeten und ferne Sterne in deinem Tempo.\n\nDu lebst an Bord der Zugvogel, dem ersten Schiff der Menschheit für die weite Reise. Fliege durch das Sonnensystem und zu 86 benachbarten Sternsystemen, lande mit der Fähre Spatz auf fremden Welten und fahre dort mit dem Rover Floh. Dazwischen richtest du deine Kabine ein, kochst, spielst Schach oder schaust mit der Crew aus dem Fenster. Ein ruhiges Spiel ohne Zeitdruck. Es läuft komplett ohne Internet, mit Fingern, Gamepad oder Tastatur und Maus.",
