@@ -736,6 +736,15 @@
  ],
  "dock": [
   {
+   "versionCode": 18,
+   "versionName": "0.18",
+   "date": "2026-12-29",
+   "news": [
+    "Aurora heißt jetzt Appavia, weil es schon einen anderen Store mit dem Namen Aurora gibt. Deine Apps, Einstellungen und der Download-Link bleiben gleich",
+    "Traffolino und Ad Auroram stehen mit neuen Namen und Bildern bereit, auch wenn du gerade offline bist"
+   ]
+  },
+  {
    "versionCode": 17,
    "versionName": "0.17",
    "date": "2026-12-29",
