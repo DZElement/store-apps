@@ -508,6 +508,15 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 61,
+   "versionName": "1.1.61",
+   "date": "2026-12-29",
+   "news": [
+    "Miautokorrekt heißt jetzt Meowcorrect. Alle Daten und Einstellungen bleiben",
+    "Die eigene Tastatur heißt jetzt Meowboard"
+   ]
+  },
+  {
    "versionCode": 60,
    "versionName": "1.1.60",
    "date": "2026-12-29",
@@ -722,15 +731,6 @@
     "Hattest du die Lite-Version? Sie wird mit diesem Update zur vollen Version",
     "Hattest du schon die volle Version (bis 1.1.32)? Die neue erscheint daneben. Übertrag deine Sicherung und lösch dann die alte",
     "Updates öffnen sich jetzt direkt in Aurora"
-   ]
-  },
-  {
-   "versionCode": 32,
-   "versionName": "1.1.32",
-   "date": "2026-12-25",
-   "news": [
-    "Jetzt die volle Version mit schwebender Katze: korrigiert direkt im Textfeld",
-    "Die Lite-Version gibt es nicht mehr. Hast du sie noch, lösch sie einfach"
    ]
   }
  ],
