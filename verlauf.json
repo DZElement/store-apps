@@ -895,6 +895,16 @@
  ],
  "mini-transport-tycoon": [
   {
+   "versionCode": 103,
+   "versionName": "0.96",
+   "date": "2026-12-29",
+   "news": [
+    "Das Bild ist auf vollen Karten ruhiger",
+    "Neuer linker Rand mit Bildern für Häuser und Verkehr, viele Linien klappen zusammen",
+    "Fähren gibt es nur noch, wo keine Brücke geht. Neue Inselkarten haben dafür entlegene Orte"
+   ]
+  },
+  {
    "versionCode": 102,
    "versionName": "0.95",
    "date": "2026-12-29",
