@@ -1,6 +1,15 @@
 {
  "first-jump": [
   {
+   "versionCode": 127,
+   "versionName": "0.3.127",
+   "date": "2026-12-29",
+   "news": [
+    "Weltraumspaziergang: Unter jeder Markierung steht jetzt, was es ist, was du dort tun kannst und wie weit es ist. Erledigte Markierungen verschwinden",
+    "Draußen passiert wirklich etwas: Wisch den Staub vom Schiffsnamen, klopf ans Gewächshaus oder schau in die Kuppel"
+   ]
+  },
+  {
    "versionCode": 126,
    "versionName": "0.3.126",
    "date": "2026-12-29",
@@ -219,15 +228,6 @@
    "news": [
     "Dritte Reihe Postkarten im Erinnerungsraum: Shibuya, Times Square, Central Park im Schnee, ein Wasserfall, der Petersplatz bei Nacht und ein Hafen am See",
     "Zwei Karten führen weiter weg: Steh auf dem Mond neben dem Wagen von Apollo 17 und auf dem Mars neben dem Rover Spirit"
-   ]
-  },
-  {
-   "versionCode": 101,
-   "versionName": "0.3.101",
-   "date": "2026-12-28",
-   "news": [
-    "Gleitschiene: Der Griff bleibt während der Fahrt oben an der Schiene, der Blick nach vorn ist frei",
-    "In der drehenden Aufzughalle bleibt man nicht mehr neben dem Durchgang an der Wand hängen"
    ]
   }
  ],
