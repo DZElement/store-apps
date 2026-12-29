@@ -3,15 +3,15 @@
   "kind": "Weltraumspiel",
   "wip": true,
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 136,
-  "versionName": "0.3.136",
+  "versionCode": 137,
+  "versionName": "0.3.137",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-136/first-jump-136.apk",
-  "size": 95557465,
-  "sha256": "47d599bde15114908268c8acedd9d20b21cc471e480e7d66183dbb335c7d256c",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-137/first-jump-137.apk",
+  "size": 94592925,
+  "sha256": "716cf64a07e0b11e6b372a8095b805f060101fd7b849a0438f3ffeec3268b901",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Schönerer Bug: Das Schiff hat vorn eine glatte, durchgehende Form, das Glas spiegelt, und dahinter siehst du von außen das echte Cockpit."
+    "Neues Video beim Laden: Es zeigt das Schiff, wie es heute aussieht, mit neuem Bug und neuen Fenstern. Die Wolken springen dabei nicht mehr."
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
