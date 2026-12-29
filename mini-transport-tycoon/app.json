@@ -3,15 +3,17 @@
   "kind": "Aufbauspiel",
   "wip": true,
   "packageName": "de.dzelement.minitransporttycoon",
-  "versionCode": 83,
-  "versionName": "0.76",
+  "versionCode": 84,
+  "versionName": "0.77",
   "minSdk": 24,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-83/mini-transport-tycoon-83.apk",
-  "size": 66650575,
-  "sha256": "9b385add18b67ae94decab600e7bd116a6b862e6b4828c1ad547af6e995dfd32",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-84/mini-transport-tycoon-84.apk",
+  "size": 76559610,
+  "sha256": "c4e79d05044dd9285e3b09271c92d7f00e7abf3b9be420626613e45c89c255df",
   "certSha256": "83ecb41ca0e11bf493ae6c1f991c16beaf7c47ed0112a5152cd31f4b408ac014",
   "news": [
-    "Erste Version in Aurora"
+    "Gleisdreieck: Verbinde zwei Gleise direkt miteinander, dann fährt der Zug abwechselnd in beide Richtungen",
+    "Schienen lassen sich viel flüssiger ziehen, auch über das Meer",
+    "Das Auge über dem Baukasten macht alle Häuser flach oder färbt die Straßen nach Verkehr"
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
