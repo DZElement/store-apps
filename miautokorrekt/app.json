@@ -2,20 +2,19 @@
   "name": "Miautokorrekt",
   "kind": "Textkorrektur",
   "packageName": "de.dzelement.miautokorrekt",
-  "versionCode": 55,
-  "versionName": "1.1.55",
+  "versionCode": 56,
+  "versionName": "1.1.56",
   "minSdk": 29,
   "certSha256": "a556f8c3ca5a60dd22fb336d35b601f09230f35f99c094bc6893b6ae125da5e3",
   "icon": "icon.png",
   "image": "titel.jpg",
   "description": "Deine Schreibkatze: Miautokorrekt macht aus schnell getippten Nachrichten fehlerfreie Texte.\n\nMarkier irgendwo einen Text und tippe im Menü auf „Korrigieren“, oder kopier ihn und öffne die App. Auf Wunsch klingt er danach auch glatter, förmlicher, lockerer oder kürzer, oder er wird übersetzt. Was sich geändert hat, siehst du farbig. Dann setzt du den neuen Text mit einem Tipp ein.\n\nMit der Feld-Erkennung schwebt beim Schreiben eine Katze über der Tastatur: antippen, und der Text wird direkt im Feld korrigiert. Dafür braucht die App die Bedienungshilfe, die du selbst in den Einstellungen einschaltest.\n\nWichtig: Zum Korrigieren braucht die App einen eigenen Claude-API-Schlüssel und Internet. Den Schlüssel trägst du einmal in den Einstellungen ein. Jede Korrektur kostet einen kleinen Betrag, oft weniger als einen Cent. Dein Text wird dafür an Claude geschickt.",
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/miautokorrekt/miautokorrekt-55.apk",
-  "size": 2838156,
-  "sha256": "f4f97a498de2f1b3fc30fd13b1dd67ad208542be05a06aed39a8ac21ba82a527",
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/miautokorrekt/miautokorrekt-56.apk",
+  "size": 2855467,
+  "sha256": "2cdcd92edfa7471e6dedb958b2f7f12338bc66a32eb5f5ec21caf380969b6559",
   "news": [
-    "Neues Einrichtungstutorial: Die Katze führt dich beim ersten Start Schritt für Schritt durch alles",
-    "Du kannst sie dabei gleich an einem Beispiel ausprobieren",
-    "Schon eingerichtet? Das Tutorial findest du unter ⚙ → „Einrichtung“"
+    "Neue Seite „Lizenzen“ unter ⚙: Sie zeigt, was in der App von anderen stammt, auch ohne Internet",
+    "Neue Nutzer starten mit einem leeren Wörterbuch, deins bleibt, wie es ist"
   ],
   "screenshots": [
     "1-klein-vertippt.jpg",
