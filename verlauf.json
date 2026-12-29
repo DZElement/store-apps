@@ -827,6 +827,16 @@
  ],
  "mini-transport-tycoon": [
   {
+   "versionCode": 84,
+   "versionName": "0.77",
+   "date": "2026-12-29",
+   "news": [
+    "Gleisdreieck: Verbinde zwei Gleise direkt miteinander, dann fährt der Zug abwechselnd in beide Richtungen",
+    "Schienen lassen sich viel flüssiger ziehen, auch über das Meer",
+    "Das Auge über dem Baukasten macht alle Häuser flach oder färbt die Straßen nach Verkehr"
+   ]
+  },
+  {
    "versionCode": 83,
    "versionName": "0.76",
    "date": "2026-12-28",
