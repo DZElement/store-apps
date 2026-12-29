@@ -3,15 +3,16 @@
   "kind": "Weltraumspiel",
   "wip": true,
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 126,
-  "versionName": "0.3.126",
+  "versionCode": 127,
+  "versionName": "0.3.127",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-126/first-jump-126.apk",
-  "size": 94371990,
-  "sha256": "cf4e2db78303e7c2d47a6efa4a3c29631aca4e87cfea9c6e7c2bbc12adf53e3c",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-127/first-jump-127.apk",
+  "size": 94383583,
+  "sha256": "b94beda5b95bb9143da3b3783ab02eb6b859bc0ebf119fc7f16e9f3688f7fa4c",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Der Kartenraum ist aus einem Guss: Auf beiden Seiten sitzen alle Bildschirme und Geräte in einer durchgehenden Instrumentenwand, jedes in seinem eigenen Feld"
+    "Weltraumspaziergang: Unter jeder Markierung steht jetzt, was es ist, was du dort tun kannst und wie weit es ist. Erledigte Markierungen verschwinden",
+    "Draußen passiert wirklich etwas: Wisch den Staub vom Schiffsnamen, klopf ans Gewächshaus oder schau in die Kuppel"
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
