@@ -1,6 +1,14 @@
 {
  "first-jump": [
   {
+   "versionCode": 128,
+   "versionName": "0.3.128",
+   "date": "2026-12-29",
+   "news": [
+    "Kleine Aufträge gehen weiter: Nach dem ersten Flugauftrag schickt die Werft immer wieder einen neuen Zettel ans Klemmbrett. Fotografieren, Proben holen, Pip losschicken, Päckchen ausliefern, alles freiwillig und ohne Frist"
+   ]
+  },
+  {
    "versionCode": 127,
    "versionName": "0.3.127",
    "date": "2026-12-29",
@@ -219,15 +227,6 @@
     "Edda, Tarek und Juna arbeiten jetzt auch: Sie wischen, reparieren, schleppen Kisten, putzen das Aquarium und lesen Werte ab",
     "Tippst du sie dabei an, erzählen sie etwas dazu, mit 15 neuen gesprochenen Sätzen",
     "Neu im Schiff: Wartungsklappen zum Öffnen in den Wänden und eine Ecke im Lager für Werkzeugkasten, Wischer und Vorratskiste"
-   ]
-  },
-  {
-   "versionCode": 102,
-   "versionName": "0.3.102",
-   "date": "2026-12-28",
-   "news": [
-    "Dritte Reihe Postkarten im Erinnerungsraum: Shibuya, Times Square, Central Park im Schnee, ein Wasserfall, der Petersplatz bei Nacht und ein Hafen am See",
-    "Zwei Karten führen weiter weg: Steh auf dem Mond neben dem Wagen von Apollo 17 und auf dem Mars neben dem Rover Spirit"
    ]
   }
  ],
