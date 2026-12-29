@@ -3,16 +3,15 @@
   "kind": "Weltraumspiel",
   "wip": true,
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 125,
-  "versionName": "0.3.125",
+  "versionCode": 126,
+  "versionName": "0.3.126",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-125/first-jump-125.apk",
-  "size": 94371202,
-  "sha256": "eb538f571e06e929979ee14b8d9d65683199c920066d24701012b0696709f348",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-126/first-jump-126.apk",
+  "size": 94371990,
+  "sha256": "cf4e2db78303e7c2d47a6efa4a3c29631aca4e87cfea9c6e7c2bbc12adf53e3c",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Dein Arm ist bei Handgriffen im Schiff nicht mehr viel zu lang und kommt natürlich von unten ins Bild",
-    "Draußen trägst du jetzt gepolsterte Handschuhe und Ärmel eines Raumanzugs statt grauer Roboterhände"
+    "Der Kartenraum ist aus einem Guss: Auf beiden Seiten sitzen alle Bildschirme und Geräte in einer durchgehenden Instrumentenwand, jedes in seinem eigenen Feld"
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
