@@ -511,6 +511,15 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 57,
+   "versionName": "1.1.57",
+   "date": "2026-12-29",
+   "news": [
+    "Neu: Statt Claude kannst du auch GPT, Gemini oder Mistral nehmen, mit deinem eigenen Schlüssel von OpenRouter (⚙ → „KI und Kosten“)",
+    "Claude bleibt voreingestellt, dein Schlüssel und deine Einstellungen bleiben, wie sie sind"
+   ]
+  },
+  {
    "versionCode": 56,
    "versionName": "1.1.56",
    "date": "2026-12-29",
