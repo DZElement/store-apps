@@ -1,6 +1,15 @@
 {
  "first-jump": [
   {
+   "versionCode": 131,
+   "versionName": "0.3.131",
+   "date": "2026-12-29",
+   "news": [
+    "Der Greifarm an der Werkstatt ist jetzt drinnen und draußen derselbe: Er sitzt außen am Schiff, und beim Weltraumspaziergang siehst du ihn samt Korb",
+    "Aus dem Werkstattfenster schaust du frei ins All, vorher stand dort eine Wand"
+   ]
+  },
+  {
    "versionCode": 130,
    "versionName": "0.3.130",
    "date": "2026-12-29",
@@ -214,16 +223,6 @@
    "date": "2026-12-29",
    "news": [
     "Neue Seite „Lizenzen und Quellen“ im Info-Menü: wer die Bilder, Karten, Schriften, Töne und Sterndaten gemacht hat, mit allen Lizenztexten, auch ohne Internet lesbar"
-   ]
-  },
-  {
-   "versionCode": 105,
-   "versionName": "0.3.105",
-   "date": "2026-12-29",
-   "news": [
-    "Acht neue Filme im Bordkino, je rund zwei Minuten: Apollo 11, Landung auf dem Mars, der kleine Marshubschrauber, die Erde bei Nacht, die Sonne, Voyager, Hubbles schönste Bilder und ein Stummfilm mit Kami und Neko",
-    "Größeres Regal unter dem Projektor mit Platz für alle zwölf Filmdosen",
-    "Der eingelegte Film läuft in Endlosschleife, bis du ihn anhältst. Neue Filme laden beim ersten Mal aus dem Internet und bleiben dann an Bord"
    ]
   }
  ],
