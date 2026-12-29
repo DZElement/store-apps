@@ -1,6 +1,16 @@
 {
  "first-jump": [
   {
+   "versionCode": 116,
+   "versionName": "0.3.116",
+   "date": "2026-12-29",
+   "news": [
+    "Die Aussichtskuppel ist jetzt eine große Halbkugel aus Glas, mit freiem Blick rundum und nach oben",
+    "Behoben: Das Fernrohr in der Kuppel zeigt wieder dein Ziel statt der Wand und führt von selbst nach",
+    "Beim Reisen schaust du durch das Fernrohr ins Licht des Hyperraums"
+   ]
+  },
+  {
    "versionCode": 115,
    "versionName": "0.3.115",
    "date": "2026-12-29",
@@ -213,14 +223,6 @@
    "date": "2026-12-28",
    "news": [
     "Im Orbit bleibt das Schiff genau so stehen, wie du es drehst: immer dieselbe Seite zum Himmelskörper, auch wenn du durchs Schiff läufst oder später weiterspielst"
-   ]
-  },
-  {
-   "versionCode": 91,
-   "versionName": "0.3.91",
-   "date": "2026-12-28",
-   "news": [
-    "Über den Fenstern im Wohnring ist kein Spalt mehr, durch den man nach draußen sieht"
    ]
   }
  ],
