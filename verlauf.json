@@ -233,6 +233,15 @@
  ],
  "farkle": [
   {
+   "versionCode": 22,
+   "versionName": "2.8",
+   "date": "2026-12-29",
+   "news": [
+    "Farkle spricht jetzt sechs Sprachen: Deutsch, Englisch, Spanisch, Portugiesisch, Französisch und Russisch.",
+    "Es gilt die Sprache deines Handys. Unter „Optionen“ kannst du sie umstellen, auch mitten in der Partie."
+   ]
+  },
+  {
    "versionCode": 21,
    "versionName": "2.7.1",
    "date": "2026-12-28",
