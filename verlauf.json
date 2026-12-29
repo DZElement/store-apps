@@ -1,6 +1,14 @@
 {
  "first-jump": [
   {
+   "versionCode": 111,
+   "versionName": "0.3.111",
+   "date": "2026-12-29",
+   "news": [
+    "Im Erinnerungsraum bewegt sich der Wasserfall im Wald: Das Wasser fällt, unten steigt Gischt auf, und Wellen laufen über den Teich"
+   ]
+  },
+  {
    "versionCode": 110,
    "versionName": "0.3.110",
    "date": "2026-12-29",
@@ -212,15 +220,6 @@
    "news": [
     "Neue Lagekugel mitten auf dem Pult: Sie zeigt, wie das Schiff zum nächsten großen Himmelskörper liegt. Blau ist weg von ihm, Braun zu ihm hin",
     "Auf der Kugel siehst du auch Flugrichtung, Ziel, Kurs, Höhe und Schub. Antippen zeigt das Tempo"
-   ]
-  },
-  {
-   "versionCode": 86,
-   "versionName": "0.3.86",
-   "date": "2026-12-28",
-   "news": [
-    "Große Fenster nach vorne: In elf Räumen im Wohnring blickst du jetzt auf bis zu vier Metern Breite in Flugrichtung hinaus",
-    "Bilder, Uhr und Becher haben dafür neue Plätze an der Wand"
    ]
   }
  ],
