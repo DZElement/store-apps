@@ -511,6 +511,14 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 59,
+   "versionName": "1.1.59",
+   "date": "2026-12-29",
+   "news": [
+    "Die Blitz-Korrektur kennt jetzt fast viermal so viele deutsche Wörter und verwechselt richtige Wörter seltener mit Vertippern"
+   ]
+  },
+  {
    "versionCode": 58,
    "versionName": "1.1.58",
    "date": "2026-12-29",
@@ -726,15 +734,6 @@
    "news": [
     "Klare Meldung, wenn das Monatslimit erreicht oder das Guthaben leer ist",
     "Updates kommen über Aurora"
-   ]
-  },
-  {
-   "versionCode": 30,
-   "versionName": "1.1.30-lite",
-   "date": "2026-12-25",
-   "news": [
-    "Updates kommen jetzt über Aurora",
-    "Klare Meldung, wenn das Monatslimit erreicht oder das Guthaben leer ist"
    ]
   }
  ],
