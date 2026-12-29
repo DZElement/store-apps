@@ -1,6 +1,14 @@
 {
  "first-jump": [
   {
+   "versionCode": 135,
+   "versionName": "0.3.135",
+   "date": "2026-12-29",
+   "news": [
+    "Am Schiff hängen jetzt zwei Landefähren: hinten der Spatz, vorn die Meise. Jede hat ihre eigene Luke im Boden des Rückgrats, und du fliegst mit der, durch deren Luke du steigst. Rufst du die Crew, kommt sie mit der anderen"
+   ]
+  },
+  {
    "versionCode": 134,
    "versionName": "0.3.134",
    "date": "2026-12-29",
@@ -218,14 +226,6 @@
    "date": "2026-12-29",
    "news": [
     "First Jump hat einen neuen Namen: Ad Auroram – First Jump. Dein Spielstand bleibt erhalten"
-   ]
-  },
-  {
-   "versionCode": 108,
-   "versionName": "0.3.108",
-   "date": "2026-12-29",
-   "news": [
-    "Neuer Ort im Erinnerungsraum und als Puzzle: die Felsen der Sächsischen Schweiz. Shanghai ist dafür weg"
    ]
   }
  ],
@@ -899,6 +899,17 @@
   }
  ],
  "mini-transport-tycoon": [
+  {
+   "versionCode": 93,
+   "versionName": "0.86",
+   "date": "2026-12-29",
+   "news": [
+    "Schienen ziehen am Gleisdreieck läuft flüssig",
+    "Ringlinien fahren um den Block statt hin und her",
+    "Fahrzeuge fahren gleich nach dem Loslassen los, ohne OK, und nach jedem Bus kommt die Frage nach dem nächsten",
+    "Katzen und Hunde sind in den Orten unterwegs. Antippen macht Miau oder Wuff"
+   ]
+  },
   {
    "versionCode": 92,
    "versionName": "0.85",
