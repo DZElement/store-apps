@@ -1,6 +1,15 @@
 {
  "first-jump": [
   {
+   "versionCode": 110,
+   "versionName": "0.3.110",
+   "date": "2026-12-29",
+   "news": [
+    "Das Spiel erscheint auf dem Handy nicht mehr als Symbolpaket. Das App-Symbol kannst du weiter in den Einstellungen wählen",
+    "Der App-Store heißt jetzt auch im Spiel Appavia"
+   ]
+  },
+  {
    "versionCode": 109,
    "versionName": "0.3.109",
    "date": "2026-12-29",
@@ -212,14 +221,6 @@
    "news": [
     "Große Fenster nach vorne: In elf Räumen im Wohnring blickst du jetzt auf bis zu vier Metern Breite in Flugrichtung hinaus",
     "Bilder, Uhr und Becher haben dafür neue Plätze an der Wand"
-   ]
-  },
-  {
-   "versionCode": 85,
-   "versionName": "0.3.85",
-   "date": "2026-12-28",
-   "news": [
-    "Im Erinnerungsraum steht das Pult für Licht und Musik nicht mehr vor der Kinoleinwand, sondern am Rand beim Gang"
    ]
   }
  ],
