@@ -1,6 +1,15 @@
 {
  "first-jump": [
   {
+   "versionCode": 134,
+   "versionName": "0.3.134",
+   "date": "2026-12-29",
+   "news": [
+    "Von außen siehst du durch die Fenster im Wohnring jetzt die echten Räume, mit ihrem Licht und geschlossenen Blenden",
+    "Das Cockpit hat außen dieselben Fenster wie innen, dahinter liegt ein einziges Cockpit"
+   ]
+  },
+  {
    "versionCode": 133,
    "versionName": "0.3.133",
    "date": "2026-12-29",
@@ -217,14 +226,6 @@
    "date": "2026-12-29",
    "news": [
     "Neuer Ort im Erinnerungsraum und als Puzzle: die Felsen der Sächsischen Schweiz. Shanghai ist dafür weg"
-   ]
-  },
-  {
-   "versionCode": 107,
-   "versionName": "0.3.107",
-   "date": "2026-12-29",
-   "news": [
-    "Zwei neue Orte im Erinnerungsraum: Morgenrot in den Bergen und Schloss Solitude bei Nacht. Dafür sind Times Square und Shibuya weg"
    ]
   }
  ],
