@@ -411,6 +411,16 @@
  ],
  "neko-kami": [
   {
+   "versionCode": 6,
+   "versionName": "1.2",
+   "date": "2026-12-29",
+   "news": [
+    "Das Spiel spricht jetzt sechs Sprachen: Deutsch, Englisch, Spanisch, Russisch, brasilianisches Portugiesisch und Französisch",
+    "Beim Start gilt die Sprache deines Handys. Umstellen kannst du sie in den EINSTELLUNGEN",
+    "Kapitelkarten im flachen Querformat: Bild und Text stehen nebeneinander und überlappen nicht mehr"
+   ]
+  },
+  {
    "versionCode": 5,
    "versionName": "1.1.3",
    "date": "2026-12-28",
