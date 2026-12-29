@@ -845,6 +845,15 @@
  ],
  "mini-transport-tycoon": [
   {
+   "versionCode": 85,
+   "versionName": "0.78",
+   "date": "2026-12-29",
+   "news": [
+    "Beim Schienenbau steht jetzt, was der neue Zug etwa pro Minute bringt",
+    "Am vollen Bahnhof bietet ein gelber Knopf den nächsten Wagen an"
+   ]
+  },
+  {
    "versionCode": 84,
    "versionName": "0.77",
    "date": "2026-12-29",
