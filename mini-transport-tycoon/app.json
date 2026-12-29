@@ -3,16 +3,16 @@
   "kind": "Aufbauspiel",
   "wip": true,
   "packageName": "de.dzelement.minitransporttycoon",
-  "versionCode": 86,
-  "versionName": "0.79",
+  "versionCode": 87,
+  "versionName": "0.80",
   "minSdk": 24,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-86/mini-transport-tycoon-86.apk",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-87/mini-transport-tycoon-87.apk",
   "size": 76567802,
-  "sha256": "3fcee726ab9c8355be45b8b3f6b9ee789e34f2273a098c481d70d84a7a8b99cf",
+  "sha256": "799db655aa20b3825e5b9670617f2a0cd9536e157359d9805a54424d59cd2c05",
   "certSha256": "83ecb41ca0e11bf493ae6c1f991c16beaf7c47ed0112a5152cd31f4b408ac014",
   "news": [
-    "Züge streifen sich auf dicht verbauten Karten nicht mehr und warten nicht mehr endlos aufeinander.",
-    "Neue Gleise halten mehr Abstand zu anderen, und Weichen teilen sich ein kürzeres Stück Gleis."
+    "Eine Straße, die du dicht neben einer anderen ziehst, nutzt diese jetzt mit und zweigt sauber ab.",
+    "Liegt dort schon eine Straße, sagt das Spiel es dir."
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
