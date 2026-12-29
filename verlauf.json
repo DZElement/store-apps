@@ -736,6 +736,14 @@
  ],
  "dock": [
   {
+   "versionCode": 19,
+   "versionName": "0.19",
+   "date": "2026-12-29",
+   "news": [
+    "Kleine Verbesserungen an der Oberfläche"
+   ]
+  },
+  {
    "versionCode": 18,
    "versionName": "0.18",
    "date": "2026-12-29",
