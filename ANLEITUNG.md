@@ -1,5 +1,7 @@
 # Neue Version in den Store bringen
 
+**Soll die App in den versteckten Bereich? Dann lies nur „Was immer gilt“ und [„Private Apps“](#private-apps).**
+
 Für die Claude-Chats der einzelnen App-Projekte. Der Store heißt **Appavia** (bis 0.4 „Dock“, bis 0.17 „Aurora“; Dateien und Adressen mit `dock` und `aurora` heißen weiter so) und liest dieses Repo. Was hier auf `main` liegt, wird den Nutzern innerhalb weniger Minuten angeboten.
 
 Jedes Projekt trägt seine neue Version selbst ein. Du darfst dafür direkt auf `main` schreiben, aber nur im Ordner deiner eigenen App. Stell nur eine Version bereit, die der Besitzer in deinem Chat freigegeben hat.
@@ -95,8 +97,23 @@ Manche Apps sind nur für den Besitzer. Sie liegen verschlüsselt im Ordner `pri
 
 **Schreib in diesem Repo nirgends, welche App es ist**: nicht in Dateien, Ordnern, `apps.json`, Commit-Texten oder Branch-Namen. Leg APK, `app.json` und Bilder nie unverschlüsselt hier ab, auch nicht kurz. Der Verlauf bleibt öffentlich.
 
+Dieser Abschnitt reicht auch, wenn du in einem anderen Claude-Account arbeitest und den Store nicht kennst. Du stellst die App selbst ein, der Store-Chat muss nichts tun.
+
+### Was du brauchst
+| Was | Woher |
+|---|---|
+| Schreibzugriff auf `DZElement/store-apps` | Der Besitzer fügt das Repo deinem Projekt hinzu. Prüfen ohne Änderung: `git push --dry-run origin main` |
+| Seine Erlaubnis, dort direkt auf `main` zu schreiben | Frag ihn, wenn er sie dir noch nicht gegeben hat. Das Werkzeug arbeitet nur auf `main` |
+| Die fertige, signierte APK, höchstens 95 MB | Aus dem Projekt der App. Fehlt der bisherige Signaturschlüssel, hör auf und frag den Besitzer. Auch für eine ganz neue App legst du einen Schlüssel nur an, wenn er zustimmt, und sicherst ihn mit ihm zusammen |
+| Einen dauerhaften, nicht öffentlichen Ordner für die Angaben zur App | Am besten im privaten Repo der App, sonst in den Projektdateien |
+| `aurora-kennung.txt`, `app.json` und `verlauf.json` | Nur wenn die App schon im versteckten Bereich ist. Frag den Besitzer, ob das so ist. Fehlen die Dateien dann bei dir, lass sie dir geben und fang nicht neu an |
+
+Das Passwort des Bereichs, den Code des Handys und die Schlüssel von Appavia brauchst du nie. Frag nicht danach.
+
+Android zeigt nur für Apps mit einem Startsymbol (`LAUNCHER` im Manifest) an, dass sie geöffnet werden können. Ohne das erkennt Appavia die App nach der Installation nicht.
+
 ### Einmal vorbereiten
-Im **privaten Repo der App** liegt ein Ordner mit `app.json`, dem Symbol und nach dem ersten Mal `aurora-kennung.txt`:
+Im **privaten Repo der App** (oder in den Projektdateien) liegt ein Ordner mit `app.json`, dem Symbol und nach dem ersten Mal `aurora-kennung.txt`:
 
 ```json
 {
@@ -109,21 +126,26 @@ Im **privaten Repo der App** liegt ein Ordner mit `app.json`, dem Symbol und nac
 }
 ```
 
-`apk` gilt vom Ordner aus. Möglich sind auch `image` und `screenshots`. Den Rest trägt das Werkzeug ein, auch `verlauf.json` mit den früheren Neuigkeiten. Ohne `aurora-kennung.txt` erscheint die App doppelt, also immer mit einchecken.
+`apk` gilt vom Ordner aus. Möglich sind auch `image` und `screenshots`. Den Rest trägt das Werkzeug ein, auch `verlauf.json` mit den früheren Neuigkeiten. Ohne `aurora-kennung.txt` erscheint die App doppelt, also immer mit einchecken. Bei einer neuen App legt das Werkzeug die Datei selbst an, denk dir keine Kennung aus.
 
 ### Jede neue Version
-1. Die fertige, **signierte** APK liegt im Repo der App. Baut GitHub sie, warte, bis sie dort angekommen ist, und hol den neuesten Stand.
+1. Der Besitzer hat die Version freigegeben, und die fertige, **signierte** APK liegt im Repo der App. Baut GitHub sie, warte, bis sie dort angekommen ist, und hol den neuesten Stand.
 2. Pass `news` in `app.json` an.
-3. Klon dieses Repo frisch neben das Repo der App und ruf auf:
+3. Klon dieses Repo frisch neben das Repo der App, nicht hinein, und ruf auf:
 
 ```sh
+git clone https://github.com/DZElement/store-apps.git
+cd store-apps
 pip install cryptography pillow pyaxmlparser
 python3 privat/einstellen.py /pfad/zum/ordner --hoch
 ```
 
-4. Check den Ordner im Repo der App ein.
+4. Check den Ordner im Repo der App ein. Jetzt gehören auch `aurora-kennung.txt` und `verlauf.json` dazu.
+5. Sag dem Besitzer, dass er den versteckten Bereich öffnen und die App dort laden kann. Ob sie erscheint und sich installieren lässt, sieht nur er.
 
-Das Werkzeug vergleicht Paketname und Zertifikat mit der vorigen Version, verschlüsselt, veröffentlicht mit neutralem Commit-Text und prüft das Ergebnis. Meldet es einen Fehler, umgeh ihn nicht. Den Code des Handys und Schlüssel brauchst du nicht.
+Das Werkzeug vergleicht Paketname und Zertifikat mit der vorigen Version, verschlüsselt, veröffentlicht mit neutralem Commit-Text und prüft das Ergebnis. Meldet es einen Fehler, umgeh ihn nicht. Ohne `--hoch` verschlüsselt es nur und veröffentlicht nichts. Willst du so üben, nimm eine Kopie des Ordners und danach einen frischen Klon.
+
+**Klappt der Push nicht**, fehlt meist der Zugriff auf `store-apps`. Bitte den Besitzer darum. Der Block unter „Falls das Schreiben nicht klappt“ darf für private Apps nur in den Chat des Store-Projekts, nie in dieses Repo, auch nicht als Issue oder Pull Request.
 
 Entfernen: `python3 privat/einstellen.py --weg KENNUNG --hoch`
 
