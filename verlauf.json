@@ -511,6 +511,15 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 56,
+   "versionName": "1.1.56",
+   "date": "2026-12-29",
+   "news": [
+    "Neue Seite „Lizenzen“ unter ⚙: Sie zeigt, was in der App von anderen stammt, auch ohne Internet",
+    "Neue Nutzer starten mit einem leeren Wörterbuch, deins bleibt, wie es ist"
+   ]
+  },
+  {
    "versionCode": 55,
    "versionName": "1.1.55",
    "date": "2026-12-29",
