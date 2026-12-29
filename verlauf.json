@@ -231,6 +231,14 @@
  ],
  "farkle": [
   {
+   "versionCode": 23,
+   "versionName": "2.9",
+   "date": "2026-12-29",
+   "news": [
+    "Neue gezinkte Würfel"
+   ]
+  },
+  {
    "versionCode": 22,
    "versionName": "2.8",
    "date": "2026-12-29",
