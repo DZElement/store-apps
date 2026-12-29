@@ -11,7 +11,8 @@
   "sha256": "7cc192baa46f5da4f5a5555db0719c5929c1163a1c9a919dd56a3cf23e8253aa",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Im Tunnel: Im Cockpit des anderen Schiffs steht jetzt ein richtiger Mensch hinter der Scheibe und winkt"
+    "Im Tunnel: Im Cockpit des anderen Schiffs steht jetzt ein richtiger Mensch hinter der Scheibe und winkt",
+    "Die Signale vom Kommandozentrum stehen jetzt im Cockpit: Seite „Signale“ auf den Monitoren, Kurs und Autopilot auf derselben Taste"
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
