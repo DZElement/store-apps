@@ -508,6 +508,17 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 62,
+   "versionName": "1.1.62",
+   "date": "2026-12-29",
+   "news": [
+    "Die Tastatur heißt jetzt Meowcorrect Keyboard, mit Katzenohren und einem Knopf, der deinen Text korrigiert",
+    "Emojis, Smileys und Katzen-Sticker, dazu eigene Bilder und GIFs als Sticker",
+    "Knöpfe für Ausschneiden, Kopieren und Einfügen",
+    "Themes, Größen und leuchtende Tasten zum Einstellen"
+   ]
+  },
+  {
    "versionCode": 61,
    "versionName": "1.1.61",
    "date": "2026-12-29",
@@ -720,17 +731,6 @@
     "Antworten: Nachricht kopieren, „Antworten“ antippen und aus drei Vorschlägen wählen",
     "Sag mit ein paar Stichworten, was in der Antwort stehen soll",
     "Mein Stil: Die Katze lernt aus deinem Verlauf, wie du schreibst. Korrekturen und Antworten klingen dann mehr nach dir (⚙ → Mein Stil)"
-   ]
-  },
-  {
-   "versionCode": 33,
-   "versionName": "1.1.33",
-   "date": "2026-12-25",
-   "news": [
-    "Jetzt die volle Version mit schwebender Katze: korrigiert direkt im Textfeld",
-    "Hattest du die Lite-Version? Sie wird mit diesem Update zur vollen Version",
-    "Hattest du schon die volle Version (bis 1.1.32)? Die neue erscheint daneben. Übertrag deine Sicherung und lösch dann die alte",
-    "Updates öffnen sich jetzt direkt in Aurora"
    ]
   }
  ],
