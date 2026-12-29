@@ -513,6 +513,15 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 71,
+   "versionName": "1.1.71",
+   "date": "2026-12-29",
+   "news": [
+    "Nach jeder Korrektur steht auf dem breiten Knopf der Tastatur kurz „Rückgängig“, ein Tipp darauf holt deinen Text zurück",
+    "Punkt gedrückt halten macht jetzt den Strich -, dafür sind Umschalt- und Löschtaste breiter"
+   ]
+  },
+  {
    "versionCode": 70,
    "versionName": "1.1.70",
    "date": "2026-12-29",
@@ -722,15 +731,6 @@
    "date": "2026-12-28",
    "news": [
     "Der Tastentest sagt jetzt, ob Strg+Shift+Y direkt von deiner Tastatur kommt oder von einer anderen App weitergereicht wird"
-   ]
-  },
-  {
-   "versionCode": 45,
-   "versionName": "1.1.45",
-   "date": "2026-12-28",
-   "news": [
-    "Strg+Shift+Y klappt jetzt auch, wenn das Handy deine deutsche Tastatur für eine englische hält",
-    "Neu unter „Katze und Tasten“: Tastenkombination testen"
    ]
   }
  ],
