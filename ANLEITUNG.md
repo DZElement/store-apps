@@ -1,6 +1,6 @@
 # Neue Version in den Store bringen
 
-**Soll die App in den versteckten Bereich? Dann lies nur „Was immer gilt“, [„Private Apps“](#private-apps) und, wenn du die APK selbst signierst, [„APK signieren“](#apk-signieren).**
+**Soll die App in den versteckten Bereich? Dann lies nur „Was immer gilt“, [„Private Apps“](#private-apps), [„Eine gute Seite in Appavia“](#eine-gute-seite-in-appavia) und, wenn du die APK selbst signierst, [„APK signieren“](#apk-signieren).**
 
 Für die Claude-Chats der einzelnen App-Projekte. Der Store heißt **Appavia** (bis 0.4 „Dock“, bis 0.17 „Aurora“; Dateien und Adressen mit `dock` und `aurora` heißen weiter so) und liest dieses Repo. Was hier auf `main` liegt, wird den Nutzern innerhalb weniger Minuten angeboten.
 
@@ -126,7 +126,7 @@ Im **privaten Repo der App** (oder in den Projektdateien) liegt ein Ordner mit `
 }
 ```
 
-`apk` gilt vom Ordner aus. Möglich sind auch `image` und `screenshots`. Den Rest trägt das Werkzeug ein, auch `verlauf.json` mit den früheren Neuigkeiten. Ohne `aurora-kennung.txt` erscheint die App doppelt, also immer mit einchecken. Bei einer neuen App legt das Werkzeug die Datei selbst an, denk dir keine Kennung aus.
+`apk` gilt vom Ordner aus. Dazu gehören auch `image` und `screenshots`, siehe [„Eine gute Seite in Appavia“](#eine-gute-seite-in-appavia). Den Rest trägt das Werkzeug ein, auch `verlauf.json` mit den früheren Neuigkeiten. Ohne `aurora-kennung.txt` erscheint die App doppelt, also immer mit einchecken. Bei einer neuen App legt das Werkzeug die Datei selbst an, denk dir keine Kennung aus.
 
 ### Jede neue Version
 1. Der Besitzer hat die Version freigegeben, und die fertige, **signierte** APK liegt im Repo der App. Baut GitHub sie, warte, bis sie dort angekommen ist, und hol den neuesten Stand.
@@ -150,6 +150,79 @@ Das Werkzeug vergleicht Paketname und Zertifikat mit der vorigen Version, versch
 Entfernen: `python3 privat/einstellen.py --weg KENNUNG --hoch`
 
 `privat/handys.json` enthält die öffentlichen Codes der Handys, die mitlesen dürfen. Trag dort nur einen Code ein, den der Besitzer dir selbst gegeben hat. Nach einer Änderung müssen alle privaten Apps neu eingestellt werden.
+
+## Eine gute Seite in Appavia
+Gilt für öffentliche und für private Apps. Jede App bekommt ein Symbol, ein Titelbild, fünf Bilder, eine Beschreibung und Neuigkeiten. Fehlt etwas, wirkt die Seite leer: Ohne Titelbild steht dort nur das Symbol auf einer Farbfläche, ohne Beschreibung „Beschreibung und Bilder folgen.“
+
+Alles steht in `app.json`, die Bilder liegen als Dateien daneben:
+
+```json
+"name": "Name der App",
+"kind": "Kartenspiel",
+"icon": "icon.png",
+"image": "titel.jpg",
+"screenshots": ["1-gross-start.jpg", "2-gross-spiel.jpg", "3-gross-auswahl.jpg", "4-klein-start.jpg", "5-klein-ergebnis.jpg"],
+"description": "Erster Satz, der neugierig macht.\n\nWas man damit macht.\n\nWas man wissen muss.",
+"news": ["Was in dieser Version neu ist"]
+```
+
+Bei öffentlichen Apps ist das der Ordner der App in diesem Repo, bei privaten der Ordner aus „Private Apps“, der nie hierher kommt. Alle übrigen Felder bleiben, wie sie sind.
+
+### Texte
+Einfaches Deutsch, per Du. Appavia zeigt reinen Text: Absätze mit `\n\n` gehen, Markdown und Links nicht.
+
+| Feld | So wird es gut |
+|---|---|
+| `name` | Wie auf dem Handy unter dem Symbol, möglichst kurz |
+| `kind` | Ein oder zwei Wörter, was es ist: „Würfelspiel“, „Textkorrektur“. Steht klein unter dem Namen |
+| `description` | Etwa 500 bis 900 Zeichen in drei bis fünf kurzen Absätzen. Zuerst ein Satz, der Lust macht. Dann, was man konkret tut und was es Besonderes gibt. Am Ende, was man vorher wissen muss: Internet, Kosten, Konto, besondere Berechtigungen, noch nicht fertig |
+| `news` | Ein bis vier kurze Punkte, nur zu dieser Version, aus Sicht der Nutzer. Keine Technik wie „Code aufgeräumt“. Frühere Neuigkeiten zeigt Appavia von selbst |
+
+Schreib nur, was die App wirklich kann. „Keine Werbung“ oder „läuft ohne Internet“ nur, wenn es stimmt.
+
+### Bilder
+| Was | Format | Worauf es ankommt |
+|---|---|---|
+| `icon` | PNG, quadratisch, 256 × 256 | Dasselbe Symbol wie in der App. Bis zum Rand füllen, die Ecken rundet Appavia ab |
+| `image` | JPG, etwa 1400 × 1120 | Der Aufhänger: ein starkes Motiv aus der App. Kein Rahmen, höchstens der Name als Schrift |
+| `screenshots` | Fünf JPG, erst aufgeklappt (etwa 1500 × 1666), dann zugeklappt (etwa 822 × 1880) | Echte Bilder aus der laufenden App, jedes zeigt etwas anderes. Das beste zuerst |
+
+Halte jedes Bild unter etwa 500 KB. Tauschst du später eins aus, gib ihm einen neuen Dateinamen und entferne das alte.
+
+**Das Titelbild wird überall anders beschnitten**, auf dem aufgeklappten Handy sogar zu einem schmalen Hochformat. Alles Wichtige, auch Schrift, gehört deshalb in die Mitte: in das mittlere Drittel der Breite und die mittlere Hälfte der Höhe. So siehst du die Ausschnitte nebeneinander:
+
+```sh
+pip install pillow
+python3 - titel.jpg /tmp/ausschnitte.png <<'ENDE'
+import sys
+from PIL import Image, ImageOps
+b = Image.open(sys.argv[1]).convert("RGB")
+# Breite, Höhe, Lage: kleine Karte, große Karte zu und auf, Seite zugeklappt, Seite aufgeklappt
+arten = [(190, 150, .35, .45), (390, 320, .5, .6), (710, 308, .5, .6), (411, 395, .5, .5), (375, 833, .5, .5)]
+aus = Image.new("RGB", (sum(a[0] + 20 for a in arten), 833), "white")
+x = 0
+for w, h, lx, ly in arten:
+    aus.paste(ImageOps.fit(b, (w, h), centering=(lx, ly)), (x, 0))
+    x += w + 20
+aus.save(sys.argv[2])
+ENDE
+```
+
+Sieh dir das Ergebnis an. Ist irgendwo das Motiv abgeschnitten, nimm einen anderen Ausschnitt.
+
+**So kommst du an die Bilder:** aus dem Emulator, bei Web-Apps aus dem Browser in den Größen 750 × 833 und 411 × 940 mit doppelter Auflösung, oder du bittest den Besitzer um Bildschirmfotos. Zeig Beispieldaten statt echter und keine leeren Seiten oder Fehlermeldungen.
+
+**Vor dem Hochladen jedes Bild einzeln ansehen.** Nicht darauf sein dürfen: echte Namen, Nachrichten, Kontakte, Standorte, Schlüssel und Codes, Benachrichtigungen in der Statusleiste, fremde Marken und, bei öffentlichen Apps, die Namen privater Apps.
+
+### Was bei privaten Apps anders ist
+- Bilder gehen genauso. Das Werkzeug verkleinert und verschlüsselt sie und nimmt höchstens sechs `screenshots`.
+- Es veröffentlicht Texte und Bilder zusammen mit der APK. Willst du nur die Seite verbessern, ruf es mit derselben APK noch einmal auf, der `versionCode` darf dann gleich bleiben.
+- „Fehler oder Wunsch melden“ gibt es dort nicht.
+
+### Zum Schluss
+1. Jeder Dateiname in `app.json` stimmt genau, auch groß und klein geschrieben, und `app.json` ist gültig: `python3 -m json.tool app.json`
+2. Zeig dem Besitzer Titelbild und Texte, bevor du sie zum ersten Mal veröffentlichst.
+3. Bitte ihn, die Seite danach in Appavia anzusehen, zugeklappt und aufgeklappt.
 
 ## APK signieren
 Für Chats, die die App selbst bauen, ohne GitHub Actions. Hat das Projekt der App schon einen eigenen Ablauf, bleib dabei.
@@ -245,4 +318,4 @@ Leg die Datei in die privaten Projektdateien der App und gib sie dem Besitzer al
 `dock/aurora.apk` ist immer eine Kopie der neuesten Version. Darauf zeigt der feste Download-Link für neue Nutzer. Überschreib sie bei jeder Version im selben Commit. `apkUrl` zeigt weiter auf `dock-<versionCode>.apk`.
 
 ## Eine neue App
-Lass sie über den Store-Chat aufnehmen. Er braucht dazu den Block oben, ein quadratisches Symbol (PNG, etwa 256 Pixel) und ein Bild aus der App.
+Lass sie über den Store-Chat aufnehmen. Er braucht den Block oben, dazu Symbol, Bilder und Texte wie unter [„Eine gute Seite in Appavia“](#eine-gute-seite-in-appavia).
