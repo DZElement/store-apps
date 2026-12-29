@@ -900,6 +900,19 @@
  ],
  "mini-transport-tycoon": [
   {
+   "versionCode": 94,
+   "versionName": "0.87",
+   "date": "2026-12-29",
+   "news": [
+    "Neue Bedienung: Teile erscheinen an einem passenden Ort, ein Tipp daneben setzt sie, ohne OK.",
+    "Oben läuft eine Nachrichtenzeile mit Staus und kleinen Geschichten.",
+    "Man sieht, was Wagen, Züge und Schiffe geladen haben.",
+    "Fähren lassen sich mit einem Tipp durch Brücken ersetzen und zurück.",
+    "Andere Firmen planen um, wenn du Straßen sperrst. Ihre Busse blockieren die Straße nicht mehr.",
+    "Symbole bleiben beim Wechsel zwischen Apps."
+   ]
+  },
+  {
    "versionCode": 93,
    "versionName": "0.86",
    "date": "2026-12-29",
