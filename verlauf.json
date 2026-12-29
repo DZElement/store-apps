@@ -1,6 +1,14 @@
 {
  "first-jump": [
   {
+   "versionCode": 123,
+   "versionName": "0.3.123",
+   "date": "2026-12-29",
+   "news": [
+    "Im Tunnel: Im Cockpit des anderen Schiffs steht jetzt ein richtiger Mensch hinter der Scheibe und winkt"
+   ]
+  },
+  {
    "versionCode": 122,
    "versionName": "0.3.122",
    "date": "2026-12-29",
@@ -219,15 +227,6 @@
     "Paketstation in der Drohnenbucht: Eine gelbe Postdrohne bringt Pakete von der Erde, in der Schleuse liegt nichts mehr herum",
     "Jede Probe hat jetzt einen Grund: ins Regal stellen, weiterfliegen und später das Ergebnis ablesen",
     "Was die Drohnen draußen auflesen, kommt als Kapsel in dieselbe Station"
-   ]
-  },
-  {
-   "versionCode": 97,
-   "versionName": "0.3.97",
-   "date": "2026-12-28",
-   "news": [
-    "Gleitschiene vom Kartenraum bis zum Fahrstuhl: Knopf antippen oder ziehen, und du saust in etwa fünf Sekunden durchs Schiff",
-    "An jedem Ende wartet ein Griff, benutzte fahren von selbst zurück"
    ]
   }
  ],
