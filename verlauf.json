@@ -513,6 +513,14 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 69,
+   "versionName": "1.1.69",
+   "date": "2026-12-29",
+   "news": [
+    "Tastatur: S gedrückt halten gibt jetzt direkt ß"
+   ]
+  },
+  {
    "versionCode": 68,
    "versionName": "1.1.68",
    "date": "2026-12-29",
@@ -723,16 +731,6 @@
    "news": [
     "Such dir deine Katze selbst aus: alle, die du schon frei hast, sind wählbar",
     "Wenn du nichts aussuchst, wechselt sie wie bisher mit dem Rang"
-   ]
-  },
-  {
-   "versionCode": 43,
-   "versionName": "1.1.43",
-   "date": "2026-12-27",
-   "news": [
-    "100 verschiedene Katzen statt 17, jede mit eigenem Outfit",
-    "Alle 100 gefangenen Fehler kommt eine neue Katze, immer im gleichen Abstand",
-    "Die Rangliste öffnet gleich bei deiner aktuellen Katze"
    ]
   }
  ],
