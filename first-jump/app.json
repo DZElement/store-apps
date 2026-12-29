@@ -3,15 +3,15 @@
   "kind": "Weltraumspiel",
   "wip": true,
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 107,
-  "versionName": "0.3.107",
+  "versionCode": 108,
+  "versionName": "0.3.108",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-107/first-jump-107.apk",
-  "size": 92693084,
-  "sha256": "caaaa8ccea8807235ee816744107ace0ec53075f55cdd0cd994b340caa40e197",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-108/first-jump-108.apk",
+  "size": 93468122,
+  "sha256": "71114d9e5fd36fa9b8d9a2a13c2e7768655e4b3d7a4423d64ca948fe31b18272",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Zwei neue Orte im Erinnerungsraum: Morgenrot in den Bergen und Schloss Solitude bei Nacht. Dafür sind Times Square und Shibuya weg"
+    "Neuer Ort im Erinnerungsraum und als Puzzle: die Felsen der Sächsischen Schweiz. Shanghai ist dafür weg"
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
