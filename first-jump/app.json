@@ -3,16 +3,15 @@
   "kind": "Weltraumspiel",
   "wip": true,
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 127,
-  "versionName": "0.3.127",
+  "versionCode": 128,
+  "versionName": "0.3.128",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-127/first-jump-127.apk",
-  "size": 94383583,
-  "sha256": "b94beda5b95bb9143da3b3783ab02eb6b859bc0ebf119fc7f16e9f3688f7fa4c",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-128/first-jump-128.apk",
+  "size": 94395955,
+  "sha256": "82bb059de0bf075f6c9491ca88b55160b1ea96e70787032c2460c7d3be2c3a1c",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Weltraumspaziergang: Unter jeder Markierung steht jetzt, was es ist, was du dort tun kannst und wie weit es ist. Erledigte Markierungen verschwinden",
-    "Draußen passiert wirklich etwas: Wisch den Staub vom Schiffsnamen, klopf ans Gewächshaus oder schau in die Kuppel"
+    "Kleine Aufträge gehen weiter: Nach dem ersten Flugauftrag schickt die Werft immer wieder einen neuen Zettel ans Klemmbrett. Fotografieren, Proben holen, Pip losschicken, Päckchen ausliefern, alles freiwillig und ohne Frist"
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
