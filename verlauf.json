@@ -1,6 +1,16 @@
 {
  "first-jump": [
   {
+   "versionCode": 120,
+   "versionName": "0.3.120",
+   "date": "2026-12-29",
+   "news": [
+    "Festschmuck hängt nicht mehr vor Bildschirmen, Tafeln und Geräten, auch der Weihnachtskranz in der Kombüse nicht",
+    "Alle Dekoplätze sind frei, breite Bilder passen sich engen Stellen an",
+    "Der Aufzug wird nur noch am Bedienfeld in der Kabine bedient, der Knopf über dem Bild ist weg"
+   ]
+  },
+  {
    "versionCode": 118,
    "versionName": "0.3.118",
    "date": "2026-12-29",
@@ -216,15 +226,6 @@
    "news": [
     "Neuer Spielraum hinter der linken Luke am Heck: Würfelball im Glaswürfel für bis zu vier Mitspieler, allein spielt die Crew mit",
     "Neue Drohnenbucht hinter der unteren Luke: Steuere eine Drohne selbst ums Schiff und hol Eis für den Tank"
-   ]
-  },
-  {
-   "versionCode": 94,
-   "versionName": "0.3.94",
-   "date": "2026-12-28",
-   "news": [
-    "Das Spiel startet wieder, auch mit älteren Spielständen. Dein Fortschritt bleibt erhalten",
-    "Klappt der Start einmal nicht, gibt es jetzt einen Knopf zum Neuladen"
    ]
   }
  ],
