@@ -1,6 +1,15 @@
 {
  "first-jump": [
   {
+   "versionCode": 130,
+   "versionName": "0.3.130",
+   "date": "2026-12-29",
+   "news": [
+    "Das Aquarium im Wohnzimmer ist jetzt ein kleines Korallenriff mit Salzwasser: neue Fische, Seepferdchen, Seestern, Korallen und Seegras",
+    "Auch Korallen und Pflanzen lassen sich antippen, manche zucken dabei zusammen"
+   ]
+  },
+  {
    "versionCode": 129,
    "versionName": "0.3.129",
    "date": "2026-12-29",
@@ -215,16 +224,6 @@
     "Acht neue Filme im Bordkino, je rund zwei Minuten: Apollo 11, Landung auf dem Mars, der kleine Marshubschrauber, die Erde bei Nacht, die Sonne, Voyager, Hubbles schönste Bilder und ein Stummfilm mit Kami und Neko",
     "Größeres Regal unter dem Projektor mit Platz für alle zwölf Filmdosen",
     "Der eingelegte Film läuft in Endlosschleife, bis du ihn anhältst. Neue Filme laden beim ersten Mal aus dem Internet und bleiben dann an Bord"
-   ]
-  },
-  {
-   "versionCode": 104,
-   "versionName": "0.3.104",
-   "date": "2026-12-28",
-   "news": [
-    "In der Aufzughalle hängt jetzt eine große Karte vom Wohnring: Raum antippen, die richtige Tür leuchtet, einsteigen, und der Aufzug fährt von selbst los",
-    "Stopp im Aufzug: Die Kabine hält unterwegs im Glasschacht an, damit du dich in Ruhe umsehen kannst",
-    "In der Kabine hängt statt der Karte ein kleines Bedienfeld mit großen Tasten"
    ]
   }
  ],
