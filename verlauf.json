@@ -874,6 +874,15 @@
  ],
  "mini-transport-tycoon": [
   {
+   "versionCode": 88,
+   "versionName": "0.81",
+   "date": "2026-12-29",
+   "news": [
+    "Tippst du auf eine rote Straße, stehen Kreisel und Ampel mit Abbiegespuren gleich als Knopf bereit.",
+    "An Kreuzungen ohne Ampel fahren jetzt mehrere Wagen hintereinander durch, der Verkehr rollt besser."
+   ]
+  },
+  {
    "versionCode": 87,
    "versionName": "0.80",
    "date": "2026-12-29",
