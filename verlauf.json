@@ -1,6 +1,16 @@
 {
  "first-jump": [
   {
+   "versionCode": 113,
+   "versionName": "0.3.113",
+   "date": "2026-12-29",
+   "news": [
+    "Kein Piepen mehr, wenn der Autopilot fliegt: Der Reiseantrieb rauscht jetzt tief und weich",
+    "Die Musik auf dem Weg zu anderen Sternen ist ruhiger und tiefer",
+    "Eisstaub rieselt leise auf die Hülle, statt zu klingeln"
+   ]
+  },
+  {
    "versionCode": 112,
    "versionName": "0.3.112",
    "date": "2026-12-29",
@@ -210,16 +220,6 @@
    "date": "2026-12-28",
    "news": [
     "Im Hyperraum steht kein Kreis mit harter Kante mehr, die Farben gehen fließend ineinander über"
-   ]
-  },
-  {
-   "versionCode": 88,
-   "versionName": "0.3.88",
-   "date": "2026-12-28",
-   "news": [
-    "Das Radio im Cockpit und an den Konsolen läuft wieder, auch wenn dein Schiff einen eigenen Namen hat",
-    "Seite STERNE im Cockpit: „Besucht“ zeigt alle Sterne, bei denen du schon warst. Antippen, „Reise starten“, fertig",
-    "Das Sternenverzeichnis im Kartenraum kann die besuchten Sterne zuerst zeigen"
    ]
   }
  ],
