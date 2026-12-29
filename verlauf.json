@@ -874,6 +874,17 @@
  ],
  "mini-transport-tycoon": [
   {
+   "versionCode": 92,
+   "versionName": "0.85",
+   "date": "2026-12-29",
+   "news": [
+    "Das Spiel heißt jetzt Traffolino. Deine Spielstände bleiben.",
+    "Neue Seite Lizenzen in den Einstellungen.",
+    "Neue Autos und Busse in der Nachkriegszeit.",
+    "Beim Linienlegen verdecken Knöpfe keine Schilder mehr."
+   ]
+  },
+  {
    "versionCode": 91,
    "versionName": "0.84",
    "date": "2026-12-29",
