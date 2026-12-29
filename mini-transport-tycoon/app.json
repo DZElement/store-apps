@@ -3,16 +3,16 @@
   "kind": "Aufbauspiel",
   "wip": true,
   "packageName": "de.dzelement.traffolino",
-  "versionCode": 99,
-  "versionName": "0.92",
+  "versionCode": 100,
+  "versionName": "0.93",
   "minSdk": 24,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-99/mini-transport-tycoon-99.apk",
-  "size": 95899528,
-  "sha256": "9319122c65f20fc8170c26731455e670c0ffdad66a8ae92d27c4b8999f5c86f2",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-100/mini-transport-tycoon-100.apk",
+  "size": 96366856,
+  "sha256": "4e6f4132014610d008f563f2efdbe6e27103238a159fcdd035053205be38edf7",
   "certSha256": "83ecb41ca0e11bf493ae6c1f991c16beaf7c47ed0112a5152cd31f4b408ac014",
   "news": [
-    "Mitfahren: Tippe auf Kutsche, Bus, LKW, Zug oder Schiff und fahr ein Stück mit",
-    "Überraschungen auf der Strecke, zum Beispiel ein umgestürzter Baum. Im Menü abschaltbar"
+    "Jahreszeiten: Frühling, Sommer, Herbst und Winter wechseln sich ab, mit Blüten, Laub und Schnee",
+    "Neben der Uhr siehst du, welche Jahreszeit ist"
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
