@@ -430,6 +430,16 @@
  ],
  "neko-kami": [
   {
+   "versionCode": 7,
+   "versionName": "1.2.1",
+   "date": "2026-12-29",
+   "news": [
+    "Der fiese Klingelton in Level 14 hat eine neue, eigene Melodie",
+    "Neu unter MEHR: die Seite LIZENZEN, auch ohne Internet lesbar",
+    "Kleine Textänderungen in allen sechs Sprachen"
+   ]
+  },
+  {
    "versionCode": 6,
    "versionName": "1.2",
    "date": "2026-12-29",
