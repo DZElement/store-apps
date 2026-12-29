@@ -3,17 +3,15 @@
   "kind": "Weltraumspiel",
   "wip": true,
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 105,
-  "versionName": "0.3.105",
+  "versionCode": 106,
+  "versionName": "0.3.106",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-105/first-jump-105.apk",
-  "size": 93464514,
-  "sha256": "c51dc77d0c890abc0b6c1515043b686bae590173fbf1bf1c65ec0b221552af43",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-106/first-jump-106.apk",
+  "size": 93502611,
+  "sha256": "86343ab64d6b169028dbe68d6ddf41090ec1582539fc09926d76d96eba96c3bd",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Acht neue Filme im Bordkino, je rund zwei Minuten: Apollo 11, Landung auf dem Mars, der kleine Marshubschrauber, die Erde bei Nacht, die Sonne, Voyager, Hubbles schönste Bilder und ein Stummfilm mit Kami und Neko",
-    "Größeres Regal unter dem Projektor mit Platz für alle zwölf Filmdosen",
-    "Der eingelegte Film läuft in Endlosschleife, bis du ihn anhältst. Neue Filme laden beim ersten Mal aus dem Internet und bleiben dann an Bord"
+    "Neue Seite „Lizenzen und Quellen“ im Info-Menü: wer die Bilder, Karten, Schriften, Töne und Sterndaten gemacht hat, mit allen Lizenztexten, auch ohne Internet lesbar"
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
