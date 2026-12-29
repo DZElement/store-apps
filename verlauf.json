@@ -1,6 +1,14 @@
 {
  "first-jump": [
   {
+   "versionCode": 107,
+   "versionName": "0.3.107",
+   "date": "2026-12-29",
+   "news": [
+    "Zwei neue Orte im Erinnerungsraum: Morgenrot in den Bergen und Schloss Solitude bei Nacht. Dafür sind Times Square und Shibuya weg"
+   ]
+  },
+  {
    "versionCode": 106,
    "versionName": "0.3.106",
    "date": "2026-12-29",
@@ -217,15 +225,6 @@
     "Der Maschinenraum öffnet sich in eine große Halle: Dort schwebt der Sprungkern zwischen kreisenden Ringen und Blitzen",
     "Am Kernpult fährst du den Kern selbst hoch. Kommst du nah heran, greifen die Blitze nach deiner Hand",
     "Der Kern dreht auf, wenn das Schiff fliegt oder springt"
-   ]
-  },
-  {
-   "versionCode": 82,
-   "versionName": "0.3.82",
-   "date": "2026-12-28",
-   "news": [
-    "Kein schrilles Piepen mehr bei Ankunft, vollem Tank und Abtasten: Die Töne sind jetzt tief und weich",
-    "Das Gluckern beim Tanken ist leiser und wird mit der Zeit seltener"
    ]
   }
  ],
