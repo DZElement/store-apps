@@ -1,17 +1,17 @@
 {
-  "name": "First Jump",
+  "name": "Ad Auroram – First Jump",
   "kind": "Weltraumspiel",
   "wip": true,
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 108,
-  "versionName": "0.3.108",
+  "versionCode": 109,
+  "versionName": "0.3.109",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-108/first-jump-108.apk",
-  "size": 93468122,
-  "sha256": "71114d9e5fd36fa9b8d9a2a13c2e7768655e4b3d7a4423d64ca948fe31b18272",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-109/first-jump-109.apk",
+  "size": 93468142,
+  "sha256": "ab3a9b18ebf255c27891863dff66f199822c713a89377a4cd1e21959d02ef82c",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Neuer Ort im Erinnerungsraum und als Puzzle: die Felsen der Sächsischen Schweiz. Shanghai ist dafür weg"
+    "First Jump hat einen neuen Namen: Ad Auroram – First Jump. Dein Spielstand bleibt erhalten"
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
