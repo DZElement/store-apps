@@ -895,6 +895,17 @@
  ],
  "mini-transport-tycoon": [
   {
+   "versionCode": 97,
+   "versionName": "0.90",
+   "date": "2026-12-29",
+   "news": [
+    "Die Karte bleibt beim Setzen stehen und springt nicht mehr weg",
+    "Der zweite Halt liegt im selben Ort",
+    "Die Karte am Halt sagt jetzt „Neue Linie ab hier“ und lässt vorhandene Linien ändern",
+    "Im Menü steht nach dem Antippen eines Schalters, was er tut"
+   ]
+  },
+  {
    "versionCode": 96,
    "versionName": "0.89",
    "date": "2026-12-29",
