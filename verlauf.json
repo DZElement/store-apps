@@ -330,6 +330,16 @@
  ],
  "durak": [
   {
+   "versionCode": 12,
+   "versionName": "2.2",
+   "date": "2026-12-29",
+   "news": [
+    "Durak spricht jetzt sechs Sprachen: Deutsch, Englisch, Spanisch, Französisch, brasilianisches Portugiesisch und Russisch",
+    "Beim ersten Start gilt die Sprache deines Handys, umstellen kannst du sie in den Optionen",
+    "Sprüche am Ende einer Partie bleiben auf schmalen Handys ganz im Bild"
+   ]
+  },
+  {
    "versionCode": 11,
    "versionName": "2.1",
    "date": "2026-12-28",
