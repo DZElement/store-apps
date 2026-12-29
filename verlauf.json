@@ -513,6 +513,15 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 68,
+   "versionName": "1.1.68",
+   "date": "2026-12-29",
+   "news": [
+    "Tastatur: Sonderzeichen kommen jetzt auch, wenn du einen Buchstaben gedrückt hältst",
+    "Neuer Schalter: Knopf !#1 ausblenden, dann ist die Leertaste breiter"
+   ]
+  },
+  {
    "versionCode": 67,
    "versionName": "1.1.67",
    "date": "2026-12-29",
@@ -724,16 +733,6 @@
     "100 verschiedene Katzen statt 17, jede mit eigenem Outfit",
     "Alle 100 gefangenen Fehler kommt eine neue Katze, immer im gleichen Abstand",
     "Die Rangliste öffnet gleich bei deiner aktuellen Katze"
-   ]
-  },
-  {
-   "versionCode": 42,
-   "versionName": "1.1.42",
-   "date": "2026-12-27",
-   "news": [
-    "Einstellungen aufgeräumt: kurze Startseite statt langer Liste, jedes Thema hat eine eigene Seite",
-    "Einrichtung führt dich in Schritten 1, 2, 3",
-    "Abgleich mit dem PC ist Schritt für Schritt erklärt, auch für weitere Geräte"
    ]
   }
  ],
