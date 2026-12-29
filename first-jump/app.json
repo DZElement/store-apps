@@ -3,15 +3,16 @@
   "kind": "Weltraumspiel",
   "wip": true,
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 111,
-  "versionName": "0.3.111",
+  "versionCode": 112,
+  "versionName": "0.3.112",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-111/first-jump-111.apk",
-  "size": 93468830,
-  "sha256": "5e100ac97bf86f88201a4543addc285ec0c5a4a44be035692ec339174fed4160",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-112/first-jump-112.apk",
+  "size": 93470190,
+  "sha256": "0ad9eb1167b5fcefb6649fe566da12d6ff1bb062cf0ec2114c7000e2f1d74271",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Im Erinnerungsraum bewegt sich der Wasserfall im Wald: Das Wasser fällt, unten steigt Gischt auf, und Wellen laufen über den Teich"
+    "Im Cockpit siehst du viel mehr nach draußen: Pult und Lagekugel stehen tiefer, die Frontscheibe ist größer",
+    "Neue Fenster links und rechts neben dem Pilotensitz"
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
