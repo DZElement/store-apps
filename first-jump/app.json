@@ -3,16 +3,15 @@
   "kind": "Weltraumspiel",
   "wip": true,
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 110,
-  "versionName": "0.3.110",
+  "versionCode": 111,
+  "versionName": "0.3.111",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-110/first-jump-110.apk",
-  "size": 93467938,
-  "sha256": "bb5e9b280f2937ea6c65d313d077ac12d14e5cb16d509c42a60446c5fdec18d4",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-111/first-jump-111.apk",
+  "size": 93468830,
+  "sha256": "5e100ac97bf86f88201a4543addc285ec0c5a4a44be035692ec339174fed4160",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Das Spiel erscheint auf dem Handy nicht mehr als Symbolpaket. Das App-Symbol kannst du weiter in den Einstellungen wählen",
-    "Der App-Store heißt jetzt auch im Spiel Appavia"
+    "Im Erinnerungsraum bewegt sich der Wasserfall im Wald: Das Wasser fällt, unten steigt Gischt auf, und Wellen laufen über den Teich"
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
