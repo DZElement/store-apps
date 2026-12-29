@@ -1,6 +1,15 @@
 {
  "first-jump": [
   {
+   "versionCode": 133,
+   "versionName": "0.3.133",
+   "date": "2026-12-29",
+   "news": [
+    "Im Cockpit bleiben Lehne und Luke da, wenn du dich im Sitz umdrehst. In der Landefähre siehst du jetzt eine richtige Tür zum Laderaum",
+    "In Höhlen kommt der besondere Moment von selbst, sobald du drinnen bist"
+   ]
+  },
+  {
    "versionCode": 131,
    "versionName": "0.3.131",
    "date": "2026-12-29",
@@ -215,14 +224,6 @@
    "date": "2026-12-29",
    "news": [
     "Zwei neue Orte im Erinnerungsraum: Morgenrot in den Bergen und Schloss Solitude bei Nacht. Dafür sind Times Square und Shibuya weg"
-   ]
-  },
-  {
-   "versionCode": 106,
-   "versionName": "0.3.106",
-   "date": "2026-12-29",
-   "news": [
-    "Neue Seite „Lizenzen und Quellen“ im Info-Menü: wer die Bilder, Karten, Schriften, Töne und Sterndaten gemacht hat, mit allen Lizenztexten, auch ohne Internet lesbar"
    ]
   }
  ],
