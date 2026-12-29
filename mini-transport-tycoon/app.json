@@ -3,15 +3,16 @@
   "kind": "Aufbauspiel",
   "wip": true,
   "packageName": "de.dzelement.minitransporttycoon",
-  "versionCode": 90,
-  "versionName": "0.83",
+  "versionCode": 91,
+  "versionName": "0.84",
   "minSdk": 24,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-90/mini-transport-tycoon-90.apk",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-91/mini-transport-tycoon-91.apk",
   "size": 76571898,
-  "sha256": "18430e2f7b87d8181ad9eaa1c94071216471c1f6808bb1caa8ca0ae2f029728e",
+  "sha256": "4afdecc590b1723c488d4d355458c25c6572842c5c34ae82e4b19929049138ec",
   "certSha256": "83ecb41ca0e11bf493ae6c1f991c16beaf7c47ed0112a5152cd31f4b408ac014",
   "news": [
-    "Halt, Parkhaus, Bahnhof und Hafen lassen sich in großen Städten viel flüssiger ziehen."
+    "Halt, Parkhaus, Bahnhof und Hafen lassen sich in großen Städten viel flüssiger ziehen.",
+    "Große Städte stocken weniger, wenn neue Parks und Straßen entstehen."
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
