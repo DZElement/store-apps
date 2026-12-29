@@ -3,16 +3,16 @@
   "kind": "Aufbauspiel",
   "wip": true,
   "packageName": "de.dzelement.traffolino",
-  "versionCode": 100,
-  "versionName": "0.93",
+  "versionCode": 101,
+  "versionName": "0.94",
   "minSdk": 24,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-100/mini-transport-tycoon-100.apk",
-  "size": 96366856,
-  "sha256": "4e6f4132014610d008f563f2efdbe6e27103238a159fcdd035053205be38edf7",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-101/mini-transport-tycoon-101.apk",
+  "size": 97247945,
+  "sha256": "a6d6188186f73d3c9d13c24956398234ed42793fbcddc1d3e6e8e6a3c629b651",
   "certSha256": "83ecb41ca0e11bf493ae6c1f991c16beaf7c47ed0112a5152cd31f4b408ac014",
   "news": [
-    "Jahreszeiten: Frühling, Sommer, Herbst und Winter wechseln sich ab, mit Blüten, Laub und Schnee",
-    "Neben der Uhr siehst du, welche Jahreszeit ist"
+    "Feste: Jede Jahreszeit hat ihr eigenes Fest mit Buden, Gästen und Lichterketten",
+    "Wagen wenden vor einer Sperre, sobald die Gegenspur frei ist"
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
