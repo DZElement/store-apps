@@ -1,6 +1,16 @@
 {
  "first-jump": [
   {
+   "versionCode": 118,
+   "versionName": "0.3.118",
+   "date": "2026-12-29",
+   "news": [
+    "Besuch im All ist jetzt auf einen Blick zu erkennen: Im Heck des Boots brennt Licht, jemand winkt, und darunter steht der Name",
+    "Kami und Neko liegen manchmal in den Betten",
+    "Körbchen in der Katzenkammer: Das Aufschütteln der Kissen ist jetzt zu sehen"
+   ]
+  },
+  {
    "versionCode": 117,
    "versionName": "0.3.117",
    "date": "2026-12-29",
@@ -215,16 +225,6 @@
    "news": [
     "Das Spiel startet wieder, auch mit älteren Spielständen. Dein Fortschritt bleibt erhalten",
     "Klappt der Start einmal nicht, gibt es jetzt einen Knopf zum Neuladen"
-   ]
-  },
-  {
-   "versionCode": 93,
-   "versionName": "0.3.93",
-   "date": "2026-12-28",
-   "news": [
-    "Liegt Kami oder Neko auf deinem Schoß, kannst du sie streicheln: Knopf „Streicheln“ oder die Katze antippen",
-    "Gedrückt halten krault weiter, bis sie sich auf den Rücken dreht",
-    "Im Bett liegen die Katzen jetzt auf der Decke statt darin"
    ]
   }
  ],
