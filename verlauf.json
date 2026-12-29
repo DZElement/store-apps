@@ -509,6 +509,15 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 64,
+   "versionName": "1.1.64",
+   "date": "2026-12-29",
+   "news": [
+    "Neue Katzen-Taste auf der Tastatur: schaltet die schwebende Katze aus und wieder ein",
+    "Die Löschtaste vibriert beim Gedrückthalten leicht weiter"
+   ]
+  },
+  {
    "versionCode": 63,
    "versionName": "1.1.63",
    "date": "2026-12-29",
@@ -723,16 +732,6 @@
     "Samsung DeX: Die Katze kommt sofort und sitzt auf dem richtigen Bildschirm direkt am Textfeld",
     "Maus: Klick auf die Katze korrigiert, Rechtsklick öffnet das Fenster",
     "Externe Tastatur: Strg+Shift+Y korrigiert, das geht mit einer Hand (abschaltbar unter ⚙)"
-   ]
-  },
-  {
-   "versionCode": 35,
-   "versionName": "1.1.35",
-   "date": "2026-12-26",
-   "news": [
-    "Samsung DeX: Die Katze kommt sofort und sitzt auf dem richtigen Bildschirm direkt am Textfeld",
-    "Maus: Klick auf die Katze korrigiert, Rechtsklick öffnet das Fenster",
-    "Neu für externe Tastaturen: Strg+Alt+K korrigiert, abschaltbar unter ⚙"
    ]
   }
  ],
