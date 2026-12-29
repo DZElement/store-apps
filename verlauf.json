@@ -1,6 +1,14 @@
 {
  "first-jump": [
   {
+   "versionCode": 108,
+   "versionName": "0.3.108",
+   "date": "2026-12-29",
+   "news": [
+    "Neuer Ort im Erinnerungsraum und als Puzzle: die Felsen der Sächsischen Schweiz. Shanghai ist dafür weg"
+   ]
+  },
+  {
    "versionCode": 107,
    "versionName": "0.3.107",
    "date": "2026-12-29",
@@ -215,16 +223,6 @@
     "Vom Hocker aus spielst du auch allein die dunklen Steine gegen den Computer",
     "Signale klingen beim Suchen weich und tief, statt zu piepen",
     "Wer zusammen spielt, braucht auf allen Handys diese Version"
-   ]
-  },
-  {
-   "versionCode": 83,
-   "versionName": "0.3.83",
-   "date": "2026-12-28",
-   "news": [
-    "Der Maschinenraum öffnet sich in eine große Halle: Dort schwebt der Sprungkern zwischen kreisenden Ringen und Blitzen",
-    "Am Kernpult fährst du den Kern selbst hoch. Kommst du nah heran, greifen die Blitze nach deiner Hand",
-    "Der Kern dreht auf, wenn das Schiff fliegt oder springt"
    ]
   }
  ],
