@@ -1,6 +1,14 @@
 {
  "first-jump": [
   {
+   "versionCode": 126,
+   "versionName": "0.3.126",
+   "date": "2026-12-29",
+   "news": [
+    "Der Kartenraum ist aus einem Guss: Auf beiden Seiten sitzen alle Bildschirme und Geräte in einer durchgehenden Instrumentenwand, jedes in seinem eigenen Feld"
+   ]
+  },
+  {
    "versionCode": 125,
    "versionName": "0.3.125",
    "date": "2026-12-29",
@@ -220,15 +228,6 @@
    "news": [
     "Gleitschiene: Der Griff bleibt während der Fahrt oben an der Schiene, der Blick nach vorn ist frei",
     "In der drehenden Aufzughalle bleibt man nicht mehr neben dem Durchgang an der Wand hängen"
-   ]
-  },
-  {
-   "versionCode": 100,
-   "versionName": "0.3.100",
-   "date": "2026-12-28",
-   "news": [
-    "Aufzug B hält jetzt direkt in der Krankenstation, die Kälteschlafkammern stehen gleich gegenüber",
-    "Sport ist dafür einen Raum weiter gezogen und hat eine Bank am neuen Fenster bekommen"
    ]
   }
  ],
