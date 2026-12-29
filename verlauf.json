@@ -709,6 +709,14 @@
  ],
  "dock": [
   {
+   "versionCode": 17,
+   "versionName": "0.17",
+   "date": "2026-12-29",
+   "news": [
+    "Neue Seite „Lizenzen“ hinter dem Zahnrad: Sie zeigt, welche Schrift und welche Symbole Aurora benutzt. Auch ohne Internet lesbar"
+   ]
+  },
+  {
    "versionCode": 16,
    "versionName": "0.16",
    "date": "2026-12-28",
