@@ -511,6 +511,14 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 58,
+   "versionName": "1.1.58",
+   "date": "2026-12-29",
+   "news": [
+    "Texte im Tastentest angepasst"
+   ]
+  },
+  {
    "versionCode": 57,
    "versionName": "1.1.57",
    "date": "2026-12-29",
