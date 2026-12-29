@@ -895,6 +895,18 @@
  ],
  "mini-transport-tycoon": [
   {
+   "versionCode": 96,
+   "versionName": "0.89",
+   "date": "2026-12-29",
+   "news": [
+    "Du verdienst nur noch ein Viertel. Der Unterhalt kostet auch nur noch ein Viertel, sonst machten LKW Verlust. Am besten ein neues Spiel anfangen.",
+    "Bewegter Hintergrund im Hauptmenü, er zeigt nur Zeiten, die du schon erreicht hast",
+    "Tipps treffen besser, was du meinst, und Fenster verdecken keine Knöpfe mehr",
+    "Der Hinweis oben sagt auch später, in welchem Ort vielen eine Linie fehlt",
+    "Die Konkurrenz heißt jetzt „Krähe & Söhne“ und „Murmel & Töchter“"
+   ]
+  },
+  {
    "versionCode": 95,
    "versionName": "0.88",
    "date": "2026-12-29",
