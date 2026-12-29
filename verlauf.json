@@ -898,6 +898,19 @@
  ],
  "mini-transport-tycoon": [
   {
+   "versionCode": 95,
+   "versionName": "0.88",
+   "date": "2026-12-29",
+   "news": [
+    "Traffolino ist jetzt eine neue App. Karten aus der alten kommen nicht mit, die alte kannst du löschen.",
+    "Busse lassen sich immer verkaufen, auch mitten im Stau, einzeln oder fünf auf einmal",
+    "„Auflösen“ verkauft die Busse der Linie gleich mit, der Pfeil holt alles zurück",
+    "Das Spiel rät erst dann zum nächsten Bus, wenn der letzte sein Geld verdient",
+    "Neu gegen Stau: Tunnel unter der Stadt",
+    "Weniger Arbeit beim Zeichnen von Häusern und Schatten"
+   ]
+  },
+  {
    "versionCode": 94,
    "versionName": "0.87",
    "date": "2026-12-29",
