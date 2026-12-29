@@ -3,16 +3,16 @@
   "kind": "Aufbauspiel",
   "wip": true,
   "packageName": "de.dzelement.traffolino",
-  "versionCode": 98,
-  "versionName": "0.91",
+  "versionCode": 99,
+  "versionName": "0.92",
   "minSdk": 24,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-98/mini-transport-tycoon-98.apk",
-  "size": 95800783,
-  "sha256": "a43d1fb4dcdb10fb50a25e309c9fd3f8ba77301e66e09c8606b6e47ff937558b",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-99/mini-transport-tycoon-99.apk",
+  "size": 95899528,
+  "sha256": "9319122c65f20fc8170c26731455e670c0ffdad66a8ae92d27c4b8999f5c86f2",
   "certSha256": "83ecb41ca0e11bf493ae6c1f991c16beaf7c47ed0112a5152cd31f4b408ac014",
   "news": [
-    "Fahrgäste steigen um: Teilen sich zwei Linien einen Halt, fahren die Leute mit der anderen weiter",
-    "Die Konkurrenz findet auch auf vollen Karten freie Strecken"
+    "Mitfahren: Tippe auf Kutsche, Bus, LKW, Zug oder Schiff und fahr ein Stück mit",
+    "Überraschungen auf der Strecke, zum Beispiel ein umgestürzter Baum. Im Menü abschaltbar"
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
