@@ -509,6 +509,17 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 63,
+   "versionName": "1.1.63",
+   "date": "2026-12-29",
+   "news": [
+    "Die unterste Tastenreihe reagiert jetzt auch, wenn das Handy mit Wischgesten bedient wird",
+    "Leertaste gedrückt halten und schieben bewegt den Cursor. Zum Wechseln der Tastatur !#1 gedrückt halten",
+    "Deine aktuelle Katze sitzt auf dem Meowcorrect-Knopf, und bei Schwarz ist er nicht mehr blau",
+    "Beim Einstellen der Tastatur bleibt die Vorschau immer unten im Bild"
+   ]
+  },
+  {
    "versionCode": 62,
    "versionName": "1.1.62",
    "date": "2026-12-29",
@@ -722,16 +733,6 @@
     "Samsung DeX: Die Katze kommt sofort und sitzt auf dem richtigen Bildschirm direkt am Textfeld",
     "Maus: Klick auf die Katze korrigiert, Rechtsklick öffnet das Fenster",
     "Neu für externe Tastaturen: Strg+Alt+K korrigiert, abschaltbar unter ⚙"
-   ]
-  },
-  {
-   "versionCode": 34,
-   "versionName": "1.1.34",
-   "date": "2026-12-26",
-   "news": [
-    "Antworten: Nachricht kopieren, „Antworten“ antippen und aus drei Vorschlägen wählen",
-    "Sag mit ein paar Stichworten, was in der Antwort stehen soll",
-    "Mein Stil: Die Katze lernt aus deinem Verlauf, wie du schreibst. Korrekturen und Antworten klingen dann mehr nach dir (⚙ → Mein Stil)"
    ]
   }
  ],
