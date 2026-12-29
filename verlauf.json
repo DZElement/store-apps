@@ -1,6 +1,15 @@
 {
  "first-jump": [
   {
+   "versionCode": 121,
+   "versionName": "0.3.121",
+   "date": "2026-12-29",
+   "news": [
+    "Die farbigen Schleier am Himmel laufen weich ineinander, keine Flächen mit harten Kanten mehr",
+    "Dasselbe gilt für die Nebel um sterbende Sterne und Pulsare"
+   ]
+  },
+  {
    "versionCode": 120,
    "versionName": "0.3.120",
    "date": "2026-12-29",
@@ -217,15 +226,6 @@
    "date": "2026-12-28",
    "news": [
     "Im anderen Zugvogel-Schiff ist der Weg nach vorn wieder frei, das Abenteuer geht weiter"
-   ]
-  },
-  {
-   "versionCode": 95,
-   "versionName": "0.3.95",
-   "date": "2026-12-28",
-   "news": [
-    "Neuer Spielraum hinter der linken Luke am Heck: Würfelball im Glaswürfel für bis zu vier Mitspieler, allein spielt die Crew mit",
-    "Neue Drohnenbucht hinter der unteren Luke: Steuere eine Drohne selbst ums Schiff und hol Eis für den Tank"
    ]
   }
  ],
