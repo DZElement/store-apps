@@ -1,6 +1,14 @@
 {
  "first-jump": [
   {
+   "versionCode": 109,
+   "versionName": "0.3.109",
+   "date": "2026-12-29",
+   "news": [
+    "First Jump hat einen neuen Namen: Ad Auroram – First Jump. Dein Spielstand bleibt erhalten"
+   ]
+  },
+  {
    "versionCode": 108,
    "versionName": "0.3.108",
    "date": "2026-12-29",
@@ -212,17 +220,6 @@
    "date": "2026-12-28",
    "news": [
     "Im Erinnerungsraum steht das Pult für Licht und Musik nicht mehr vor der Kinoleinwand, sondern am Rand beim Gang"
-   ]
-  },
-  {
-   "versionCode": 84,
-   "versionName": "0.3.84",
-   "date": "2026-12-28",
-   "news": [
-    "Schach, Dame und Mühle gegen Freunde im selben WLAN: Einer sitzt auf dem Sofa, einer auf dem neuen Hocker gegenüber",
-    "Vom Hocker aus spielst du auch allein die dunklen Steine gegen den Computer",
-    "Signale klingen beim Suchen weich und tief, statt zu piepen",
-    "Wer zusammen spielt, braucht auf allen Handys diese Version"
    ]
   }
  ],
