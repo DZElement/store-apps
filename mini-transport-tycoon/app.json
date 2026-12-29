@@ -3,16 +3,16 @@
   "kind": "Aufbauspiel",
   "wip": true,
   "packageName": "de.dzelement.minitransporttycoon",
-  "versionCode": 87,
-  "versionName": "0.80",
+  "versionCode": 88,
+  "versionName": "0.81",
   "minSdk": 24,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-87/mini-transport-tycoon-87.apk",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-88/mini-transport-tycoon-88.apk",
   "size": 76567802,
-  "sha256": "799db655aa20b3825e5b9670617f2a0cd9536e157359d9805a54424d59cd2c05",
+  "sha256": "712e1f99b1a96b81f4f5621259b137205c74b319f56b97a0ca7304d5fea144a3",
   "certSha256": "83ecb41ca0e11bf493ae6c1f991c16beaf7c47ed0112a5152cd31f4b408ac014",
   "news": [
-    "Eine Straße, die du dicht neben einer anderen ziehst, nutzt diese jetzt mit und zweigt sauber ab.",
-    "Liegt dort schon eine Straße, sagt das Spiel es dir."
+    "Tippst du auf eine rote Straße, stehen Kreisel und Ampel mit Abbiegespuren gleich als Knopf bereit.",
+    "An Kreuzungen ohne Ampel fahren jetzt mehrere Wagen hintereinander durch, der Verkehr rollt besser."
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
