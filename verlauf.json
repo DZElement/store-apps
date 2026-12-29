@@ -1,6 +1,16 @@
 {
  "first-jump": [
   {
+   "versionCode": 105,
+   "versionName": "0.3.105",
+   "date": "2026-12-29",
+   "news": [
+    "Acht neue Filme im Bordkino, je rund zwei Minuten: Apollo 11, Landung auf dem Mars, der kleine Marshubschrauber, die Erde bei Nacht, die Sonne, Voyager, Hubbles schönste Bilder und ein Stummfilm mit Kami und Neko",
+    "Größeres Regal unter dem Projektor mit Platz für alle zwölf Filmdosen",
+    "Der eingelegte Film läuft in Endlosschleife, bis du ihn anhältst. Neue Filme laden beim ersten Mal aus dem Internet und bleiben dann an Bord"
+   ]
+  },
+  {
    "versionCode": 104,
    "versionName": "0.3.104",
    "date": "2026-12-28",
@@ -218,16 +228,6 @@
     "Kälteschlafkammer für Kami und Neko: Auf langen Reisen schlafen sie jetzt zusammengerollt mit",
     "Nach dem Aufwachen haben beide sehr großen Hunger",
     "Antippen ruft sie auch ohne Reise zum Probeliegen"
-   ]
-  },
-  {
-   "versionCode": 80,
-   "versionName": "0.3.80",
-   "date": "2026-12-28",
-   "news": [
-    "In der Aussichtskuppel klopft es: Leuchtende Wesen kommen ans Glas. Wer kommt, hängt vom Ort und von der Farbe der neuen Lampe ab",
-    "Besuchst du sie öfter, werden sie Freunde. Das Gästebuch an der Wand merkt sich alle",
-    "Am Fensterrahmen wächst etwas, während du weg bist"
    ]
   }
  ],
