@@ -19,5 +19,5 @@ Fragt Android, ob dein Browser Apps installieren darf, erlaube es.
 
 Samsung blockiert die Installation? Schalte in den Einstellungen "Automatische Sperre" kurz aus und danach wieder ein.
 
-Miautokorrekt funktioniert nur mit einem eigenen Schlüssel, frag mich vorher. Bei Problemen schick mir einen Screenshot. Viel Spaß!
+Meowcorrect funktioniert nur mit einem eigenen Schlüssel, frag mich vorher. Bei Problemen schick mir einen Screenshot. Viel Spaß!
 ```

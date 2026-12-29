@@ -13,7 +13,7 @@ Ein kleiner App-Store mit selbst gemachten Apps und Spielen für Android. Kosten
 | <img src="durak/icon.png" width="56" alt=""> | **Durak** | Kartenspiel: Werde alle Karten los, sonst bist du der Dummkopf mit der Narrenkappe |
 | <img src="first-jump/icon.png" width="56" alt=""> | **Ad Auroram – First Jump** | Ruhiges Weltraumspiel: Erkunde Planeten und ferne Sterne in deinem Raumschiff |
 | <img src="neko-kami/icon.png" width="56" alt=""> | **Neko & Kami** | Snake im Look alter Handys, mit Geschichte in 20 Leveln |
-| <img src="miautokorrekt/icon.png" width="56" alt=""> | **Miautokorrekt** | Verbessert deine Texte. Braucht einen eigenen Claude-API-Schlüssel |
+| <img src="miautokorrekt/icon.png" width="56" alt=""> | **Meowcorrect** | Verbessert deine Texte. Braucht einen eigenen Claude-API-Schlüssel |
 | <img src="mini-transport-tycoon/icon.png" width="56" alt=""> | **Traffolino** | Aufbauspiel: Aus kleinen Dörfern werden mit Straßen, Schienen und Linien große Städte. Noch in Arbeit |
 
 ## So geht es los
