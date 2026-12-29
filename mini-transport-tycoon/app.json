@@ -3,16 +3,16 @@
   "kind": "Aufbauspiel",
   "wip": true,
   "packageName": "de.dzelement.minitransporttycoon",
-  "versionCode": 85,
-  "versionName": "0.78",
+  "versionCode": 86,
+  "versionName": "0.79",
   "minSdk": 24,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-85/mini-transport-tycoon-85.apk",
-  "size": 76563706,
-  "sha256": "694c2386cbc0f259244b381c2ca9f89dc0b1a22736146d5aa805f8b3f1042567",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-86/mini-transport-tycoon-86.apk",
+  "size": 76567802,
+  "sha256": "3fcee726ab9c8355be45b8b3f6b9ee789e34f2273a098c481d70d84a7a8b99cf",
   "certSha256": "83ecb41ca0e11bf493ae6c1f991c16beaf7c47ed0112a5152cd31f4b408ac014",
   "news": [
-    "Beim Schienenbau steht jetzt, was der neue Zug etwa pro Minute bringt",
-    "Am vollen Bahnhof bietet ein gelber Knopf den nächsten Wagen an"
+    "Züge streifen sich auf dicht verbauten Karten nicht mehr und warten nicht mehr endlos aufeinander.",
+    "Neue Gleise halten mehr Abstand zu anderen, und Weichen teilen sich ein kürzeres Stück Gleis."
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
