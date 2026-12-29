@@ -3,15 +3,16 @@
   "kind": "Weltraumspiel",
   "wip": true,
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 129,
-  "versionName": "0.3.129",
+  "versionCode": 130,
+  "versionName": "0.3.130",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-129/first-jump-129.apk",
-  "size": 94407752,
-  "sha256": "e4420d3ea680d897692727f1f8ee12ecd600a89d6b61ca0fa5455435bdf36366",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-130/first-jump-130.apk",
+  "size": 94422577,
+  "sha256": "64981272949e27fbad766f2ee13e96d53c704e642651ffb0a41037becd62cfe0",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Beim Zelten kommt die Crew nur noch, wenn du sie rufst: An der Funkkonsole am Floh oder in der Landefähre. Sie landet dann mit einer zweiten Fähre, der Meise, in deiner Nähe, hilft beim Zelt und fliegt wieder heim, wenn du sie schickst"
+    "Das Aquarium im Wohnzimmer ist jetzt ein kleines Korallenriff mit Salzwasser: neue Fische, Seepferdchen, Seestern, Korallen und Seegras",
+    "Auch Korallen und Pflanzen lassen sich antippen, manche zucken dabei zusammen"
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
