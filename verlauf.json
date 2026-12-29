@@ -865,6 +865,15 @@
  ],
  "mini-transport-tycoon": [
   {
+   "versionCode": 86,
+   "versionName": "0.79",
+   "date": "2026-12-29",
+   "news": [
+    "Züge streifen sich auf dicht verbauten Karten nicht mehr und warten nicht mehr endlos aufeinander.",
+    "Neue Gleise halten mehr Abstand zu anderen, und Weichen teilen sich ein kürzeres Stück Gleis."
+   ]
+  },
+  {
    "versionCode": 85,
    "versionName": "0.78",
    "date": "2026-12-29",
