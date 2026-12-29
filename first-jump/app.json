@@ -3,16 +3,15 @@
   "kind": "Weltraumspiel",
   "wip": true,
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 134,
-  "versionName": "0.3.134",
+  "versionCode": 135,
+  "versionName": "0.3.135",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-134/first-jump-134.apk",
-  "size": 94813494,
-  "sha256": "04f872ac88fd2c0a58ab4a7a541e9115195d15f1464c0c56ee2563c3e945413a",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-135/first-jump-135.apk",
+  "size": 94815534,
+  "sha256": "560f31d380e4120ac8367520fd4c825ac468eaa4d36e7047c43dd93e1308948c",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Von außen siehst du durch die Fenster im Wohnring jetzt die echten Räume, mit ihrem Licht und geschlossenen Blenden",
-    "Das Cockpit hat außen dieselben Fenster wie innen, dahinter liegt ein einziges Cockpit"
+    "Am Schiff hängen jetzt zwei Landefähren: hinten der Spatz, vorn die Meise. Jede hat ihre eigene Luke im Boden des Rückgrats, und du fliegst mit der, durch deren Luke du steigst. Rufst du die Crew, kommt sie mit der anderen"
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
