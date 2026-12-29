@@ -513,6 +513,14 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 67,
+   "versionName": "1.1.67",
+   "date": "2026-12-29",
+   "news": [
+    "Tastatur: @ und - haben jetzt eigene Tasten neben der Umschalttaste und der Löschtaste"
+   ]
+  },
+  {
    "versionCode": 66,
    "versionName": "1.1.66",
    "date": "2026-12-29",
@@ -726,15 +734,6 @@
     "Einstellungen aufgeräumt: kurze Startseite statt langer Liste, jedes Thema hat eine eigene Seite",
     "Einrichtung führt dich in Schritten 1, 2, 3",
     "Abgleich mit dem PC ist Schritt für Schritt erklärt, auch für weitere Geräte"
-   ]
-  },
-  {
-   "versionCode": 39,
-   "versionName": "1.1.39",
-   "date": "2026-12-27",
-   "news": [
-    "Miautokorrekt gibt es jetzt auch für Windows 11",
-    "Abgleich mit dem PC: Wörterbuch, Stil, Werkzeuge, Einstellungen, Statistik und Verlauf bleiben auf beiden Geräten gleich. Einrichten unter ⚙"
    ]
   }
  ],
