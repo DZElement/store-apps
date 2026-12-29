@@ -1,6 +1,14 @@
 {
  "first-jump": [
   {
+   "versionCode": 137,
+   "versionName": "0.3.137",
+   "date": "2026-12-29",
+   "news": [
+    "Neues Video beim Laden: Es zeigt das Schiff, wie es heute aussieht, mit neuem Bug und neuen Fenstern. Die Wolken springen dabei nicht mehr."
+   ]
+  },
+  {
    "versionCode": 136,
    "versionName": "0.3.136",
    "date": "2026-12-29",
@@ -217,15 +225,6 @@
    "date": "2026-12-29",
    "news": [
     "Im Erinnerungsraum bewegt sich der Wasserfall im Wald: Das Wasser fällt, unten steigt Gischt auf, und Wellen laufen über den Teich"
-   ]
-  },
-  {
-   "versionCode": 110,
-   "versionName": "0.3.110",
-   "date": "2026-12-29",
-   "news": [
-    "Das Spiel erscheint auf dem Handy nicht mehr als Symbolpaket. Das App-Symbol kannst du weiter in den Einstellungen wählen",
-    "Der App-Store heißt jetzt auch im Spiel Appavia"
    ]
   }
  ],
