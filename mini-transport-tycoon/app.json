@@ -3,16 +3,16 @@
   "kind": "Aufbauspiel",
   "wip": true,
   "packageName": "de.dzelement.traffolino",
-  "versionCode": 101,
-  "versionName": "0.94",
+  "versionCode": 102,
+  "versionName": "0.95",
   "minSdk": 24,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-101/mini-transport-tycoon-101.apk",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-102/mini-transport-tycoon-102.apk",
   "size": 97247945,
-  "sha256": "a6d6188186f73d3c9d13c24956398234ed42793fbcddc1d3e6e8e6a3c629b651",
+  "sha256": "ee6a9b4822106336416c77cdd6f70ce98aef87aac3fd03813223718a461cd817",
   "certSha256": "83ecb41ca0e11bf493ae6c1f991c16beaf7c47ed0112a5152cd31f4b408ac014",
   "news": [
-    "Feste: Jede Jahreszeit hat ihr eigenes Fest mit Buden, Gästen und Lichterketten",
-    "Wagen wenden vor einer Sperre, sobald die Gegenspur frei ist"
+    "Bei Festen reichen in der Kutschenzeit weniger Gäste",
+    "Das Minus erscheint nur noch, wenn Wagen wirklich im Weg stehen"
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
