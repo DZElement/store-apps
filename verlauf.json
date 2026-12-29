@@ -471,6 +471,16 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 55,
+   "versionName": "1.1.55",
+   "date": "2026-12-29",
+   "news": [
+    "Neues Einrichtungstutorial: Die Katze führt dich beim ersten Start Schritt für Schritt durch alles",
+    "Du kannst sie dabei gleich an einem Beispiel ausprobieren",
+    "Schon eingerichtet? Das Tutorial findest du unter ⚙ → „Einrichtung“"
+   ]
+  },
+  {
    "versionCode": 54,
    "versionName": "1.1.54",
    "date": "2026-12-28",
