@@ -2,16 +2,15 @@
   "name": "Appavia",
   "kind": "App-Store",
   "packageName": "de.dzelement.dock",
-  "versionCode": 18,
-  "versionName": "0.18",
+  "versionCode": 19,
+  "versionName": "0.19",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-18.apk",
-  "size": 1217918,
-  "sha256": "ef271653410400149a40e3e28a178968be1e9ebfd7c8c4fc62e96b552d7009db",
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-19.apk",
+  "size": 1218018,
+  "sha256": "b2935688f4b264d2612d58f525493b2ac27a2522b23c6b20ed1aeb668f3793cb",
   "certSha256": "e270aa8d09914c8815df7433683c50a75e6759295d5df9e0e47cfb2dbc601524",
   "news": [
-    "Aurora heißt jetzt Appavia, weil es schon einen anderen Store mit dem Namen Aurora gibt. Deine Apps, Einstellungen und der Download-Link bleiben gleich",
-    "Traffolino und Ad Auroram stehen mit neuen Namen und Bildern bereit, auch wenn du gerade offline bist"
+    "Kleine Verbesserungen an der Oberfläche"
   ],
   "icon": "icon.png",
   "image": "bild.jpg",
