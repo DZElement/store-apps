@@ -1,6 +1,6 @@
 # Neue Version in den Store bringen
 
-**Soll die App in den versteckten Bereich? Dann lies nur „Was immer gilt“ und [„Private Apps“](#private-apps).**
+**Soll die App in den versteckten Bereich? Dann lies nur „Was immer gilt“, [„Private Apps“](#private-apps) und, wenn du die APK selbst signierst, [„APK signieren“](#apk-signieren).**
 
 Für die Claude-Chats der einzelnen App-Projekte. Der Store heißt **Appavia** (bis 0.4 „Dock“, bis 0.17 „Aurora“; Dateien und Adressen mit `dock` und `aurora` heißen weiter so) und liest dieses Repo. Was hier auf `main` liegt, wird den Nutzern innerhalb weniger Minuten angeboten.
 
@@ -9,7 +9,7 @@ Jedes Projekt trägt seine neue Version selbst ein. Du darfst dafür direkt auf 
 ## Was immer gilt
 - **Dieses Repo ist öffentlich.** Hier kommen nur fertige APKs, Bilder und Angaben für die Liste hinein. Nie Quellcode, Signaturschlüssel, Passwörter, Tokens, API-Schlüssel oder private Angaben. Das gilt auch für den Inhalt der APK und für Commit-Texte.
 - **Der Paketname bleibt gleich.**
-- **Der Signaturschlüssel bleibt gleich.** Erzeuge nie einen neuen. Ist er nicht auffindbar, hör auf und frag den Besitzer.
+- **Der Signaturschlüssel bleibt gleich.** Erzeuge nie einen neuen. Ist er nicht auffindbar, hör auf und frag den Besitzer. Die einzige Ausnahme ist eine ganz neue App, siehe [„APK signieren“](#apk-signieren).
 - **`versionCode` steigt bei jeder Version**, sonst erscheint kein Update.
 - **Keine fremden Marken und nichts aus fremden Spielen** in Namen, Texten, Bildern und Neuigkeiten, auch keine Vergleiche damit.
 - **Lizenzen:** Die App zeigt alles, was sie von anderen mitbringt, auf einer Seite „Lizenzen“, ohne Internet lesbar.
@@ -104,7 +104,7 @@ Dieser Abschnitt reicht auch, wenn du in einem anderen Claude-Account arbeitest 
 |---|---|
 | Schreibzugriff auf `DZElement/store-apps` | Der Besitzer fügt das Repo deinem Projekt hinzu. Prüfen ohne Änderung: `git push --dry-run origin main` |
 | Seine Erlaubnis, dort direkt auf `main` zu schreiben | Frag ihn, wenn er sie dir noch nicht gegeben hat. Das Werkzeug arbeitet nur auf `main` |
-| Die fertige, signierte APK, höchstens 95 MB | Aus dem Projekt der App. Fehlt der bisherige Signaturschlüssel, hör auf und frag den Besitzer. Auch für eine ganz neue App legst du einen Schlüssel nur an, wenn er zustimmt, und sicherst ihn mit ihm zusammen |
+| Die fertige, signierte APK, höchstens 95 MB | Aus dem Projekt der App. Musst du sie erst signieren, steht der Ablauf unter [„APK signieren“](#apk-signieren). Fehlt der bisherige Signaturschlüssel, hör auf und frag den Besitzer |
 | Einen dauerhaften, nicht öffentlichen Ordner für die Angaben zur App | Am besten im privaten Repo der App, sonst in den Projektdateien |
 | `aurora-kennung.txt`, `app.json` und `verlauf.json` | Nur wenn die App schon im versteckten Bereich ist. Frag den Besitzer, ob das so ist. Fehlen die Dateien dann bei dir, lass sie dir geben und fang nicht neu an |
 
@@ -150,6 +150,96 @@ Das Werkzeug vergleicht Paketname und Zertifikat mit der vorigen Version, versch
 Entfernen: `python3 privat/einstellen.py --weg KENNUNG --hoch`
 
 `privat/handys.json` enthält die öffentlichen Codes der Handys, die mitlesen dürfen. Trag dort nur einen Code ein, den der Besitzer dir selbst gegeben hat. Nach einer Änderung müssen alle privaten Apps neu eingestellt werden.
+
+## APK signieren
+Für Chats, die die App selbst bauen, ohne GitHub Actions. Hat das Projekt der App schon einen eigenen Ablauf, bleib dabei.
+
+**Jede App hat ihren eigenen Schlüssel.** Der Besitzer bewahrt ihn in seinem Passwortmanager auf, als Eintrag „App-SIGNATUR“. Gibt es den Eintrag, nimm nur diesen Schlüssel, sonst sind keine Updates mehr möglich. Findest du ihn nicht, frag den Besitzer.
+
+### Der Eintrag
+Er enthält Passwort **und** Schlüsseldatei, als Text in dieser Form:
+
+```
+App: ...
+Schlüsseldatei: ...
+Alias: ...
+Passwort: ...
+Zertifikat SHA-256: ...
+-----BEGIN SCHLUESSEL BASE64-----
+...
+-----END SCHLUESSEL BASE64-----
+```
+
+Bitte den Besitzer, ihn als Textdatei in die privaten Projektdateien der App zu laden, nicht in den Chat zu schreiben. Für dich gilt:
+- Öffne die Datei nie, weder mit `cat` noch mit einem Lesewerkzeug. Sonst steht das Passwort im Chat.
+- Kein `set -x`, und das Passwort nie direkt in einen Befehl schreiben.
+- Die Datei kommt in kein Repo, auch nicht in ein privates.
+
+### Bauen, signieren, prüfen
+Nötig sind JDK und Android SDK mit `build-tools;35.0.0` und der Plattform, die die App verlangt. Der Release-Build darf keine `signingConfig` haben, dann entsteht eine unsignierte APK. Pass `SIG` und bei Bedarf die Pfade an und führ alles in **einem** Aufruf im Ordner der App aus:
+
+```bash
+(
+set +x; set -euo pipefail; umask 077
+SIG="/pfad/zu/App-SIGNATUR.txt"
+BT="$ANDROID_HOME/build-tools/35.0.0"
+ROH=app/build/outputs/apk/release/app-release-unsigned.apk
+FERTIG=app-signiert.apk
+
+rm -f "$FERTIG"
+./gradlew :app:assembleRelease
+
+W=$(mktemp -d); trap 'rm -rf "$W"' EXIT
+wert() { sed -n "s/^$1: *//p" "$SIG" | tr -d '\r' | sed -n 1p; }
+sed -n '/BEGIN SCHLUESSEL/,/END SCHLUESSEL/p' "$SIG" | grep -v -- '-----' | tr -d '\r' | base64 -d > "$W/app.ks"
+export KS_PASS="$(wert Passwort)"
+
+"$BT/zipalign" -f -p 4 "$ROH" "$W/a.apk"
+"$BT/apksigner" sign --ks "$W/app.ks" --ks-type PKCS12 --ks-key-alias "$(wert Alias)" \
+  --ks-pass env:KS_PASS --key-pass env:KS_PASS --out "$W/fertig.apk" "$W/a.apk"
+"$BT/zipalign" -c -p 4 "$W/fertig.apk"
+
+klein() { tr -d ': \r\n' | tr 'A-F' 'a-f'; }
+IST=$("$BT/apksigner" verify --print-certs "$W/fertig.apk" | sed -n 's/.*certificate SHA-256 digest: //p' | klein)
+SOLL=$(wert "Zertifikat SHA-256" | klein)
+[ -n "$SOLL" ] && [ "$IST" = "$SOLL" ] || { echo "Falsches Zertifikat, nicht veröffentlichen."; exit 1; }
+cp "$W/fertig.apk" "$FERTIG"
+echo "Signiert, das Zertifikat stimmt: $FERTIG"
+)
+```
+
+Kommt am Ende keine Erfolgsmeldung, gibt es keine fertige APK. Veröffentliche dann nichts und frag den Besitzer, wenn das Zertifikat nicht passt.
+
+### Nur für eine ganz neue App ohne Schlüssel
+Erst fragen: Der Besitzer muss zustimmen und bestätigen, dass es für diese App noch keinen Eintrag gibt. Dieser Aufruf legt Schlüssel und Eintrag zusammen an und überschreibt nichts:
+
+```bash
+(
+set +x; set -euo pipefail; umask 077
+APP="MeineApp"; ALIAS="meineapp"
+SIG="/pfad/zu/$APP-SIGNATUR.txt"
+[ ! -e "$SIG" ] || { echo "Es gibt schon einen Schlüssel."; exit 1; }
+W=$(mktemp -d); trap 'rm -rf "$W"' EXIT
+export KS_PASS="$(openssl rand -hex 16)"
+keytool -genkeypair -storetype PKCS12 -keystore "$W/app.p12" -alias "$ALIAS" \
+  -keyalg RSA -keysize 3072 -validity 36500 -dname "CN=$APP" -storepass:env KS_PASS
+ZERT=$(keytool -exportcert -keystore "$W/app.p12" -alias "$ALIAS" -storepass:env KS_PASS | sha256sum | cut -d' ' -f1)
+{
+  echo "App: $APP"
+  echo "Schlüsseldatei: $ALIAS.p12"
+  echo "Alias: $ALIAS"
+  echo "Passwort: $KS_PASS"
+  echo "Zertifikat SHA-256: $ZERT"
+  echo "-----BEGIN SCHLUESSEL BASE64-----"
+  base64 "$W/app.p12"
+  echo "-----END SCHLUESSEL BASE64-----"
+} > "$W/eintrag.txt"
+cp "$W/eintrag.txt" "$SIG"
+echo "Angelegt: $SIG"
+)
+```
+
+Leg die Datei in die privaten Projektdateien der App und gib sie dem Besitzer als Datei. Veröffentliche die erste Version erst, wenn er sie in seinem Passwortmanager gesichert hat: Geht der Schlüssel verloren, lässt sich die App nie wieder aktualisieren.
 
 ## Nur für Appavia selbst
 `dock/aurora.apk` ist immer eine Kopie der neuesten Version. Darauf zeigt der feste Download-Link für neue Nutzer. Überschreib sie bei jeder Version im selben Commit. `apkUrl` zeigt weiter auf `dock-<versionCode>.apk`.
