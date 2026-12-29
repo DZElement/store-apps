@@ -1,6 +1,15 @@
 {
  "first-jump": [
   {
+   "versionCode": 112,
+   "versionName": "0.3.112",
+   "date": "2026-12-29",
+   "news": [
+    "Im Cockpit siehst du viel mehr nach draußen: Pult und Lagekugel stehen tiefer, die Frontscheibe ist größer",
+    "Neue Fenster links und rechts neben dem Pilotensitz"
+   ]
+  },
+  {
    "versionCode": 111,
    "versionName": "0.3.111",
    "date": "2026-12-29",
@@ -211,15 +220,6 @@
     "Das Radio im Cockpit und an den Konsolen läuft wieder, auch wenn dein Schiff einen eigenen Namen hat",
     "Seite STERNE im Cockpit: „Besucht“ zeigt alle Sterne, bei denen du schon warst. Antippen, „Reise starten“, fertig",
     "Das Sternenverzeichnis im Kartenraum kann die besuchten Sterne zuerst zeigen"
-   ]
-  },
-  {
-   "versionCode": 87,
-   "versionName": "0.3.87",
-   "date": "2026-12-28",
-   "news": [
-    "Neue Lagekugel mitten auf dem Pult: Sie zeigt, wie das Schiff zum nächsten großen Himmelskörper liegt. Blau ist weg von ihm, Braun zu ihm hin",
-    "Auf der Kugel siehst du auch Flugrichtung, Ziel, Kurs, Höhe und Schub. Antippen zeigt das Tempo"
    ]
   }
  ],
