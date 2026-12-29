@@ -3,15 +3,15 @@
   "kind": "Weltraumspiel",
   "wip": true,
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 128,
-  "versionName": "0.3.128",
+  "versionCode": 129,
+  "versionName": "0.3.129",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-128/first-jump-128.apk",
-  "size": 94395955,
-  "sha256": "82bb059de0bf075f6c9491ca88b55160b1ea96e70787032c2460c7d3be2c3a1c",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-129/first-jump-129.apk",
+  "size": 94407752,
+  "sha256": "e4420d3ea680d897692727f1f8ee12ecd600a89d6b61ca0fa5455435bdf36366",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Kleine Aufträge gehen weiter: Nach dem ersten Flugauftrag schickt die Werft immer wieder einen neuen Zettel ans Klemmbrett. Fotografieren, Proben holen, Pip losschicken, Päckchen ausliefern, alles freiwillig und ohne Frist"
+    "Beim Zelten kommt die Crew nur noch, wenn du sie rufst: An der Funkkonsole am Floh oder in der Landefähre. Sie landet dann mit einer zweiten Fähre, der Meise, in deiner Nähe, hilft beim Zelt und fliegt wieder heim, wenn du sie schickst"
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
