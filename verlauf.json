@@ -1,6 +1,15 @@
 {
  "first-jump": [
   {
+   "versionCode": 114,
+   "versionName": "0.3.114",
+   "date": "2026-12-29",
+   "news": [
+    "Freie Sicht nach vorn: Die Lagekugel und ihr Schild stehen jetzt rechts neben den Rundinstrumenten",
+    "Das Kärtchen mit dem Flugauftrag verschwindet, sobald alles erledigt ist"
+   ]
+  },
+  {
    "versionCode": 113,
    "versionName": "0.3.113",
    "date": "2026-12-29",
@@ -212,14 +221,6 @@
     "Briefe liest und beantwortest du jetzt an Funkpost-Konsolen: in deiner Kabine, im Sportraum, bei den Crewkabinen und im Rückgrat",
     "Im Cockpit gibt es dafür die neue Monitorseite „Post“",
     "So kommt die Post an Bord: Eine kleine Postsonde springt dem Schiff nach und funkt die Briefe herüber. Der Briefkasten ist weg"
-   ]
-  },
-  {
-   "versionCode": 89,
-   "versionName": "0.3.89",
-   "date": "2026-12-28",
-   "news": [
-    "Im Hyperraum steht kein Kreis mit harter Kante mehr, die Farben gehen fließend ineinander über"
    ]
   }
  ],
