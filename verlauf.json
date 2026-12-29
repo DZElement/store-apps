@@ -1,6 +1,14 @@
 {
  "first-jump": [
   {
+   "versionCode": 129,
+   "versionName": "0.3.129",
+   "date": "2026-12-29",
+   "news": [
+    "Beim Zelten kommt die Crew nur noch, wenn du sie rufst: An der Funkkonsole am Floh oder in der Landefähre. Sie landet dann mit einer zweiten Fähre, der Meise, in deiner Nähe, hilft beim Zelt und fliegt wieder heim, wenn du sie schickst"
+   ]
+  },
+  {
    "versionCode": 128,
    "versionName": "0.3.128",
    "date": "2026-12-29",
@@ -217,16 +225,6 @@
     "In der Aufzughalle hängt jetzt eine große Karte vom Wohnring: Raum antippen, die richtige Tür leuchtet, einsteigen, und der Aufzug fährt von selbst los",
     "Stopp im Aufzug: Die Kabine hält unterwegs im Glasschacht an, damit du dich in Ruhe umsehen kannst",
     "In der Kabine hängt statt der Karte ein kleines Bedienfeld mit großen Tasten"
-   ]
-  },
-  {
-   "versionCode": 103,
-   "versionName": "0.3.103",
-   "date": "2026-12-28",
-   "news": [
-    "Edda, Tarek und Juna arbeiten jetzt auch: Sie wischen, reparieren, schleppen Kisten, putzen das Aquarium und lesen Werte ab",
-    "Tippst du sie dabei an, erzählen sie etwas dazu, mit 15 neuen gesprochenen Sätzen",
-    "Neu im Schiff: Wartungsklappen zum Öffnen in den Wänden und eine Ecke im Lager für Werkzeugkasten, Wischer und Vorratskiste"
    ]
   }
  ],
