@@ -1,6 +1,16 @@
 {
  "first-jump": [
   {
+   "versionCode": 117,
+   "versionName": "0.3.117",
+   "date": "2026-12-29",
+   "news": [
+    "Der Raum „Ankunft“ heißt jetzt „Sternendiele“",
+    "„Deine Kabine“ heißt jetzt „Quartier des Captains“",
+    "Beide Namen stehen überall im Schiff: auf Türschildern, Aufzugkarte und Wegweisern"
+   ]
+  },
+  {
    "versionCode": 116,
    "versionName": "0.3.116",
    "date": "2026-12-29",
@@ -215,14 +225,6 @@
     "Liegt Kami oder Neko auf deinem Schoß, kannst du sie streicheln: Knopf „Streicheln“ oder die Katze antippen",
     "Gedrückt halten krault weiter, bis sie sich auf den Rücken dreht",
     "Im Bett liegen die Katzen jetzt auf der Decke statt darin"
-   ]
-  },
-  {
-   "versionCode": 92,
-   "versionName": "0.3.92",
-   "date": "2026-12-28",
-   "news": [
-    "Im Orbit bleibt das Schiff genau so stehen, wie du es drehst: immer dieselbe Seite zum Himmelskörper, auch wenn du durchs Schiff läufst oder später weiterspielst"
    ]
   }
  ],
