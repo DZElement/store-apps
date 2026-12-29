@@ -1,18 +1,20 @@
 {
-  "name": "Mini Transport Tycoon",
+  "name": "Traffolino",
   "kind": "Aufbauspiel",
   "wip": true,
   "packageName": "de.dzelement.minitransporttycoon",
-  "versionCode": 91,
-  "versionName": "0.84",
+  "versionCode": 92,
+  "versionName": "0.85",
   "minSdk": 24,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-91/mini-transport-tycoon-91.apk",
-  "size": 76571898,
-  "sha256": "4afdecc590b1723c488d4d355458c25c6572842c5c34ae82e4b19929049138ec",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-92/mini-transport-tycoon-92.apk",
+  "size": 76760824,
+  "sha256": "b6c7689779eb59232338936c8a0d025b0b052e4c8081468dae9b397ce2127626",
   "certSha256": "83ecb41ca0e11bf493ae6c1f991c16beaf7c47ed0112a5152cd31f4b408ac014",
   "news": [
-    "Halt, Parkhaus, Bahnhof und Hafen lassen sich in großen Städten viel flüssiger ziehen.",
-    "Große Städte stocken weniger, wenn neue Parks und Straßen entstehen."
+    "Das Spiel heißt jetzt Traffolino. Deine Spielstände bleiben.",
+    "Neue Seite Lizenzen in den Einstellungen.",
+    "Neue Autos und Busse in der Nachkriegszeit.",
+    "Beim Linienlegen verdecken Knöpfe keine Schilder mehr."
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
@@ -23,5 +25,5 @@
     "4-grossstadt.jpg",
     "5-neonnacht.jpg"
   ],
-  "description": "Bau Straßen, Schienen und Linien und sieh zu, wie aus kleinen Dörfern große Städte werden.\n\nDu fängst mit Kutschen an und kommst über fünf Zeitalter bis in die nahe Zukunft. Unterwegs kommen Busse, LKW, Züge, Fähren, Flugzeuge, U-Bahn und Flugtaxis dazu. Orte, die du gut anschließt, wachsen, und alles sieht so aus wie in seiner Zeit. Aufträge und große Projekte bringen dich ins nächste Zeitalter.\n\nDas Spiel ist noch mitten in der Entwicklung: Es ändert sich oft, und es kann Fehler geben. Keine Werbung, keine Anmeldung, läuft ohne Internet."
+  "description": "A Cozy Traffic Game\n\nBau Straßen, Schienen und Linien und sieh zu, wie aus kleinen Dörfern große Städte werden.\n\nDu fängst mit Kutschen an und kommst über fünf Zeitalter bis in die nahe Zukunft. Unterwegs kommen Busse, LKW, Züge, Fähren, Flugzeuge, U-Bahn und Flugtaxis dazu. Orte, die du gut anschließt, wachsen, und alles sieht so aus wie in seiner Zeit. Aufträge und große Projekte bringen dich ins nächste Zeitalter.\n\nDas Spiel ist noch mitten in der Entwicklung: Es ändert sich oft, und es kann Fehler geben. Keine Werbung, keine Anmeldung, läuft ohne Internet."
 }
