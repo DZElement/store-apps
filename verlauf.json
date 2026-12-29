@@ -1,6 +1,16 @@
 {
  "first-jump": [
   {
+   "versionCode": 124,
+   "versionName": "0.3.124",
+   "date": "2026-12-29",
+   "news": [
+    "Ruinen auf fremden Welten: Nach dem Rätsel liegen drei Bauteile in der Schale, die du selbst einpackst. Danach steht dort, dass alles gefunden ist",
+    "Die Lichtkugel ist jetzt rund, mit leuchtenden Schlieren, und die Säulen antworten, wenn du sie berührst",
+    "Alle Fenster im Wohnring haben Blenden mit einem Schalter daneben"
+   ]
+  },
+  {
    "versionCode": 123,
    "versionName": "0.3.123",
    "date": "2026-12-29",
@@ -218,16 +228,6 @@
    "date": "2026-12-28",
    "news": [
     "Die Ladeanzeige endet jetzt bei 100 %"
-   ]
-  },
-  {
-   "versionCode": 98,
-   "versionName": "0.3.98",
-   "date": "2026-12-28",
-   "news": [
-    "Paketstation in der Drohnenbucht: Eine gelbe Postdrohne bringt Pakete von der Erde, in der Schleuse liegt nichts mehr herum",
-    "Jede Probe hat jetzt einen Grund: ins Regal stellen, weiterfliegen und später das Ergebnis ablesen",
-    "Was die Drohnen draußen auflesen, kommt als Kapsel in dieselbe Station"
    ]
   }
  ],
