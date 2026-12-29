@@ -3,16 +3,16 @@
   "kind": "Weltraumspiel",
   "wip": true,
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 131,
-  "versionName": "0.3.131",
+  "versionCode": 133,
+  "versionName": "0.3.133",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-131/first-jump-131.apk",
-  "size": 94425575,
-  "sha256": "b6e52f88af42b51cc8347b811c4f740a4b4d158241d7eb7239a3c72a55957d57",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-133/first-jump-133.apk",
+  "size": 94446653,
+  "sha256": "79e1d921dd0b5f5618788415efeaae062411db88b058c48f7a630f434884da64",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Der Greifarm an der Werkstatt ist jetzt drinnen und draußen derselbe: Er sitzt außen am Schiff, und beim Weltraumspaziergang siehst du ihn samt Korb",
-    "Aus dem Werkstattfenster schaust du frei ins All, vorher stand dort eine Wand"
+    "Im Cockpit bleiben Lehne und Luke da, wenn du dich im Sitz umdrehst. In der Landefähre siehst du jetzt eine richtige Tür zum Laderaum",
+    "In Höhlen kommt der besondere Moment von selbst, sobald du drinnen bist"
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
