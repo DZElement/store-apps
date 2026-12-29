@@ -509,6 +509,15 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 66,
+   "versionName": "1.1.66",
+   "date": "2026-12-29",
+   "news": [
+    "Die Tastatur soll nach dem Trennen von Bluetooth-Tastatur oder DeX wieder aufgehen",
+    "Neuer Schalter: Auch mit echter Tastatur zeigen"
+   ]
+  },
+  {
    "versionCode": 65,
    "versionName": "1.1.65",
    "date": "2026-12-29",
@@ -722,15 +731,6 @@
    "news": [
     "Miautokorrekt gibt es jetzt auch für Windows 11",
     "Abgleich mit dem PC: Wörterbuch, Stil, Werkzeuge, Einstellungen, Statistik und Verlauf bleiben auf beiden Geräten gleich. Einrichten unter ⚙"
-   ]
-  },
-  {
-   "versionCode": 38,
-   "versionName": "1.1.38",
-   "date": "2026-12-26",
-   "news": [
-    "Verbrauch: Die App zeigt, was du diesen Monat ungefähr verbraucht hast, jeden Monat neu ab 0",
-    "Restbetrag und Guthaben-Feld sind weg, dafür führt unter ⚙ ein Link zu deinem Guthaben bei Claude"
    ]
   }
  ],
