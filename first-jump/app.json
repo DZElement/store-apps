@@ -3,15 +3,15 @@
   "kind": "Weltraumspiel",
   "wip": true,
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 106,
-  "versionName": "0.3.106",
+  "versionCode": 107,
+  "versionName": "0.3.107",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-106/first-jump-106.apk",
-  "size": 93502611,
-  "sha256": "86343ab64d6b169028dbe68d6ddf41090ec1582539fc09926d76d96eba96c3bd",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-107/first-jump-107.apk",
+  "size": 92693084,
+  "sha256": "caaaa8ccea8807235ee816744107ace0ec53075f55cdd0cd994b340caa40e197",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Neue Seite „Lizenzen und Quellen“ im Info-Menü: wer die Bilder, Karten, Schriften, Töne und Sterndaten gemacht hat, mit allen Lizenztexten, auch ohne Internet lesbar"
+    "Zwei neue Orte im Erinnerungsraum: Morgenrot in den Bergen und Schloss Solitude bei Nacht. Dafür sind Times Square und Shibuya weg"
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
