@@ -2,15 +2,17 @@
   "name": "Durak",
   "kind": "Kartenspiel",
   "packageName": "de.dzelement.durak",
-  "versionCode": 11,
-  "versionName": "2.1",
+  "versionCode": 12,
+  "versionName": "2.2",
   "minSdk": 26,
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/durak/durak-11.apk",
-  "size": 4232831,
-  "sha256": "22f2def6e8b553bc8bc1b303d5528689e623a46a531e0cbed077b569fb5d5660",
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/durak/durak-12.apk",
+  "size": 4325146,
+  "sha256": "4676181a2882fa1abed9920c2a17d1f0b0e8815ff2ba716e42157c5e4fe1524d",
   "certSha256": "e6661a74636a942642b9adaaa8951f796a2c337d84afa75f41c18397a3e3f53f",
   "news": [
-    "Neuer Knopf „Beenden“ im Hauptmenü: schließt die App ganz, deine angefangene Partie bleibt gespeichert"
+    "Durak spricht jetzt sechs Sprachen: Deutsch, Englisch, Spanisch, Französisch, brasilianisches Portugiesisch und Russisch",
+    "Beim ersten Start gilt die Sprache deines Handys, umstellen kannst du sie in den Optionen",
+    "Sprüche am Ende einer Partie bleiben auf schmalen Handys ganz im Bild"
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
