@@ -3,16 +3,15 @@
   "kind": "Weltraumspiel",
   "wip": true,
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 122,
-  "versionName": "0.3.122",
+  "versionCode": 123,
+  "versionName": "0.3.123",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-122/first-jump-122.apk",
-  "size": 94362155,
-  "sha256": "332d01845737e02bf038a13553f32c3e0e37c685bc66cd1dbdccc25900bb2396",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-123/first-jump-123.apk",
+  "size": 94366155,
+  "sha256": "7cc192baa46f5da4f5a5555db0719c5929c1163a1c9a919dd56a3cf23e8253aa",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Edda, Tarek und Juna sehen feiner aus: schärfere Haut und Kleidung, neue Gesichter, weichere Haare, Tarek mit Bartschatten",
-    "Sie gehen, drehen und setzen sich weicher, die Zöpfe schwingen mit"
+    "Im Tunnel: Im Cockpit des anderen Schiffs steht jetzt ein richtiger Mensch hinter der Scheibe und winkt"
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
