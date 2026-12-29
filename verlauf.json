@@ -509,6 +509,15 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 65,
+   "versionName": "1.1.65",
+   "date": "2026-12-29",
+   "news": [
+    "Der leere Balken unter der Tastatur ist schmaler",
+    "Neu bei den Größen: Abstand unten, in vier Stufen einstellbar"
+   ]
+  },
+  {
    "versionCode": 64,
    "versionName": "1.1.64",
    "date": "2026-12-29",
@@ -722,16 +731,6 @@
    "news": [
     "Verbrauch: Die App zeigt, was du diesen Monat ungefähr verbraucht hast, jeden Monat neu ab 0",
     "Restbetrag und Guthaben-Feld sind weg, dafür führt unter ⚙ ein Link zu deinem Guthaben bei Claude"
-   ]
-  },
-  {
-   "versionCode": 36,
-   "versionName": "1.1.36",
-   "date": "2026-12-26",
-   "news": [
-    "Samsung DeX: Die Katze kommt sofort und sitzt auf dem richtigen Bildschirm direkt am Textfeld",
-    "Maus: Klick auf die Katze korrigiert, Rechtsklick öffnet das Fenster",
-    "Externe Tastatur: Strg+Shift+Y korrigiert, das geht mit einer Hand (abschaltbar unter ⚙)"
    ]
   }
  ],
