@@ -513,6 +513,15 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 70,
+   "versionName": "1.1.70",
+   "date": "2026-12-29",
+   "news": [
+    "Von der Tastatur kommst du jetzt über den Pfeil oben links in alle Einstellungen",
+    "Auf dem breiten Knopf der Tastatur steht wieder „Korrigieren“"
+   ]
+  },
+  {
    "versionCode": 69,
    "versionName": "1.1.69",
    "date": "2026-12-29",
@@ -722,15 +731,6 @@
    "news": [
     "Strg+Shift+Y klappt jetzt auch, wenn das Handy deine deutsche Tastatur für eine englische hält",
     "Neu unter „Katze und Tasten“: Tastenkombination testen"
-   ]
-  },
-  {
-   "versionCode": 44,
-   "versionName": "1.1.44",
-   "date": "2026-12-27",
-   "news": [
-    "Such dir deine Katze selbst aus: alle, die du schon frei hast, sind wählbar",
-    "Wenn du nichts aussuchst, wechselt sie wie bisher mit dem Rang"
    ]
   }
  ],
