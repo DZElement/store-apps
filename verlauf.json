@@ -513,6 +513,15 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 72,
+   "versionName": "1.1.72",
+   "date": "2026-12-30",
+   "news": [
+    "Tastatur: Beim Gedrückthalten kommen höchstens zwei Zeichen, dafür liegen jetzt auch auf den Zahlen, dem @, ü und ä welche",
+    "Seltene Akzente wie ø und ë stehen auf einer eigenen Seite hinter !#1"
+   ]
+  },
+  {
    "versionCode": 71,
    "versionName": "1.1.71",
    "date": "2026-12-29",
@@ -723,14 +732,6 @@
    "date": "2026-12-28",
    "news": [
     "Eine neue Katze gibt es jetzt alle 500 gefangenen Fehler statt alle 100. Dein Zähler bleibt, deine Katze kann dadurch ein paar Stufen zurückfallen"
-   ]
-  },
-  {
-   "versionCode": 46,
-   "versionName": "1.1.46",
-   "date": "2026-12-28",
-   "news": [
-    "Der Tastentest sagt jetzt, ob Strg+Shift+Y direkt von deiner Tastatur kommt oder von einer anderen App weitergereicht wird"
    ]
   }
  ],
