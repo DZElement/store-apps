@@ -3,15 +3,15 @@
   "kind": "Aufbauspiel",
   "wip": true,
   "packageName": "de.dzelement.traffolino",
-  "versionCode": 105,
-  "versionName": "0.98",
+  "versionCode": 106,
+  "versionName": "0.99",
   "minSdk": 24,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-105/mini-transport-tycoon-105.apk",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-106/mini-transport-tycoon-106.apk",
   "size": 97268505,
-  "sha256": "0b43c5d10c5849452348f607a9e5e3e17f0f25d82c1d3ed2c339747e8e99728f",
+  "sha256": "54584b17f15cb044b2f9daf80e1e76bbc19eacf2802c612bee47ff4973befeb5",
   "certSha256": "83ecb41ca0e11bf493ae6c1f991c16beaf7c47ed0112a5152cd31f4b408ac014",
   "news": [
-    "Rechts oben steht jetzt auch die Rechenzeit in Millisekunden, das hilft bei der Suche nach Rucklern"
+    "Weniger Ruckler, wenn Orte Straßen bauen und wenn das Spiel speichert"
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
