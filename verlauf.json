@@ -773,6 +773,16 @@
  ],
  "dock": [
   {
+   "versionCode": 21,
+   "versionName": "0.21",
+   "date": "2026-12-30",
+   "news": [
+    "Neu hinter dem Zahnrad: „Automatisch aktualisieren“. Appavia lädt Updates dann von allein im WLAN und installiert sie, wenn du die App gerade nicht benutzt. Danach sagt es dir kurz, was neu ist. Ab Android 12.",
+    "Appavia sieht jetzt etwa viermal am Tag nach Neuem",
+    "Auf Samsung-Handys führt ein Knopf zur „Automatischen Sperre“, falls sie Installationen oder Updates blockiert"
+   ]
+  },
+  {
    "versionCode": 20,
    "versionName": "0.20",
    "date": "2026-12-30",
