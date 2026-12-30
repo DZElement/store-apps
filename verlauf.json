@@ -958,6 +958,18 @@
  ],
  "mini-transport-tycoon": [
   {
+   "versionCode": 116,
+   "versionName": "1.09",
+   "date": "2026-12-30",
+   "news": [
+    "Neue Linien zählen in der Reihenfolge, in der du die Halte antippst",
+    "Kleines Schild an Haltestellen ohne Linie",
+    "Beim Auflösen einer Linie wählst du, ob Wagen und Haltestellen mit weg sollen",
+    "Der Markt zeigt, wie viele Fahrgäste er bringt",
+    "Bei dicht stehenden Ampeln schlägt das Spiel einen Kreisel vor"
+   ]
+  },
+  {
    "versionCode": 115,
    "versionName": "1.08",
    "date": "2026-12-30",
@@ -1195,15 +1207,6 @@
     "Neue Seite Lizenzen in den Einstellungen.",
     "Neue Autos und Busse in der Nachkriegszeit.",
     "Beim Linienlegen verdecken Knöpfe keine Schilder mehr."
-   ]
-  },
-  {
-   "versionCode": 91,
-   "versionName": "0.84",
-   "date": "2026-12-29",
-   "news": [
-    "Halt, Parkhaus, Bahnhof und Hafen lassen sich in großen Städten viel flüssiger ziehen.",
-    "Große Städte stocken weniger, wenn neue Parks und Straßen entstehen."
    ]
   }
  ]
