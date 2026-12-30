@@ -335,6 +335,16 @@
  ],
  "durak": [
   {
+   "versionCode": 14,
+   "versionName": "2.4",
+   "date": "2026-12-30",
+   "news": [
+    "Der Fertig-Knopf pulsiert langsam, damit du ihn nicht übersiehst",
+    "Acht neue freche Emotes mit Sprüchen, zum Beispiel „Schneller, du Schnecke!“",
+    "Emotes gehen jetzt auch gegen den Computer, und die Mitspieler antworten"
+   ]
+  },
+  {
    "versionCode": 13,
    "versionName": "2.3",
    "date": "2026-12-29",
