@@ -895,6 +895,14 @@
  ],
  "mini-transport-tycoon": [
   {
+   "versionCode": 106,
+   "versionName": "0.99",
+   "date": "2026-12-30",
+   "news": [
+    "Weniger Ruckler, wenn Orte Straßen bauen und wenn das Spiel speichert"
+   ]
+  },
+  {
    "versionCode": 105,
    "versionName": "0.98",
    "date": "2026-12-29",
