@@ -2,15 +2,17 @@
   "name": "Durak",
   "kind": "Kartenspiel",
   "packageName": "de.dzelement.durak",
-  "versionCode": 13,
-  "versionName": "2.3",
+  "versionCode": 14,
+  "versionName": "2.4",
   "minSdk": 26,
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/durak/durak-13.apk",
-  "size": 4329701,
-  "sha256": "7adbed170e5c69f34831aba8c0cb71dcb653d0ddead4b18d422b28c30f7f6dc4",
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/durak/durak-14.apk",
+  "size": 4332669,
+  "sha256": "d36fc17b299de4cfdb286913fef96660edec5975e51cb52bf7eb2a6c1f2a470f",
   "certSha256": "e6661a74636a942642b9adaaa8951f796a2c337d84afa75f41c18397a3e3f53f",
   "news": [
-    "Neue Seite „Lizenzen“ in den Optionen: Sie zeigt, wer Schriften, Klänge und andere Teile von Durak gemacht hat"
+    "Der Fertig-Knopf pulsiert langsam, damit du ihn nicht übersiehst",
+    "Acht neue freche Emotes mit Sprüchen, zum Beispiel „Schneller, du Schnecke!“",
+    "Emotes gehen jetzt auch gegen den Computer, und die Mitspieler antworten"
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
