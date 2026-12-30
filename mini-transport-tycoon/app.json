@@ -3,16 +3,16 @@
   "kind": "Aufbauspiel",
   "wip": true,
   "packageName": "de.dzelement.traffolino",
-  "versionCode": 111,
-  "versionName": "1.04",
+  "versionCode": 112,
+  "versionName": "1.05",
   "minSdk": 24,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-111/mini-transport-tycoon-111.apk",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-112/mini-transport-tycoon-112.apk",
   "size": 97285040,
-  "sha256": "a59bc9f219287982eb831df96f4420d6c79dfed99c614c86a8ec0eafc5e03562",
+  "sha256": "b5ff54630b5efdf73257a15953d5fd8eecc66aa696d76f010239a464930d9de5",
   "certSha256": "83ecb41ca0e11bf493ae6c1f991c16beaf7c47ed0112a5152cd31f4b408ac014",
   "news": [
-    "Baustellen kommen schneller voran: Braucht eine Möbel, bekommt das Möbelwerk den größten Teil der Bretter",
-    "Das Finale der Kampagne hängt dadurch nicht mehr an fehlenden Möbeln"
+    "Level 1: 600 € Gewinn in einer Minute statt 900 €",
+    "Am Gewinnziel stehen jetzt dein bester und dein aktueller Wert"
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
