@@ -950,6 +950,18 @@
  ],
  "mini-transport-tycoon": [
   {
+   "versionCode": 113,
+   "versionName": "1.06",
+   "date": "2026-12-30",
+   "news": [
+    "Aufträge bringen fünfmal so viel Lohn",
+    "Der Knopf Häuser klappt nur noch die Häuser um, Bäume bleiben stehen",
+    "Straßenblockaden wegräumen kostet ab 50 €",
+    "Ringlinien zeigen am Start auch die Rückkehr, zum Beispiel 1/5",
+    "Das Geldfenster nennt die Zinsen schon vor dem Leihen"
+   ]
+  },
+  {
    "versionCode": 112,
    "versionName": "1.05",
    "date": "2026-12-30",
@@ -1183,15 +1195,6 @@
    "news": [
     "Große Städte stocken weniger, wenn neue Parks und Straßen entstehen.",
     "Der Verkehr in Metropolen rechnet etwas schneller."
-   ]
-  },
-  {
-   "versionCode": 88,
-   "versionName": "0.81",
-   "date": "2026-12-29",
-   "news": [
-    "Tippst du auf eine rote Straße, stehen Kreisel und Ampel mit Abbiegespuren gleich als Knopf bereit.",
-    "An Kreuzungen ohne Ampel fahren jetzt mehrere Wagen hintereinander durch, der Verkehr rollt besser."
    ]
   }
  ]
