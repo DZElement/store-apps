@@ -33,7 +33,8 @@ Hier liegen nur fertige Apps, Bilder und die App-Liste. Kein Quellcode, keine Si
 - [ANLEITUNG.md](ANLEITUNG.md): eine neue Version in den Store bringen
 - [EINLADUNG.md](EINLADUNG.md): Nachricht für neue Nutzer
 - `apps.json`: welche Apps Appavia zeigt, in dieser Reihenfolge
-- `<id>/app.json`: Angaben zu einer App, daneben Symbol, Bilder und kleine APKs. Große APKs (ab etwa 10 MB) liegen an einem Release
+- `<id>/app.json`: Angaben zu einer App, daneben Symbol, Bilder und kleine APKs. Große APKs (ab etwa 10 MB) liegen nur an einem Release, kleine hängt GitHub zusätzlich an eines, damit Downloads gezählt werden (`.github/zaehlen.py`)
+- [Downloads](https://github.com/DZElement/store-apps/blob/zahlen/README.md): wie oft jede App geladen wurde, nur die Anzahl
 - `dock` ist Appavia selbst, so hieß der Store bis 0.4, bis 0.17 dann Aurora. Deshalb heißt auch die Datei `dock/aurora.apk` noch so
 - `verlauf.json`: was in früheren Versionen neu war. GitHub schreibt sie nach jeder Änderung neu (`.github/verlauf.py`)
 
@@ -42,7 +43,7 @@ Hier liegen nur fertige Apps, Bilder und die App-Liste. Kein Quellcode, keine Si
 |---|---|
 | `name`, `kind` | Name und Art, zum Beispiel „Würfelspiel“ |
 | `packageName`, `versionCode`, `versionName`, `minSdk` | genau wie in der APK |
-| `apkUrl` | `https://raw.githubusercontent.com/DZElement/store-apps/main/<id>/<id>-<versionCode>.apk`, bei Releases `https://github.com/DZElement/store-apps/releases/download/<id>-<versionCode>/<id>-<versionCode>.apk` |
+| `apkUrl` | Beim Eintragen `https://raw.githubusercontent.com/DZElement/store-apps/main/<id>/<id>-<versionCode>.apk`, am Release (dorthin stellt GitHub um) `https://github.com/DZElement/store-apps/releases/download/<id>-<versionCode>/<id>-<versionCode>.apk` |
 | `size` | Größe der APK in Byte |
 | `sha256`, `certSha256` | Prüfsumme der APK und des Signaturzertifikats, 64 Zeichen ohne Doppelpunkte |
 | `news` | Liste der Neuerungen |

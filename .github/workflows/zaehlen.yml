@@ -1,0 +1,49 @@
+# Zählt die Downloads der öffentlichen Apps, nur die Anzahl. GitHub zählt nur, was an einem Release liegt.
+# Kleine APKs legen die App-Chats wie immer als Datei auf main ab. Dieser Ablauf hängt sie danach an ein Release und stellt apkUrl um.
+# Die Zahlen stehen im Branch „zahlen“: https://github.com/DZElement/store-apps/blob/zahlen/README.md
+# Sie liegen nicht auf main, weil Appavia sonst bei jeder Änderung die ganze Liste neu lädt.
+name: Downloads zählen
+on:
+  push:
+    branches: [main]
+    paths: ['*/app.json', 'apps.json', '.github/zaehlen.py', '.github/workflows/zaehlen.yml']
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: zaehlen
+jobs:
+  zaehlen:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: '${{ github.token }}'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: APKs ans Release hängen
+        run: |
+          git config user.name github-actions
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          for versuch in 1 2 3 4 5; do
+            git fetch origin main && git reset --hard origin/main
+            ergebnis=0; python3 .github/zaehlen.py ablegen || ergebnis=1
+            git add '*/app.json'
+            git diff --cached --quiet && exit $ergebnis
+            git commit -m "Downloads werden gezählt"
+            git push origin HEAD:main && exit $ergebnis
+            sleep 3
+          done
+          exit 1
+      - name: Zahlen erneuern
+        if: always()
+        run: |
+          python3 .github/zaehlen.py zahlen "$RUNNER_TEMP/README.md"
+          cd "$(mktemp -d)" && git init -q -b zahlen
+          cp "$RUNNER_TEMP/README.md" .
+          git add README.md
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm "Zahlen erneuert"
+          git push --force "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" zahlen
