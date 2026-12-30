@@ -51,6 +51,7 @@ Passt der Paketname oder das Zertifikat nicht zur Tabelle, stell die Version nic
 
 4. APK und `app.json` kommen in **denselben Commit** auf `main`. Kurz danach ergänzt GitHub selbst `verlauf.json`, daraus zeigt Appavia die früheren Neuigkeiten. Schreib in `news` deshalb nur, was in dieser Version neu ist, und nichts über ältere.
 5. Appavia zeigt die neue Version innerhalb einer Minute, sobald sie auf `main` liegt. Lade die APK ohne Anmeldung von `apkUrl` und vergleich die Prüfsumme. Gib jeder APK einen neuen Dateinamen, denn unter einem alten liefert GitHub bis zu 5 Minuten lang die vorige Datei.
+6. Etwa eine Minute später hängt GitHub die APK von selbst an ein Release und stellt `apkUrl` in deiner `app.json` darauf um. Nur dort werden Downloads gezählt. Lass die neue Adresse stehen und die APK in deinem Ordner liegen, bis die nächste Version kommt. Bei der trägst du wieder die Adresse aus dem Beispiel ein. Eine geänderte APK braucht immer einen höheren `versionCode`.
 
 `apkUrl` muss mit `https://github.com/DZElement/` oder `https://raw.githubusercontent.com/DZElement/store-apps/main/` beginnen und ohne Anmeldung abrufbar sein. Alles andere lehnt Appavia ab. Was die übrigen Felder bedeuten, steht im [README](README.md).
 
@@ -67,10 +68,13 @@ git checkout main
 
 Schieb den Branch erst hoch, wenn der Besitzer die Version freigegeben hat: Er ist öffentlich. GitHub prüft Paketname, Version und Signatur, legt das Release an und löscht den Branch. Das dauert etwa eine Minute. Dann:
 
-1. Lade `https://github.com/DZElement/store-apps/releases/download/first-jump-63/first-jump-63.apk` ohne Anmeldung und vergleich die Prüfsumme.
-2. Ändere danach `app.json` auf `main`, mit dieser Adresse als `apkUrl`.
+1. Vergleich die Prüfsumme, ohne die APK zu laden, denn jeder Abruf zählt als Download: `gh api repos/DZElement/store-apps/releases/tags/first-jump-63 --jq '.assets[0].digest'`
+2. Ändere danach `app.json` auf `main`, mit `https://github.com/DZElement/store-apps/releases/download/first-jump-63/first-jump-63.apk` als `apkUrl`.
 
 Kommt kein Release, steht der Grund unter „Actions“ im Lauf „Große APK“. Der Branch ist auch dann wieder weg, du kannst also neu anfangen.
+
+## Wie oft eine App geladen wurde
+Steht im Branch [`zahlen`](https://github.com/DZElement/store-apps/blob/zahlen/README.md), jeden Tag neu. Gezählt wird nur die Anzahl, nicht wer lädt. Private Apps werden nicht gezählt. Warum etwas nicht gezählt wird, steht unter „Actions“ im Lauf „Downloads zählen“, die App lässt sich trotzdem laden.
 
 ## Falls das Schreiben nicht klappt
 Meist ist `DZElement/store-apps` in deinem Projekt noch nicht als Repo hinzugefügt. Bitte den Besitzer, das in den Projekteinstellungen nachzuholen. Geht es trotzdem nicht, übergib die Version:
@@ -315,7 +319,7 @@ echo "Angelegt: $SIG"
 Leg die Datei in die privaten Projektdateien der App und gib sie dem Besitzer als Datei. Veröffentliche die erste Version erst, wenn er sie in seinem Passwortmanager gesichert hat: Geht der Schlüssel verloren, lässt sich die App nie wieder aktualisieren.
 
 ## Nur für Appavia selbst
-`dock/aurora.apk` ist immer eine Kopie der neuesten Version. Darauf zeigt der feste Download-Link für neue Nutzer. Überschreib sie bei jeder Version im selben Commit. `apkUrl` zeigt weiter auf `dock-<versionCode>.apk`.
+`dock/aurora.apk` ist immer eine Kopie der neuesten Version. Darauf zeigt der feste Download-Link für neue Nutzer. Überschreib sie bei jeder Version im selben Commit. Trag als `apkUrl` weiter die Adresse von `dock-<versionCode>.apk` ein, GitHub stellt sie danach um wie bei den anderen Apps.
 
 ## Eine neue App
 Lass sie über den Store-Chat aufnehmen. Er braucht den Block oben, dazu Symbol, Bilder und Texte wie unter [„Eine gute Seite in Appavia“](#eine-gute-seite-in-appavia).
