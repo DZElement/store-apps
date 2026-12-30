@@ -738,6 +738,14 @@
  ],
  "dock": [
   {
+   "versionCode": 20,
+   "versionName": "0.20",
+   "date": "2026-12-30",
+   "news": [
+    "„Fehler oder Wunsch melden“ öffnet jetzt eine fertige E-Mail an kontakt@appavia.de. Du schreibst nur noch dazu, worum es geht, und schickst sie ab."
+   ]
+  },
+  {
    "versionCode": 19,
    "versionName": "0.19",
    "date": "2026-12-29",
