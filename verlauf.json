@@ -895,6 +895,17 @@
  ],
  "mini-transport-tycoon": [
   {
+   "versionCode": 109,
+   "versionName": "1.02",
+   "date": "2026-12-30",
+   "news": [
+    "Die Kampagne hat jetzt 10 Level, zwei je Zeitalter, mit einem Raketenstart als Finale",
+    "Ein Stern für neue Einwohner, dazu zwei freiwillige Aufgaben für zwei weitere Sterne",
+    "Knopf „Nächste Insel“, und Aufträge sagen klar, was zählt",
+    "Behoben: Fähren und Flugtaxis konnten für immer stehen bleiben"
+   ]
+  },
+  {
    "versionCode": 108,
    "versionName": "1.01",
    "date": "2026-12-30",
@@ -1124,16 +1135,6 @@
    "news": [
     "Beim Schienenbau steht jetzt, was der neue Zug etwa pro Minute bringt",
     "Am vollen Bahnhof bietet ein gelber Knopf den nächsten Wagen an"
-   ]
-  },
-  {
-   "versionCode": 84,
-   "versionName": "0.77",
-   "date": "2026-12-29",
-   "news": [
-    "Gleisdreieck: Verbinde zwei Gleise direkt miteinander, dann fährt der Zug abwechselnd in beide Richtungen",
-    "Schienen lassen sich viel flüssiger ziehen, auch über das Meer",
-    "Das Auge über dem Baukasten macht alle Häuser flach oder färbt die Straßen nach Verkehr"
    ]
   }
  ]
