@@ -230,6 +230,15 @@
  ],
  "farkle": [
   {
+   "versionCode": 25,
+   "versionName": "2.10",
+   "date": "2026-12-30",
+   "news": [
+    "Einige Computergegner haben neue, eigene Namen bekommen. Deine Spielstände und Verläufe bleiben",
+    "Neue Seite „Datenschutz“ unter Optionen: was mit deinen Daten passiert, nämlich nichts"
+   ]
+  },
+  {
    "versionCode": 24,
    "versionName": "2.9.1",
    "date": "2026-12-30",
