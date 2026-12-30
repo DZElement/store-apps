@@ -9,15 +9,16 @@ Hi! 🌌 Ich habe einen kleinen App-Store mit meinen selbst gemachten Spielen ge
 Öffne diesen Link auf deinem Handy: [GOOGLE-LINK]
 Bestätige, dass du mir vertraust, und schick mir den Code, der dann erscheint. Der Link gilt 7 Tage.
 
-2. Appavia installieren
+2. Nur bei Samsung: Automatische Sperre ausschalten
+Einstellungen > Sicherheit und Datenschutz > Automatische Sperre > aus. Das ist ein Schutz vor fremden Apps, er blockiert aber auch Appavia und später die Updates. Fehlt der Punkt bei dir, mach einfach weiter.
+
+3. Appavia installieren
 Lade die Datei herunter und öffne sie:
 https://raw.githubusercontent.com/DZElement/store-apps/main/dock/aurora.apk
 Fragt Android, ob dein Browser Apps installieren darf, erlaube es.
 
-3. Loslegen
-Öffne Appavia, such dir ein Spiel aus und tippe auf "Laden". Updates zeigt dir Appavia selbst an.
-
-Samsung blockiert die Installation? Schalte in den Einstellungen "Automatische Sperre" kurz aus und danach wieder ein.
+4. Loslegen
+Öffne Appavia, such dir ein Spiel aus und tippe auf "Laden". Updates zeigt dir Appavia selbst an. Ab Android 12 kannst du sie hinter dem Zahnrad auch automatisch installieren lassen.
 
 Meowcorrect funktioniert nur mit einem eigenen Schlüssel, frag mich vorher. Bei Problemen schick mir einen Screenshot. Viel Spaß!
 ```

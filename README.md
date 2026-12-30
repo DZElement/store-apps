@@ -21,7 +21,7 @@ Ein kleiner App-Store mit selbst gemachten Apps und Spielen für Android. Kosten
 2. Fragt Android, ob dein Browser Apps installieren darf, erlaube es.
 3. Öffne Appavia, such dir eine App aus und tippe auf „Laden“. Updates zeigt dir Appavia selbst an.
 
-Samsung blockiert die Installation? Schalte in den Einstellungen „Automatische Sperre“ kurz aus und danach wieder ein.
+Samsung blockiert die Installation? Schalte in den Einstellungen unter „Sicherheit und Datenschutz“ die „Automatische Sperre“ aus. Sie schützt vor fremden Apps, blockiert aber auch Appavia und seine Updates.
 
 Appavia prüft vor jeder Installation, ob die Datei vollständig und unverändert ist.
 
