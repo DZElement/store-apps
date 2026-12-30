@@ -8,7 +8,7 @@
   "certSha256": "a4d0d39d01c9b45584551958a65af15361503830e2f84348e0e0f32c93b3f8b8",
   "icon": "icon.png",
   "image": "titel.jpg",
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/farkle/farkle-25.apk",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/farkle-25/farkle-25.apk",
   "size": 625752,
   "sha256": "2e8d2987c618c9864e3c1345d2ed332462d9c9a8d76bfbe4f7f634b393994b2f",
   "news": [
