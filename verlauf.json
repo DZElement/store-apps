@@ -513,6 +513,15 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 73,
+   "versionName": "1.1.73",
+   "date": "2026-12-30",
+   "news": [
+    "Tastatur: Beim Gedrückthalten kommt genau ein Zeichen pro Taste, das kleine aus der Ecke",
+    "Alle anderen Zeichen und Akzente stehen auf den Seiten hinter !#1"
+   ]
+  },
+  {
    "versionCode": 72,
    "versionName": "1.1.72",
    "date": "2026-12-30",
@@ -724,14 +733,6 @@
    "news": [
     "Neu: Live-Korrektur. In Apps, die du auswählst, korrigiert Claude jeden fertigen Satz von selbst, sobald du kurz Pause machst. Einschalten unter ⚙ → „Live-Korrektur“",
     "„Rückgängig“ ist jetzt auch neben langen Meldungen ganz zu sehen"
-   ]
-  },
-  {
-   "versionCode": 47,
-   "versionName": "1.1.47",
-   "date": "2026-12-28",
-   "news": [
-    "Eine neue Katze gibt es jetzt alle 500 gefangenen Fehler statt alle 100. Dein Zähler bleibt, deine Katze kann dadurch ein paar Stufen zurückfallen"
    ]
   }
  ],
