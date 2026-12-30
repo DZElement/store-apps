@@ -343,6 +343,15 @@
  ],
  "durak": [
   {
+   "versionCode": 16,
+   "versionName": "2.6",
+   "date": "2026-12-30",
+   "news": [
+    "Der Smiley für Emotes sitzt jetzt unten neben dem Fertig-Knopf",
+    "Die Lampe für Tipps sitzt jetzt oben beim Menü"
+   ]
+  },
+  {
    "versionCode": 15,
    "versionName": "2.5",
    "date": "2026-12-30",
