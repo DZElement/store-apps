@@ -2,17 +2,15 @@
   "name": "Durak",
   "kind": "Kartenspiel",
   "packageName": "de.dzelement.durak",
-  "versionCode": 14,
-  "versionName": "2.4",
+  "versionCode": 15,
+  "versionName": "2.5",
   "minSdk": 26,
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/durak/durak-14.apk",
-  "size": 4332669,
-  "sha256": "d36fc17b299de4cfdb286913fef96660edec5975e51cb52bf7eb2a6c1f2a470f",
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/durak/durak-15.apk",
+  "size": 4332785,
+  "sha256": "c01a2eb9fb97ea0701fee20ea43abf4cf4258bacab1caed58425b0c19ae078f2",
   "certSha256": "e6661a74636a942642b9adaaa8951f796a2c337d84afa75f41c18397a3e3f53f",
   "news": [
-    "Der Fertig-Knopf pulsiert langsam, damit du ihn nicht übersiehst",
-    "Acht neue freche Emotes mit Sprüchen, zum Beispiel „Schneller, du Schnecke!“",
-    "Emotes gehen jetzt auch gegen den Computer, und die Mitspieler antworten"
+    "Zusammen spielen: Du stellst jetzt für jeden Computer die Stärke ein, vom Anfänger bis zum Kartenhai. Einfach im Raum auf die Figur tippen"
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
