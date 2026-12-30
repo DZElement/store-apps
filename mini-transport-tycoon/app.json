@@ -3,17 +3,15 @@
   "kind": "Aufbauspiel",
   "wip": true,
   "packageName": "de.dzelement.traffolino",
-  "versionCode": 107,
-  "versionName": "1.00",
+  "versionCode": 108,
+  "versionName": "1.01",
   "minSdk": 24,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-107/mini-transport-tycoon-107.apk",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-108/mini-transport-tycoon-108.apk",
   "size": 97280944,
-  "sha256": "89b7c702a2fa754c1e998645d2b936b3d2faa33403c88c90a061646525012b6b",
+  "sha256": "7de3aab1c5def2fa5906a2d161b8855bb2077a2726695fddad86ab279c338d40",
   "certSha256": "83ecb41ca0e11bf493ae6c1f991c16beaf7c47ed0112a5152cd31f4b408ac014",
   "news": [
-    "Neu: Kampagne mit sechs Inseln, von der Kutsche bis zur Großstadt",
-    "Jede Insel hat feste Ziele, schnell geschafft gibt es bis zu drei Sterne",
-    "Verlieren kann man nicht, und das freie Spiel bleibt, wie es war"
+    "Das Hauptmenü passt jetzt ganz auf den Bildschirm, ohne Scrollen"
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
