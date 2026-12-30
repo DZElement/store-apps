@@ -2,15 +2,15 @@
   "name": "Appavia",
   "kind": "App-Store",
   "packageName": "de.dzelement.dock",
-  "versionCode": 19,
-  "versionName": "0.19",
+  "versionCode": 20,
+  "versionName": "0.20",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-19.apk",
-  "size": 1218018,
-  "sha256": "b2935688f4b264d2612d58f525493b2ac27a2522b23c6b20ed1aeb668f3793cb",
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-20.apk",
+  "size": 1218450,
+  "sha256": "cc908bb7d84e2749239210196146a6ca4dd01030eababd24d9b19fe639b32d22",
   "certSha256": "e270aa8d09914c8815df7433683c50a75e6759295d5df9e0e47cfb2dbc601524",
   "news": [
-    "Kleine Verbesserungen an der Oberfläche"
+    "„Fehler oder Wunsch melden“ öffnet jetzt eine fertige E-Mail an kontakt@appavia.de. Du schreibst nur noch dazu, worum es geht, und schickst sie ab."
   ],
   "icon": "icon.png",
   "image": "bild.jpg",
