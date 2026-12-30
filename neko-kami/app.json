@@ -7,7 +7,7 @@
   "minSdk": 26,
   "icon": "icon.png",
   "image": "titel.jpg",
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/neko-kami/neko-kami-7.apk",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/neko-kami-7/neko-kami-7.apk",
   "size": 152875,
   "sha256": "cd1ef95f00107056eae010a3b184c9b3383ed4b604480d9a4faaf37883fcfd7e",
   "certSha256": "3fbeb88b6499d6656a7d21eb94a42d44f9af65c5c5545b0377e0d0afdb72deb5",

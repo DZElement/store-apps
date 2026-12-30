@@ -5,7 +5,7 @@
   "versionCode": 21,
   "versionName": "0.21",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-21.apk",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/dock-21/dock-21.apk",
   "size": 1231886,
   "sha256": "dfee711d53b12cc8312b59dab970c42362a36e4a245320cd4e7a05b3ab7141e4",
   "certSha256": "e270aa8d09914c8815df7433683c50a75e6759295d5df9e0e47cfb2dbc601524",
