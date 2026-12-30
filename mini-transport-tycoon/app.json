@@ -3,17 +3,15 @@
   "kind": "Aufbauspiel",
   "wip": true,
   "packageName": "de.dzelement.traffolino",
-  "versionCode": 114,
-  "versionName": "1.07",
+  "versionCode": 115,
+  "versionName": "1.08",
   "minSdk": 24,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-114/mini-transport-tycoon-114.apk",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-115/mini-transport-tycoon-115.apk",
   "size": 95847344,
-  "sha256": "fbff4e6ec3c81193caadae3acd39e44dd54e622dcb10ef705e8899f996636698",
+  "sha256": "6609ac2d7499fbfd42300cf4effc843275771ac87abf9c437832eaaa7d974f38",
   "certSha256": "83ecb41ca0e11bf493ae6c1f991c16beaf7c47ed0112a5152cd31f4b408ac014",
   "news": [
-    "Vor Fähren stehen viel kürzere Schlangen",
-    "Privatautos bleiben zu Hause, wenn an der Fähre schon viele warten",
-    "Eine überflüssige Fähre ohne Straße verdeckt oben keine anderen Hinweise mehr"
+    "Kein Ruckeln mehr, während das Spiel einen Platz für die Eisenmine sucht"
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
