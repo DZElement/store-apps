@@ -557,6 +557,14 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 75,
+   "versionName": "1.1.75",
+   "date": "2026-12-30",
+   "news": [
+    "Tastatur: Bestätigungscodes lassen sich jetzt auch auf Webseiten mit einzelnen Kästchen eintippen"
+   ]
+  },
+  {
    "versionCode": 73,
    "versionName": "1.1.73",
    "date": "2026-12-30",
@@ -768,15 +776,6 @@
     "Die Live-Korrektur lässt keine Sätze mehr aus, nur weil vor dem Punkt ein Leerzeichen steht oder du einen Satz weiterschreibst",
     "Eindeutige Fragen bekommen ein Fragezeichen, auch wenn du einen Punkt getippt hast",
     "Neu unter „Live-Korrektur“: Du siehst, was mit den letzten Sätzen passiert ist"
-   ]
-  },
-  {
-   "versionCode": 48,
-   "versionName": "1.1.48",
-   "date": "2026-12-28",
-   "news": [
-    "Neu: Live-Korrektur. In Apps, die du auswählst, korrigiert Claude jeden fertigen Satz von selbst, sobald du kurz Pause machst. Einschalten unter ⚙ → „Live-Korrektur“",
-    "„Rückgängig“ ist jetzt auch neben langen Meldungen ganz zu sehen"
    ]
   }
  ],
