@@ -958,6 +958,14 @@
  ],
  "mini-transport-tycoon": [
   {
+   "versionCode": 115,
+   "versionName": "1.08",
+   "date": "2026-12-30",
+   "news": [
+    "Kein Ruckeln mehr, während das Spiel einen Platz für die Eisenmine sucht"
+   ]
+  },
+  {
    "versionCode": 114,
    "versionName": "1.07",
    "date": "2026-12-30",
@@ -1196,14 +1204,6 @@
    "news": [
     "Halt, Parkhaus, Bahnhof und Hafen lassen sich in großen Städten viel flüssiger ziehen.",
     "Große Städte stocken weniger, wenn neue Parks und Straßen entstehen."
-   ]
-  },
-  {
-   "versionCode": 90,
-   "versionName": "0.83",
-   "date": "2026-12-29",
-   "news": [
-    "Halt, Parkhaus, Bahnhof und Hafen lassen sich in großen Städten viel flüssiger ziehen."
    ]
   }
  ]
