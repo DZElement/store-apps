@@ -3,16 +3,16 @@
   "kind": "Weltraumspiel",
   "wip": true,
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 146,
-  "versionName": "0.3.146",
+  "versionCode": 147,
+  "versionName": "0.3.147",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-146/first-jump-146.apk",
-  "size": 94618172,
-  "sha256": "cb384313b6d6f6155148eef44eff127ebcc3ba56630cf4668fc6e006acc16e52",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-147/first-jump-147.apk",
+  "size": 94619892,
+  "sha256": "589aba79461c745322400d5c04aa12cc2e8ca6b387b1d836d23cb262905aae3f",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Das Klavier im Atelier ist jetzt ein Bordklavier, die Lagerregale sind Schwerlastregale mit Sicherungsbügeln und Greifer.",
-    "Waschtisch, Bücherregal, Turnmatten und Sportboden sehen nach Raumschiff aus."
+    "Wohnzimmer: Der Sessel ist jetzt ein Schiffssitz mit Kopfstütze und Gurten, die Stehlampe eine Käfigleuchte, die Bücherregale haben Pfosten und Leuchtkante.",
+    "Kombüse: Über dem Esstisch hängen flache Deckenleuchten mit Schutzbügel."
   ],
   "icon": "icon.png",
   "image": "titel-2.jpg",
