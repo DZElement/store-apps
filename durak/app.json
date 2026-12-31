@@ -5,7 +5,7 @@
   "versionCode": 20,
   "versionName": "3.0",
   "minSdk": 26,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/durak-16/durak-20.apk",
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/durak/durak-20.apk",
   "size": 4338325,
   "sha256": "7d0c86b6fcfeeb2b0b36d01c56803943741193e6f559810f0603a394e280d143",
   "certSha256": "e6661a74636a942642b9adaaa8951f796a2c337d84afa75f41c18397a3e3f53f",
