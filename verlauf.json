@@ -833,6 +833,15 @@
  ],
  "dock": [
   {
+   "versionCode": 24,
+   "versionName": "0.24",
+   "date": "2026-12-31",
+   "news": [
+    "Familienschlüssel mit einem Tipp: Nachricht kopieren, auf „Eintragen“ tippen, fertig. Danach siehst du sofort, ob es geklappt hat",
+    "Gibt es eine neue Version von Appavia, fragt es dich beim Öffnen gleich danach"
+   ]
+  },
+  {
    "versionCode": 23,
    "versionName": "0.23",
    "date": "2026-12-31",
