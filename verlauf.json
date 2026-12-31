@@ -1,6 +1,15 @@
 {
  "first-jump": [
   {
+   "versionCode": 140,
+   "versionName": "0.3.140",
+   "date": "2026-12-31",
+   "news": [
+    "Die Wände im Wohnring sind jetzt echte Bordwände: Platten mit eingelassenen Feldern, Verschlüssen und Schrauben.",
+    "Die Spanten laufen als Träger unter der Decke weiter."
+   ]
+  },
+  {
    "versionCode": 139,
    "versionName": "0.3.139",
    "date": "2026-12-31",
@@ -214,16 +223,6 @@
    "news": [
     "Freie Sicht nach vorn: Die Lagekugel und ihr Schild stehen jetzt rechts neben den Rundinstrumenten",
     "Das Kärtchen mit dem Flugauftrag verschwindet, sobald alles erledigt ist"
-   ]
-  },
-  {
-   "versionCode": 113,
-   "versionName": "0.3.113",
-   "date": "2026-12-29",
-   "news": [
-    "Kein Piepen mehr, wenn der Autopilot fliegt: Der Reiseantrieb rauscht jetzt tief und weich",
-    "Die Musik auf dem Weg zu anderen Sternen ist ruhiger und tiefer",
-    "Eisstaub rieselt leise auf die Hülle, statt zu klingeln"
    ]
   }
  ],
