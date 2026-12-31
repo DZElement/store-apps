@@ -1038,6 +1038,16 @@
  ],
  "mini-transport-tycoon": [
   {
+   "versionCode": 137,
+   "versionName": "1.30",
+   "date": "2026-12-31",
+   "news": [
+    "Neu an Schiene und Bahnhof: „Ganze Strecke zweigleisig“ baut das zweite Gleis auf allen Abschnitten auf einmal, mit Vorschau, Gesamtpreis und neuem Zug.",
+    "Ein kleines „i“ an jeder Kachel im Baumenü erklärt, was das Teil bringt.",
+    "Seilbahn und Zahnradbahn siehst du schon beim Setzen als ganzes Bauwerk."
+   ]
+  },
+  {
    "versionCode": 136,
    "versionName": "1.29",
    "date": "2026-12-31",
@@ -1268,15 +1278,6 @@
     "Straßenblockaden wegräumen kostet ab 50 €",
     "Ringlinien zeigen am Start auch die Rückkehr, zum Beispiel 1/5",
     "Das Geldfenster nennt die Zinsen schon vor dem Leihen"
-   ]
-  },
-  {
-   "versionCode": 112,
-   "versionName": "1.05",
-   "date": "2026-12-30",
-   "news": [
-    "Level 1: 600 € Gewinn in einer Minute statt 900 €",
-    "Am Gewinnziel stehen jetzt dein bester und dein aktueller Wert"
    ]
   }
  ]
