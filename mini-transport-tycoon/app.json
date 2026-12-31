@@ -3,15 +3,16 @@
   "kind": "Aufbauspiel",
   "wip": true,
   "packageName": "de.dzelement.traffolino",
-  "versionCode": 134,
-  "versionName": "1.27",
+  "versionCode": 135,
+  "versionName": "1.28",
   "minSdk": 24,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-134/mini-transport-tycoon-134.apk",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-135/mini-transport-tycoon-135.apk",
   "size": 96020629,
-  "sha256": "7e599f78af0d313c7eebfc48665229adbc312ad2b352a7f9f94a1c1d1cc2d3f1",
+  "sha256": "1c762f8b8b8254e47c37ab4af47d3b4969d412a615ce581d03c65221aca12505",
   "certSha256": "83ecb41ca0e11bf493ae6c1f991c16beaf7c47ed0112a5152cd31f4b408ac014",
   "news": [
-    "Fehler behoben: In Spielen, in denen alles offen ist, fehlte das Grün an größeren Häusern."
+    "Die Nachkriegszeit heißt jetzt Rock-'n'-Roll-Zeit.",
+    "An den Straßen der Orte stehen Bäume, und der Asphalt der Rock-'n'-Roll-Zeit ist wärmer."
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
