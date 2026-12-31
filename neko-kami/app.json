@@ -7,7 +7,7 @@
   "minSdk": 26,
   "icon": "icon.png",
   "image": "titel-13.jpg",
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/neko-kami/neko-kami-8.apk",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/neko-kami-8/neko-kami-8.apk",
   "size": 156795,
   "sha256": "f9115217d59d6f96c8b61eed1d5b97204267a0bec5be28432137e98705bac277",
   "certSha256": "3fbeb88b6499d6656a7d21eb94a42d44f9af65c5c5545b0377e0d0afdb72deb5",
