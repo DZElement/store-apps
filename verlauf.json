@@ -956,6 +956,15 @@
  ],
  "mini-transport-tycoon": [
   {
+   "versionCode": 126,
+   "versionName": "1.19",
+   "date": "2026-12-31",
+   "news": [
+    "Die Schilder links zeigen die Farben der Linien, die darin stecken.",
+    "Die Karte einer Linie öffnet sich jetzt auch bei mehr als zehn Linien."
+   ]
+  },
+  {
    "versionCode": 125,
    "versionName": "1.18",
    "date": "2026-12-31",
@@ -1184,15 +1193,6 @@
    "news": [
     "Bei Festen reichen in der Kutschenzeit weniger Gäste",
     "Das Minus erscheint nur noch, wenn Wagen wirklich im Weg stehen"
-   ]
-  },
-  {
-   "versionCode": 101,
-   "versionName": "0.94",
-   "date": "2026-12-29",
-   "news": [
-    "Feste: Jede Jahreszeit hat ihr eigenes Fest mit Buden, Gästen und Lichterketten",
-    "Wagen wenden vor einer Sperre, sobald die Gegenspur frei ist"
    ]
   }
  ]
