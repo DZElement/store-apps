@@ -1038,6 +1038,15 @@
  ],
  "mini-transport-tycoon": [
   {
+   "versionCode": 135,
+   "versionName": "1.28",
+   "date": "2026-12-31",
+   "news": [
+    "Die Nachkriegszeit heißt jetzt Rock-'n'-Roll-Zeit.",
+    "An den Straßen der Orte stehen Bäume, und der Asphalt der Rock-'n'-Roll-Zeit ist wärmer."
+   ]
+  },
+  {
    "versionCode": 134,
    "versionName": "1.27",
    "date": "2026-12-31",
@@ -1267,17 +1276,6 @@
    "news": [
     "Baustellen kommen schneller voran: Braucht eine Möbel, bekommt das Möbelwerk den größten Teil der Bretter",
     "Das Finale der Kampagne hängt dadurch nicht mehr an fehlenden Möbeln"
-   ]
-  },
-  {
-   "versionCode": 110,
-   "versionName": "1.03",
-   "date": "2026-12-30",
-   "news": [
-    "Behoben: Volle Kreisel blieben für immer stehen",
-    "Behoben: Wagen kamen nicht von der Fähre, wenn dahinter zwei Ampeln dicht beieinander stehen",
-    "Seed eingeben: ganz oben bei „Neues Spiel“",
-    "Seed deiner Karte kopieren: im Menü während des Spiels"
    ]
   }
  ]
