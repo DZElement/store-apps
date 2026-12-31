@@ -1025,6 +1025,15 @@
  ],
  "mini-transport-tycoon": [
   {
+   "versionCode": 131,
+   "versionName": "1.24",
+   "date": "2026-12-31",
+   "news": [
+    "Wärmeres Licht, neue Bäume und weiche Schatten am Boden.",
+    "Nachts scheint Licht aus den Fenstern auf die Wiese, Glühwürmchen fliegen und der Mond glitzert auf dem Wasser."
+   ]
+  },
+  {
    "versionCode": 130,
    "versionName": "1.23",
    "date": "2026-12-31",
@@ -1258,14 +1267,6 @@
     "Neu: Kampagne mit sechs Inseln, von der Kutsche bis zur Großstadt",
     "Jede Insel hat feste Ziele, schnell geschafft gibt es bis zu drei Sterne",
     "Verlieren kann man nicht, und das freie Spiel bleibt, wie es war"
-   ]
-  },
-  {
-   "versionCode": 106,
-   "versionName": "0.99",
-   "date": "2026-12-30",
-   "news": [
-    "Weniger Ruckler, wenn Orte Straßen bauen und wenn das Spiel speichert"
    ]
   }
  ]
