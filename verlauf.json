@@ -606,6 +606,14 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 79,
+   "versionName": "1.1.79",
+   "date": "2026-12-31",
+   "news": [
+    "Tastatur: Beim Anmelden stehen Vorschläge wie deine E-Mail-Adresse jetzt oben in der Tastatur. Sie kommen vom Ausfüll-Dienst, den du in Android gewählt hast (ab Android 11)"
+   ]
+  },
+  {
    "versionCode": 78,
    "versionName": "1.1.78",
    "date": "2026-12-31",
@@ -817,14 +825,6 @@
    "date": "2026-12-28",
    "news": [
     "Texte im Tastentest überarbeitet"
-   ]
-  },
-  {
-   "versionCode": 53,
-   "versionName": "1.1.53",
-   "date": "2026-12-28",
-   "news": [
-    "Die Samtpfote und 18 weitere schlichte Katzen haben jetzt richtige Outfits, auch die schwebende Katze"
    ]
   }
  ],
