@@ -3,16 +3,17 @@
   "kind": "Aufbauspiel",
   "wip": true,
   "packageName": "de.dzelement.traffolino",
-  "versionCode": 140,
-  "versionName": "1.33",
+  "versionCode": 141,
+  "versionName": "1.34",
   "minSdk": 24,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-140/mini-transport-tycoon-140.apk",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-141/mini-transport-tycoon-141.apk",
   "size": 96180671,
-  "sha256": "20ddb73e13e5896a69dd1b4f517026a8698622230aa5c1d848cde472588ec7a9",
+  "sha256": "2a076e5530c685e8b86bf6e54c55ef3a7ed520c74570d6ad74a647eae59c3f82",
   "certSha256": "83ecb41ca0e11bf493ae6c1f991c16beaf7c47ed0112a5152cd31f4b408ac014",
   "news": [
-    "Das zweite Gleis kommt jetzt auch neben dem Mast einer Seilbahn ohne Kreuzung vorbei.",
-    "Schon eine Kreuzung da? Tippe auf die Schiene und dann auf „Kreuzung wegräumen“."
+    "An dicht liegenden Kreiseln löst sich langer Stau besser auf.",
+    "Wagen weichen einer neuen Sperre aus, auch wenn sie schon unterwegs sind.",
+    "In „Über den Wolken“ ist die sehr schwere Aufgabe jetzt wirklich schwer: 3.000 Leute mit dem Flugzeug. Schon geholte Sterne bleiben."
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
