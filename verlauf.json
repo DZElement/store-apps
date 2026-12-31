@@ -1,6 +1,14 @@
 {
  "first-jump": [
   {
+   "versionCode": 138,
+   "versionName": "0.3.138",
+   "date": "2026-12-31",
+   "news": [
+    "Die Räume im Wohnring sehen natürlicher aus: heller Eichenboden statt kräftigem Orange, eine Decke aus matten Platten, und das Bild ist am Rand weniger dunkel."
+   ]
+  },
+  {
    "versionCode": 137,
    "versionName": "0.3.137",
    "date": "2026-12-29",
@@ -217,14 +225,6 @@
    "news": [
     "Im Cockpit siehst du viel mehr nach draußen: Pult und Lagekugel stehen tiefer, die Frontscheibe ist größer",
     "Neue Fenster links und rechts neben dem Pilotensitz"
-   ]
-  },
-  {
-   "versionCode": 111,
-   "versionName": "0.3.111",
-   "date": "2026-12-29",
-   "news": [
-    "Im Erinnerungsraum bewegt sich der Wasserfall im Wald: Das Wasser fällt, unten steigt Gischt auf, und Wellen laufen über den Teich"
    ]
   }
  ],
