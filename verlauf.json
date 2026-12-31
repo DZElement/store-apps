@@ -229,6 +229,16 @@
  ],
  "farkle": [
   {
+   "versionCode": 27,
+   "versionName": "2.12",
+   "date": "2026-12-31",
+   "news": [
+    "Neue Grafik im Comic-Stil: Die Schweine rennen jetzt über eine Wiese, im Winter durch Schnee",
+    "Schweine und Katzen sind plastischer und haben größere Köpfe",
+    "Knöpfe und Würfel glänzen, auf dem Würfeltisch liegt Licht"
+   ]
+  },
+  {
    "versionCode": 25,
    "versionName": "2.10",
    "date": "2026-12-30",
