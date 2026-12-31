@@ -2,16 +2,16 @@
   "name": "Appavia",
   "kind": "App-Store",
   "packageName": "de.dzelement.dock",
-  "versionCode": 23,
-  "versionName": "0.23",
+  "versionCode": 24,
+  "versionName": "0.24",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/dock-23/dock-23.apk",
-  "size": 135969,
-  "sha256": "0f0368cbf7fc687f5b9a6d0c229fd93e7425d9e6209158ee14fed9bcb242c2fc",
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-24.apk",
+  "size": 136817,
+  "sha256": "38257471f0eedcd1d14348a687df5fe35ccd50232e0ddefcc760a5c010d2a7fe",
   "certSha256": "e270aa8d09914c8815df7433683c50a75e6759295d5df9e0e47cfb2dbc601524",
   "news": [
-    "Neu ist der Familienschlüssel: Trag ihn einmal ein, dann bleiben alle Apps für dich da. Du bekommst ihn von dem, der dir Appavia gegeben hat",
-    "Appavia ist viel kleiner geworden"
+    "Familienschlüssel mit einem Tipp: Nachricht kopieren, auf „Eintragen“ tippen, fertig. Danach siehst du sofort, ob es geklappt hat",
+    "Gibt es eine neue Version von Appavia, fragt es dich beim Öffnen gleich danach"
   ],
   "icon": "icon-22.png",
   "image": "bild-22.jpg",

@@ -18,7 +18,7 @@ https://raw.githubusercontent.com/DZElement/store-apps/main/dock/aurora.apk
 Fragt Android, ob dein Browser Apps installieren darf, erlaube es.
 
 4. Loslegen
-Öffne Appavia, tippe oben auf "Eintragen", füg diese ganze Nachricht ein und tippe auf "Fertig". Dein Familienschlüssel, bitte nicht weitergeben: [FAMILIENSCHLÜSSEL]
+Kopier diese ganze Nachricht, öffne Appavia und tippe oben auf "Eintragen". Steht da "Es hat geklappt!", ist dein Handy freigeschaltet. Dein Familienschlüssel, bitte nicht weitergeben: [FAMILIENSCHLÜSSEL]
 Danach such dir ein Spiel aus und tippe auf "Laden". Updates zeigt dir Appavia selbst an. Ab Android 12 kannst du sie hinter dem Zahnrad auch automatisch installieren lassen.
 
 Meowcorrect funktioniert nur mit einem eigenen Schlüssel, frag mich vorher. Bei Problemen schick mir einen Screenshot. Viel Spaß!
