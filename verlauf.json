@@ -835,6 +835,15 @@
  ],
  "dock": [
   {
+   "versionCode": 23,
+   "versionName": "0.23",
+   "date": "2026-12-31",
+   "news": [
+    "Neu ist der Familienschlüssel: Trag ihn einmal ein, dann bleiben alle Apps für dich da. Du bekommst ihn von dem, der dir Appavia gegeben hat",
+    "Appavia ist viel kleiner geworden"
+   ]
+  },
+  {
    "versionCode": 22,
    "versionName": "0.22",
    "date": "2026-12-31",
