@@ -1,6 +1,14 @@
 {
  "first-jump": [
   {
+   "versionCode": 148,
+   "versionName": "0.3.148",
+   "date": "2026-12-31",
+   "news": [
+    "Die Kiste „Dezember“ im Lager ist jetzt eine Transportkiste statt eines Pappkartons."
+   ]
+  },
+  {
    "versionCode": 147,
    "versionName": "0.3.147",
    "date": "2026-12-31",
@@ -209,15 +217,6 @@
    "news": [
     "Im Tunnel: Im Cockpit des anderen Schiffs steht jetzt ein richtiger Mensch hinter der Scheibe und winkt",
     "Die Signale vom Kommandozentrum stehen jetzt im Cockpit: Seite „Signale“ auf den Monitoren, Kurs und Autopilot auf derselben Taste"
-   ]
-  },
-  {
-   "versionCode": 122,
-   "versionName": "0.3.122",
-   "date": "2026-12-29",
-   "news": [
-    "Edda, Tarek und Juna sehen feiner aus: schärfere Haut und Kleidung, neue Gesichter, weichere Haare, Tarek mit Bartschatten",
-    "Sie gehen, drehen und setzen sich weicher, die Zöpfe schwingen mit"
    ]
   }
  ],
