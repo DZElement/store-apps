@@ -497,6 +497,16 @@
  ],
  "neko-kami": [
   {
+   "versionCode": 8,
+   "versionName": "1.3",
+   "date": "2026-12-31",
+   "news": [
+    "Neue Grafik: gestochen scharfe Pixelschrift und ein Display mit Schatten wie bei einem echten alten Handy",
+    "Neues Titelbild mit Neko und Kami",
+    "Futter, Items und Hindernisse sind neu gezeichnet"
+   ]
+  },
+  {
    "versionCode": 7,
    "versionName": "1.2.1",
    "date": "2026-12-29",
