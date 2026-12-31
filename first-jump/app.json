@@ -3,16 +3,16 @@
   "kind": "Weltraumspiel",
   "wip": true,
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 145,
-  "versionName": "0.3.145",
+  "versionCode": 146,
+  "versionName": "0.3.146",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-145/first-jump-145.apk",
-  "size": 94612800,
-  "sha256": "b8b67fdd7f3016f1fb179275be7804a06b6ed9f6d766c8db6f0ef6094baacd7e",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-146/first-jump-146.apk",
+  "size": 94618172,
+  "sha256": "cb384313b6d6f6155148eef44eff127ebcc3ba56630cf4668fc6e006acc16e52",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Im Gewächshaus wachsen die Pflanzen jetzt in Pflanzwannen aus Schiffsmaterial statt in Holzbeeten.",
-    "Das Bad hat dieselben Bordwände wie der Rest des Schiffs."
+    "Das Klavier im Atelier ist jetzt ein Bordklavier, die Lagerregale sind Schwerlastregale mit Sicherungsbügeln und Greifer.",
+    "Waschtisch, Bücherregal, Turnmatten und Sportboden sehen nach Raumschiff aus."
   ],
   "icon": "icon.png",
   "image": "titel-2.jpg",
