@@ -5,7 +5,7 @@
   "versionCode": 23,
   "versionName": "0.23",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-23.apk",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/dock-23/dock-23.apk",
   "size": 135969,
   "sha256": "0f0368cbf7fc687f5b9a6d0c229fd93e7425d9e6209158ee14fed9bcb242c2fc",
   "certSha256": "e270aa8d09914c8815df7433683c50a75e6759295d5df9e0e47cfb2dbc601524",
