@@ -36,6 +36,12 @@ def apps():
             if re.fullmatch(r"[a-z0-9-]{1,40}", i) and Path(i, "app.json").is_file()]
 
 
+def familie():
+    """Familien-Apps sind verschlüsselt, lesbar ist hier nur Ordner und versionCode."""
+    datei = Path("familie/index.json")
+    return [(a["id"], {"name": a["id"], "versionName": a["version"], "versionCode": a["version"]}) for a in json.loads(datei.read_text())["apps"]] if datei.is_file() else []
+
+
 def summe(assets, datei):
     """Prüfsumme laut GitHub. Die Datei dafür zu laden, würde als Download zählen."""
     return next((a.get("digest") for a in assets if a["name"] == datei and a["state"] == "uploaded"), None)
@@ -71,12 +77,12 @@ def ablegen():
 def zahlen(ziel):
     da = releases()
     zeilen, einzeln = [], []
-    for app, a in apps():
+    for app, a in apps() + familie():
         je = {}
         for tag, assets in da.items():
-            t = re.fullmatch(re.escape(app) + r"-(\d+)", tag)
+            t = re.fullmatch(re.escape(app) + r"-(\d+)(-f)?", tag)
             if t:
-                je[int(t[1])] = sum(x["download_count"] for x in assets if x["name"].endswith(".apk"))
+                je[int(t[1])] = je.get(int(t[1]), 0) + sum(x["download_count"] for x in assets if x["name"].endswith((".apk", ".bin")))
         jetzt = je.get(a["versionCode"])
         zeilen.append(f"| {a['name']} | {a['versionName']} | {'–' if jetzt is None else jetzt} | {sum(je.values())} | {len(je)} |")
         if je:

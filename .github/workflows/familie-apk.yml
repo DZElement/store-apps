@@ -1,0 +1,20 @@
+# Legt eine verschlüsselte APK als Release ab, damit GitHub die Downloads zählt. familie/einstellen.py schiebt dafür
+# den Branch familie/<id>-<versionCode>-f hoch, darin <id>-<versionCode>-f.bin im Hauptordner. Danach ist er wieder weg.
+name: Familien-APK
+on:
+  push:
+    branches: ['familie/**']
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.event.deleted == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prüfen und ablegen
+        env:
+          GH_TOKEN: '${{ github.token }}'
+          BRANCH: '${{ github.ref_name }}'
+        run: bash .github/familie-apk.sh

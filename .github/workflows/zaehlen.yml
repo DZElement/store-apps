@@ -6,7 +6,7 @@ name: Downloads zählen
 on:
   push:
     branches: [main]
-    paths: ['*/app.json', 'apps.json', '.github/zaehlen.py', '.github/workflows/zaehlen.yml']
+    paths: ['*/app.json', 'apps.json', 'familie/index.json', '.github/zaehlen.py', '.github/workflows/zaehlen.yml']
   schedule:
     - cron: '17 4 * * *'
   workflow_dispatch:
