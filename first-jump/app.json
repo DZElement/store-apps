@@ -3,15 +3,16 @@
   "kind": "Weltraumspiel",
   "wip": true,
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 139,
-  "versionName": "0.3.139",
+  "versionCode": 140,
+  "versionName": "0.3.140",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-139/first-jump-139.apk",
-  "size": 94590637,
-  "sha256": "8d2f8d6bae9f896fa50ab6af4786851bd285e0186dfa4310dc7ef21ff2052cf1",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-140/first-jump-140.apk",
+  "size": 94600857,
+  "sha256": "7710af32e4d34f5df38f16f596029c648635d90ff508ebc0d2bc30922cf22859",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Der Wohnring sieht jetzt nach Raumschiff aus: dunkler Decksboden mit Metallschienen, Leuchtlinien am Laufweg und Möbel aus lackierten Bordwerkstoffen in kräftigen Farben statt Holz."
+    "Die Wände im Wohnring sind jetzt echte Bordwände: Platten mit eingelassenen Feldern, Verschlüssen und Schrauben.",
+    "Die Spanten laufen als Träger unter der Decke weiter."
   ],
   "icon": "icon.png",
   "image": "titel-2.jpg",
