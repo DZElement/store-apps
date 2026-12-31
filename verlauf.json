@@ -996,6 +996,16 @@
  ],
  "mini-transport-tycoon": [
   {
+   "versionCode": 129,
+   "versionName": "1.22",
+   "date": "2026-12-31",
+   "news": [
+    "Ein Bahnhof lässt sich vorab mit bis zu vier kurzen Gleisen ausbauen.",
+    "Pfeile zeigen die freien Gleisenden, ein Tipp darauf beginnt dort die Schiene.",
+    "Fehlt am Ziel der Bahnhof, wird er gleich mitgebaut."
+   ]
+  },
+  {
    "versionCode": 128,
    "versionName": "1.21",
    "date": "2026-12-31",
@@ -1226,16 +1236,6 @@
    "date": "2026-12-29",
    "news": [
     "Rechts oben steht jetzt auch die Rechenzeit in Millisekunden, das hilft bei der Suche nach Rucklern"
-   ]
-  },
-  {
-   "versionCode": 104,
-   "versionName": "0.97",
-   "date": "2026-12-29",
-   "news": [
-    "Warenaufträge sind kleiner, je länger die Warenkette ist",
-    "Beim Zeitalterwechsel steht jetzt, was mit alten Wagen und Häusern passiert",
-    "Ein Tipp auf einen Halt unter dem Ortsnamen öffnet seine Karte"
    ]
   }
  ]
