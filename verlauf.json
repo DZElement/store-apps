@@ -1038,6 +1038,15 @@
  ],
  "mini-transport-tycoon": [
   {
+   "versionCode": 140,
+   "versionName": "1.33",
+   "date": "2026-12-31",
+   "news": [
+    "Das zweite Gleis kommt jetzt auch neben dem Mast einer Seilbahn ohne Kreuzung vorbei.",
+    "Schon eine Kreuzung da? Tippe auf die Schiene und dann auf „Kreuzung wegräumen“."
+   ]
+  },
+  {
    "versionCode": 139,
    "versionName": "1.32",
    "date": "2026-12-31",
@@ -1267,14 +1276,6 @@
     "Beim Auflösen einer Linie wählst du, ob Wagen und Haltestellen mit weg sollen",
     "Der Markt zeigt, wie viele Fahrgäste er bringt",
     "Bei dicht stehenden Ampeln schlägt das Spiel einen Kreisel vor"
-   ]
-  },
-  {
-   "versionCode": 115,
-   "versionName": "1.08",
-   "date": "2026-12-30",
-   "news": [
-    "Kein Ruckeln mehr, während das Spiel einen Platz für die Eisenmine sucht"
    ]
   }
  ]
