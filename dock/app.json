@@ -2,26 +2,26 @@
   "name": "Appavia",
   "kind": "App-Store",
   "packageName": "de.dzelement.dock",
-  "versionCode": 21,
-  "versionName": "0.21",
+  "versionCode": 22,
+  "versionName": "0.22",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/dock-21/dock-21.apk",
-  "size": 1231886,
-  "sha256": "dfee711d53b12cc8312b59dab970c42362a36e4a245320cd4e7a05b3ab7141e4",
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-22.apk",
+  "size": 1160661,
+  "sha256": "ded0dbf480c9bdfbcd19b3caa01edc56c75e6ef3800b52f90196c822abae8436",
   "certSha256": "e270aa8d09914c8815df7433683c50a75e6759295d5df9e0e47cfb2dbc601524",
   "news": [
-    "Neu hinter dem Zahnrad: „Automatisch aktualisieren“. Appavia lädt Updates dann von allein im WLAN und installiert sie, wenn du die App gerade nicht benutzt. Danach sagt es dir kurz, was neu ist. Ab Android 12.",
-    "Appavia sieht jetzt etwa viermal am Tag nach Neuem",
-    "Auf Samsung-Handys führt ein Knopf zur „Automatischen Sperre“, falls sie Installationen oder Updates blockiert"
+    "Appavia sieht neu aus: dunkel in Nachtblau und Gold oder hell und freundlich",
+    "Hinter dem Zahnrad wählst du unter „Aussehen“ zwischen Auto, Hell und Dunkel. Auto richtet sich nach deinem Handy",
+    "Neues Symbol: ein goldener Bogen mit Stern"
   ],
-  "icon": "icon.png",
-  "image": "bild.jpg",
+  "icon": "icon-22.png",
+  "image": "bild-22.jpg",
   "screenshots": [
-    "1-gross-start-21.jpg",
-    "2-gross-app-seite.jpg",
-    "3-klein-updates.jpg",
-    "4-klein-laden.jpg",
-    "5-klein-neuigkeiten.jpg"
+    "1-gross-start-22.jpg",
+    "2-gross-app-seite-22.jpg",
+    "3-klein-updates-22.jpg",
+    "4-klein-laden-22.jpg",
+    "5-klein-aussehen-22.jpg"
   ],
   "description": "Hier findest du alle Apps an einem Ort: laden, aktualisieren, öffnen und löschen. Ohne Anmeldung, ohne Werbung und ohne Tracking."
 }
