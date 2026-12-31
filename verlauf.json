@@ -1,6 +1,15 @@
 {
  "first-jump": [
   {
+   "versionCode": 147,
+   "versionName": "0.3.147",
+   "date": "2026-12-31",
+   "news": [
+    "Wohnzimmer: Der Sessel ist jetzt ein Schiffssitz mit Kopfstütze und Gurten, die Stehlampe eine Käfigleuchte, die Bücherregale haben Pfosten und Leuchtkante.",
+    "Kombüse: Über dem Esstisch hängen flache Deckenleuchten mit Schutzbügel."
+   ]
+  },
+  {
    "versionCode": 146,
    "versionName": "0.3.146",
    "date": "2026-12-31",
@@ -209,16 +218,6 @@
    "news": [
     "Edda, Tarek und Juna sehen feiner aus: schärfere Haut und Kleidung, neue Gesichter, weichere Haare, Tarek mit Bartschatten",
     "Sie gehen, drehen und setzen sich weicher, die Zöpfe schwingen mit"
-   ]
-  },
-  {
-   "versionCode": 121,
-   "versionName": "0.3.121",
-   "date": "2026-12-29",
-   "news": [
-    "Neu in der Sternendiele: die Planetenuhr, ein Tisch mit beweglichem Modell des Sternsystems, dazu zwei Hocker und ein runder Teppich",
-    "Die farbigen Schleier am Himmel laufen weich ineinander, keine Flächen mit harten Kanten mehr",
-    "Dasselbe gilt für die Nebel um sterbende Sterne und Pulsare"
    ]
   }
  ],
