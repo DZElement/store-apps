@@ -3,16 +3,15 @@
   "kind": "Weltraumspiel",
   "wip": true,
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 147,
-  "versionName": "0.3.147",
+  "versionCode": 148,
+  "versionName": "0.3.148",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-147/first-jump-147.apk",
-  "size": 94619892,
-  "sha256": "589aba79461c745322400d5c04aa12cc2e8ca6b387b1d836d23cb262905aae3f",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-148/first-jump-148.apk",
+  "size": 94619916,
+  "sha256": "2bdd0f0c2dcf59d744198c6e16a6208ed594ad027c3e3737e6791b0ed81f5027",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Wohnzimmer: Der Sessel ist jetzt ein Schiffssitz mit Kopfstütze und Gurten, die Stehlampe eine Käfigleuchte, die Bücherregale haben Pfosten und Leuchtkante.",
-    "Kombüse: Über dem Esstisch hängen flache Deckenleuchten mit Schutzbügel."
+    "Die Kiste „Dezember“ im Lager ist jetzt eine Transportkiste statt eines Pappkartons."
   ],
   "icon": "icon.png",
   "image": "titel-2.jpg",
