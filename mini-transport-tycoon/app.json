@@ -3,16 +3,16 @@
   "kind": "Aufbauspiel",
   "wip": true,
   "packageName": "de.dzelement.traffolino",
-  "versionCode": 125,
-  "versionName": "1.18",
+  "versionCode": 126,
+  "versionName": "1.19",
   "minSdk": 24,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-125/mini-transport-tycoon-125.apk",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-126/mini-transport-tycoon-126.apk",
   "size": 95913174,
-  "sha256": "10d58c1374fc11402b8e64d8da8c44ba3c4c9e0136d834e8879e8cabd3cd8e64",
+  "sha256": "60e25be9c772295345f9b48e6a44bcefa998c8d03fd99cc412d9d2fedd120dcf",
   "certSha256": "83ecb41ca0e11bf493ae6c1f991c16beaf7c47ed0112a5152cd31f4b408ac014",
   "news": [
-    "Auch das dritte und vierte Gleis vermeidet Kreuzungen.",
-    "Weitere Gleise baut man jetzt auch im Fenster des Bahnhofs."
+    "Die Schilder links zeigen die Farben der Linien, die darin stecken.",
+    "Die Karte einer Linie öffnet sich jetzt auch bei mehr als zehn Linien."
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
