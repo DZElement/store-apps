@@ -1,6 +1,6 @@
 # Einladung zum Verschicken
 
-`[GOOGLE-LINK]` vor dem Senden ersetzen. Jedes Handy braucht einen eigenen Link. Echte Links und Codes nie hier eintragen, dieses Repo ist öffentlich.
+`[GOOGLE-LINK]` und `[FAMILIENSCHLÜSSEL]` vor dem Senden ersetzen. Jedes Handy braucht einen eigenen Link, der Familienschlüssel ist für alle gleich. Echte Links, Codes und den Schlüssel nie hier eintragen, dieses Repo ist öffentlich.
 
 ```
 Hi! 🌌 Ich habe einen kleinen App-Store mit meinen selbst gemachten Spielen gebaut: Appavia. Kostenlos, ohne Werbung und ohne Anmeldung. Du brauchst ein Handy mit Android 10 oder neuer.
@@ -18,7 +18,8 @@ https://raw.githubusercontent.com/DZElement/store-apps/main/dock/aurora.apk
 Fragt Android, ob dein Browser Apps installieren darf, erlaube es.
 
 4. Loslegen
-Öffne Appavia, such dir ein Spiel aus und tippe auf "Laden". Updates zeigt dir Appavia selbst an. Ab Android 12 kannst du sie hinter dem Zahnrad auch automatisch installieren lassen.
+Öffne Appavia, tippe oben auf "Eintragen", füg diese ganze Nachricht ein und tippe auf "Fertig". Dein Familienschlüssel, bitte nicht weitergeben: [FAMILIENSCHLÜSSEL]
+Danach such dir ein Spiel aus und tippe auf "Laden". Updates zeigt dir Appavia selbst an. Ab Android 12 kannst du sie hinter dem Zahnrad auch automatisch installieren lassen.
 
 Meowcorrect funktioniert nur mit einem eigenen Schlüssel, frag mich vorher. Bei Problemen schick mir einen Screenshot. Viel Spaß!
 ```
