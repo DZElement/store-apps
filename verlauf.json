@@ -1023,6 +1023,16 @@
  ],
  "mini-transport-tycoon": [
   {
+   "versionCode": 132,
+   "versionName": "1.25",
+   "date": "2026-12-31",
+   "news": [
+    "Weit herausgezoomt ziehen Wolken über das Land, am Ufer liegen Segelboote, Bojen und Sandburgen.",
+    "Der Rauch der Häuser ist zarter.",
+    "Fehler behoben: Die Schatten am Boden konnten nach dem Fällen von Bäumen stehen bleiben."
+   ]
+  },
+  {
    "versionCode": 131,
    "versionName": "1.24",
    "date": "2026-12-31",
@@ -1255,16 +1265,6 @@
    "date": "2026-12-30",
    "news": [
     "Das Hauptmenü passt jetzt ganz auf den Bildschirm, ohne Scrollen"
-   ]
-  },
-  {
-   "versionCode": 107,
-   "versionName": "1.00",
-   "date": "2026-12-30",
-   "news": [
-    "Neu: Kampagne mit sechs Inseln, von der Kutsche bis zur Großstadt",
-    "Jede Insel hat feste Ziele, schnell geschafft gibt es bis zu drei Sterne",
-    "Verlieren kann man nicht, und das freie Spiel bleibt, wie es war"
    ]
   }
  ]
