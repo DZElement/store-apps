@@ -1029,6 +1029,14 @@
  ],
  "mini-transport-tycoon": [
   {
+   "versionCode": 134,
+   "versionName": "1.27",
+   "date": "2026-12-31",
+   "news": [
+    "Fehler behoben: In Spielen, in denen alles offen ist, fehlte das Grün an größeren Häusern."
+   ]
+  },
+  {
    "versionCode": 133,
    "versionName": "1.26",
    "date": "2026-12-31",
@@ -1261,17 +1269,6 @@
     "Behoben: Wagen kamen nicht von der Fähre, wenn dahinter zwei Ampeln dicht beieinander stehen",
     "Seed eingeben: ganz oben bei „Neues Spiel“",
     "Seed deiner Karte kopieren: im Menü während des Spiels"
-   ]
-  },
-  {
-   "versionCode": 109,
-   "versionName": "1.02",
-   "date": "2026-12-30",
-   "news": [
-    "Die Kampagne hat jetzt 10 Level, zwei je Zeitalter, mit einem Raketenstart als Finale",
-    "Ein Stern für neue Einwohner, dazu zwei freiwillige Aufgaben für zwei weitere Sterne",
-    "Knopf „Nächste Insel“, und Aufträge sagen klar, was zählt",
-    "Behoben: Fähren und Flugtaxis konnten für immer stehen bleiben"
    ]
   }
  ]
