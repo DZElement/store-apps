@@ -361,6 +361,16 @@
  ],
  "durak": [
   {
+   "versionCode": 19,
+   "versionName": "2.9",
+   "date": "2026-12-31",
+   "news": [
+    "Alle Tische haben jetzt einen breiten Rahmen und mehr Tiefe",
+    "Jede Figur sitzt vor ihrer eigenen Farbe und hat größere Augen",
+    "Karten mit satteren Farben, Bildkarten mit Muster"
+   ]
+  },
+  {
    "versionCode": 18,
    "versionName": "2.8",
    "date": "2026-12-31",
