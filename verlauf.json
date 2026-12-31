@@ -1038,6 +1038,15 @@
  ],
  "mini-transport-tycoon": [
   {
+   "versionCode": 139,
+   "versionName": "1.32",
+   "date": "2026-12-31",
+   "news": [
+    "„Ganze Strecke zweigleisig“ schafft jetzt auch enge Stellen, zum Beispiel zwischen Fabrik und Fluss.",
+    "Schon gebaut? Tippe noch einmal auf denselben Knopf: Er füllt die Lücke und räumt die Kreuzung weg."
+   ]
+  },
+  {
    "versionCode": 138,
    "versionName": "1.31",
    "date": "2026-12-31",
@@ -1266,16 +1275,6 @@
    "date": "2026-12-30",
    "news": [
     "Kein Ruckeln mehr, während das Spiel einen Platz für die Eisenmine sucht"
-   ]
-  },
-  {
-   "versionCode": 114,
-   "versionName": "1.07",
-   "date": "2026-12-30",
-   "news": [
-    "Vor Fähren stehen viel kürzere Schlangen",
-    "Privatautos bleiben zu Hause, wenn an der Fähre schon viele warten",
-    "Eine überflüssige Fähre ohne Straße verdeckt oben keine anderen Hinweise mehr"
    ]
   }
  ]
