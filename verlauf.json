@@ -557,6 +557,14 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 76,
+   "versionName": "1.1.76",
+   "date": "2026-12-31",
+   "news": [
+    "Füttern ist jetzt animiert: Der Fisch fliegt zur Katze, sie mampft ihn und freut sich mit Herzchen"
+   ]
+  },
+  {
    "versionCode": 75,
    "versionName": "1.1.75",
    "date": "2026-12-30",
@@ -766,16 +774,6 @@
    "date": "2026-12-28",
    "news": [
     "Vorbereitet für Strg+Shift+Y in Samsung DeX"
-   ]
-  },
-  {
-   "versionCode": 49,
-   "versionName": "1.1.49",
-   "date": "2026-12-28",
-   "news": [
-    "Die Live-Korrektur lässt keine Sätze mehr aus, nur weil vor dem Punkt ein Leerzeichen steht oder du einen Satz weiterschreibst",
-    "Eindeutige Fragen bekommen ein Fragezeichen, auch wenn du einen Punkt getippt hast",
-    "Neu unter „Live-Korrektur“: Du siehst, was mit den letzten Sätzen passiert ist"
    ]
   }
  ],
