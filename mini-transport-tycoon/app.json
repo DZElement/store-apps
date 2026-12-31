@@ -3,15 +3,16 @@
   "kind": "Aufbauspiel",
   "wip": true,
   "packageName": "de.dzelement.traffolino",
-  "versionCode": 122,
-  "versionName": "1.15",
+  "versionCode": 123,
+  "versionName": "1.16",
   "minSdk": 24,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-122/mini-transport-tycoon-122.apk",
-  "size": 95896790,
-  "sha256": "6c34a8bb84ac3f1c2075a9f1bd459bda56304ac21d5a91a7d9a0a84d01850a7e",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-123/mini-transport-tycoon-123.apk",
+  "size": 95900886,
+  "sha256": "85f99d65280f490d5024ea0651fcd3576f411ec16a4c84b11ebe1d6ebae48692",
   "certSha256": "83ecb41ca0e11bf493ae6c1f991c16beaf7c47ed0112a5152cd31f4b408ac014",
   "news": [
-    "Der Verkehr fließt am Kreisel frei, überall sonst fährt er wieder wie gewohnt."
+    "Das Fach „Fahrzeuge“ bleibt offen, bis man auf die Karte tippt.",
+    "Meldung und Rückgängig-Pfeil stehen über dem offenen Fach."
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
