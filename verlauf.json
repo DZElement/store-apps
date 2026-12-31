@@ -958,6 +958,15 @@
  ],
  "mini-transport-tycoon": [
   {
+   "versionCode": 118,
+   "versionName": "1.11",
+   "date": "2026-12-31",
+   "news": [
+    "Tippe auf einen Ortsnamen: Häuser ohne Linie werden rot. Beim Setzen einer Haltestelle passiert das von selbst.",
+    "Drei neue Arten von Aufträgen: Fabriken beliefern, Häuser anschließen, zwei Orte verbinden."
+   ]
+  },
+  {
    "versionCode": 117,
    "versionName": "1.10",
    "date": "2026-12-31",
@@ -1198,17 +1207,6 @@
     "Fähren lassen sich mit einem Tipp durch Brücken ersetzen und zurück.",
     "Andere Firmen planen um, wenn du Straßen sperrst. Ihre Busse blockieren die Straße nicht mehr.",
     "Symbole bleiben beim Wechsel zwischen Apps."
-   ]
-  },
-  {
-   "versionCode": 93,
-   "versionName": "0.86",
-   "date": "2026-12-29",
-   "news": [
-    "Schienen ziehen am Gleisdreieck läuft flüssig",
-    "Ringlinien fahren um den Block statt hin und her",
-    "Fahrzeuge fahren gleich nach dem Loslassen los, ohne OK, und nach jedem Bus kommt die Frage nach dem nächsten",
-    "Katzen und Hunde sind in den Orten unterwegs. Antippen macht Miau oder Wuff"
    ]
   }
  ]
