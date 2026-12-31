@@ -1,6 +1,15 @@
 {
  "first-jump": [
   {
+   "versionCode": 141,
+   "versionName": "0.3.141",
+   "date": "2026-12-31",
+   "news": [
+    "Bad, Sport, Krankenstation, Atelier und Lager sehen jetzt nach Raumschiff aus: Tische und Stühle sind am Boden verschraubt, Schränke haben Griffmulden und Lichtfugen.",
+    "Im Lager liegen Stausäcke mit Gurten statt Pappkartons, im Bad und in der Krankenstation gibt es neue Böden."
+   ]
+  },
+  {
    "versionCode": 140,
    "versionName": "0.3.140",
    "date": "2026-12-31",
@@ -214,15 +223,6 @@
     "Bilder, Pläne, Tafeln und kleine Bildschirme sitzen jetzt als feste Bauteile in der Schiffswand",
     "Zettel haften mit Magneten auf Blechtafeln, nichts klebt mehr lose herum",
     "Behoben: zerschnittene Plakatstücke an den Wänden der schwerelosen Räume"
-   ]
-  },
-  {
-   "versionCode": 114,
-   "versionName": "0.3.114",
-   "date": "2026-12-29",
-   "news": [
-    "Freie Sicht nach vorn: Die Lagekugel und ihr Schild stehen jetzt rechts neben den Rundinstrumenten",
-    "Das Kärtchen mit dem Flugauftrag verschwindet, sobald alles erledigt ist"
    ]
   }
  ],
