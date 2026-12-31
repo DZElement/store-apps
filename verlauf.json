@@ -956,6 +956,17 @@
  ],
  "mini-transport-tycoon": [
   {
+   "versionCode": 127,
+   "versionName": "1.20",
+   "date": "2026-12-31",
+   "news": [
+    "Häuser werden in der Ansicht „Häuser ohne Linie“ nicht mehr schwarz.",
+    "Neuer Knopf „Tunnel“ mit Blick unter die Erde, Tunnel rasten am Straßenende ein.",
+    "Der Bahnhof zeigt, welche Waren er lädt und annimmt.",
+    "Straßen knicken zwischen zwei Enden sauber ab, Listen zeigen, wie viel noch kommt."
+   ]
+  },
+  {
    "versionCode": 126,
    "versionName": "1.19",
    "date": "2026-12-31",
@@ -1184,15 +1195,6 @@
     "Das Bild ist auf vollen Karten ruhiger",
     "Neuer linker Rand mit Bildern für Häuser und Verkehr, viele Linien klappen zusammen",
     "Fähren gibt es nur noch, wo keine Brücke geht. Neue Inselkarten haben dafür entlegene Orte"
-   ]
-  },
-  {
-   "versionCode": 102,
-   "versionName": "0.95",
-   "date": "2026-12-29",
-   "news": [
-    "Bei Festen reichen in der Kutschenzeit weniger Gäste",
-    "Das Minus erscheint nur noch, wenn Wagen wirklich im Weg stehen"
    ]
   }
  ]
