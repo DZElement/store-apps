@@ -557,6 +557,14 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 77,
+   "versionName": "1.1.77",
+   "date": "2026-12-31",
+   "news": [
+    "Tastatur: Halt den Einfügen-Knopf gedrückt, und dein letzter Screenshot landet im Text. Beim ersten Mal fragt Android nach der Erlaubnis für Bilder"
+   ]
+  },
+  {
    "versionCode": 76,
    "versionName": "1.1.76",
    "date": "2026-12-31",
@@ -766,14 +774,6 @@
    "date": "2026-12-28",
    "news": [
     "Neuer Knopf „Beenden“ ganz unten in den Einstellungen (⚙): Die App geht zu, und die Katze macht Pause, bis du Miautokorrekt wieder öffnest"
-   ]
-  },
-  {
-   "versionCode": 51,
-   "versionName": "1.1.51",
-   "date": "2026-12-28",
-   "news": [
-    "Vorbereitet für Strg+Shift+Y in Samsung DeX"
    ]
   }
  ],
