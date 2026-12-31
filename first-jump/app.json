@@ -3,16 +3,16 @@
   "kind": "Weltraumspiel",
   "wip": true,
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 144,
-  "versionName": "0.3.144",
+  "versionCode": 145,
+  "versionName": "0.3.145",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-144/first-jump-144.apk",
-  "size": 94613596,
-  "sha256": "750db612fc2772c948cb7a016871fb4c3f1f92c68674a24f4f98db660f65e852",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-145/first-jump-145.apk",
+  "size": 94612800,
+  "sha256": "b8b67fdd7f3016f1fb179275be7804a06b6ed9f6d766c8db6f0ef6094baacd7e",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Kombüse: Küchenzeile mit Reling und orangen Haltern, Kühlschrank mit Scharnieren, Haltestange und Riegeln.",
-    "Kami und Neko haben in der Sternendiele wieder Platz für ihre gemeinsamen Szenen."
+    "Im Gewächshaus wachsen die Pflanzen jetzt in Pflanzwannen aus Schiffsmaterial statt in Holzbeeten.",
+    "Das Bad hat dieselben Bordwände wie der Rest des Schiffs."
   ],
   "icon": "icon.png",
   "image": "titel-2.jpg",
