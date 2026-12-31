@@ -956,6 +956,15 @@
  ],
  "mini-transport-tycoon": [
   {
+   "versionCode": 120,
+   "versionName": "1.13",
+   "date": "2026-12-31",
+   "news": [
+    "Züge laden jetzt auch Holz und andere Waren, wenn viele Leute warten.",
+    "Ein neuer Zug zeigt gleich in seine Fahrtrichtung."
+   ]
+  },
+  {
    "versionCode": 119,
    "versionName": "1.12",
    "date": "2026-12-31",
@@ -1188,19 +1197,6 @@
     "Tipps treffen besser, was du meinst, und Fenster verdecken keine Knöpfe mehr",
     "Der Hinweis oben sagt auch später, in welchem Ort vielen eine Linie fehlt",
     "Die Konkurrenz heißt jetzt „Krähe & Söhne“ und „Murmel & Töchter“"
-   ]
-  },
-  {
-   "versionCode": 95,
-   "versionName": "0.88",
-   "date": "2026-12-29",
-   "news": [
-    "Traffolino ist jetzt eine neue App. Karten aus der alten kommen nicht mit, die alte kannst du löschen.",
-    "Busse lassen sich immer verkaufen, auch mitten im Stau, einzeln oder fünf auf einmal",
-    "„Auflösen“ verkauft die Busse der Linie gleich mit, der Pfeil holt alles zurück",
-    "Das Spiel rät erst dann zum nächsten Bus, wenn der letzte sein Geld verdient",
-    "Neu gegen Stau: Tunnel unter der Stadt",
-    "Weniger Arbeit beim Zeichnen von Häusern und Schatten"
    ]
   }
  ]
