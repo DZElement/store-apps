@@ -1,6 +1,15 @@
 {
  "first-jump": [
   {
+   "versionCode": 144,
+   "versionName": "0.3.144",
+   "date": "2026-12-31",
+   "news": [
+    "Kombüse: Küchenzeile mit Reling und orangen Haltern, Kühlschrank mit Scharnieren, Haltestange und Riegeln.",
+    "Kami und Neko haben in der Sternendiele wieder Platz für ihre gemeinsamen Szenen."
+   ]
+  },
+  {
    "versionCode": 143,
    "versionName": "0.3.143",
    "date": "2026-12-31",
@@ -212,16 +221,6 @@
     "Besuch im All ist jetzt auf einen Blick zu erkennen: Im Heck des Boots brennt Licht, jemand winkt, und darunter steht der Name",
     "Kami und Neko liegen manchmal in den Betten",
     "Körbchen in der Katzenkammer: Das Aufschütteln der Kissen ist jetzt zu sehen"
-   ]
-  },
-  {
-   "versionCode": 117,
-   "versionName": "0.3.117",
-   "date": "2026-12-29",
-   "news": [
-    "Der Raum „Ankunft“ heißt jetzt „Sternendiele“",
-    "„Deine Kabine“ heißt jetzt „Quartier des Captains“",
-    "Beide Namen stehen überall im Schiff: auf Türschildern, Aufzugkarte und Wegweisern"
    ]
   }
  ],
