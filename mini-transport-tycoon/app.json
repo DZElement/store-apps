@@ -3,17 +3,15 @@
   "kind": "Aufbauspiel",
   "wip": true,
   "packageName": "de.dzelement.traffolino",
-  "versionCode": 121,
-  "versionName": "1.14",
+  "versionCode": 122,
+  "versionName": "1.15",
   "minSdk": 24,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-121/mini-transport-tycoon-121.apk",
-  "size": 95900886,
-  "sha256": "3a3775eb9123281e89d8f4a1334c3128af7fbd0e266893dea34dd88f950f7c8a",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-122/mini-transport-tycoon-122.apk",
+  "size": 95896790,
+  "sha256": "6c34a8bb84ac3f1c2075a9f1bd459bda56304ac21d5a91a7d9a0a84d01850a7e",
   "certSha256": "83ecb41ca0e11bf493ae6c1f991c16beaf7c47ed0112a5152cd31f4b408ac014",
   "news": [
-    "Vor einem leeren Kreisel staut es sich nicht mehr.",
-    "Busse, Kutschen und Straßenbahnen setzt man nur noch auf eine Linie. Löscht man die Linie, werden sie verkauft.",
-    "Die Straßenbahn hat links ein eigenes Schild."
+    "Der Verkehr fließt am Kreisel frei, überall sonst fährt er wieder wie gewohnt."
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
