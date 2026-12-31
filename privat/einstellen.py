@@ -114,6 +114,33 @@ def merke_verlauf(ordner, a):
     return neu
 
 
+def lies_app(ordner, grenze):
+    """Liest app.json und die APK, prüft beides und trägt Paketname, Version und Zertifikat in app.json ein. Auch familie/einstellen.py nutzt das."""
+    a = json.loads((ordner / "app.json").read_text())
+    apks = [ordner / a["apk"]] if a.get("apk") else list(ordner.glob("*.apk"))
+    if len(apks) != 1 or not apks[0].is_file():
+        sys.exit("APK nicht gefunden. Nenn sie in app.json im Feld apk oder leg genau eine .apk in den Ordner.")
+    apk = apks[0].read_bytes()
+    if len(apk) > grenze:
+        sys.exit(f"Die APK ist zu groß für dieses Repo (höchstens {grenze // 10**6} MB). Frag im Store-Chat.")
+    if not a.get("name"):
+        sys.exit("In app.json fehlt der Name.")
+    logging.disable(logging.CRITICAL)
+    drin = APK(str(apks[0]))
+    zert = [hashlib.sha256(z).hexdigest() for z in drin.get_certificates_der_v3() or drin.get_certificates_der_v2()]
+    if len(zert) != 1:
+        sys.exit("Die APK ist nicht signiert. Unsignierte Apps lassen sich nicht installieren.")
+    if a.get("packageName", drin.package) != drin.package or a.get("certSha256", zert[0]).lower() != zert[0]:
+        sys.exit("Paketname oder Zertifikat sind anders als bisher. Android würde das Update ablehnen. Hör auf und frag den Besitzer.")
+    if int(drin.version_code) < int(a.get("versionCode", 0)):
+        sys.exit("Der versionCode ist kleiner als bei der vorigen Version.")
+    a.update(packageName=drin.package, certSha256=zert[0], versionCode=int(drin.version_code), versionName=drin.version_name,
+             minSdk=int(drin.get_min_sdk_version() or 1))
+    (ordner / "app.json").write_text(json.dumps(a, ensure_ascii=False, indent=2) + "\n")
+    a.pop("apk", None)
+    return a, apk
+
+
 def main():
     veroeffentlichen = "--hoch" in sys.argv
     if veroeffentlichen:
@@ -138,28 +165,7 @@ def main():
         sys.exit("In privat/handys.json steht ein beschädigter Code. Ein Code hat 87 Zeichen.")
     if not codes:
         sys.exit("In privat/handys.json steht noch kein Code. Der Besitzer bekommt ihn in Appavia im privaten Bereich.")
-    a = json.loads((ordner / "app.json").read_text())
-    apks = [ordner / a["apk"]] if a.get("apk") else list(ordner.glob("*.apk"))
-    if len(apks) != 1 or not apks[0].is_file():
-        sys.exit("APK nicht gefunden. Nenn sie in app.json im Feld apk oder leg genau eine .apk in den Ordner.")
-    apk = apks[0].read_bytes()
-    if len(apk) > 95 * 10**6:
-        sys.exit("Die APK ist zu groß für dieses Repo (höchstens 95 MB). Frag im Store-Chat.")
-    if not a.get("name"):
-        sys.exit("In app.json fehlt der Name.")
-    logging.disable(logging.CRITICAL)
-    drin = APK(str(apks[0]))
-    zert = [hashlib.sha256(z).hexdigest() for z in drin.get_certificates_der_v3() or drin.get_certificates_der_v2()]
-    if len(zert) != 1:
-        sys.exit("Die APK ist nicht signiert. Unsignierte Apps lassen sich nicht installieren.")
-    if a.get("packageName", drin.package) != drin.package or a.get("certSha256", zert[0]).lower() != zert[0]:
-        sys.exit("Paketname oder Zertifikat sind anders als bisher. Android würde das Update ablehnen. Hör auf und frag den Besitzer.")
-    if int(drin.version_code) < int(a.get("versionCode", 0)):
-        sys.exit("Der versionCode ist kleiner als bei der vorigen Version.")
-    a.update(packageName=drin.package, certSha256=zert[0], versionCode=int(drin.version_code), versionName=drin.version_name,
-             minSdk=int(drin.get_min_sdk_version() or 1))
-    (ordner / "app.json").write_text(json.dumps(a, ensure_ascii=False, indent=2) + "\n")
-    a.pop("apk", None)
+    a, apk = lies_app(ordner, 95 * 10**6)
     a["history"] = merke_verlauf(ordner, a)
 
     merker = ordner / "aurora-kennung.txt"

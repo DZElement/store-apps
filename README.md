@@ -36,6 +36,7 @@ Hier liegen nur fertige Apps, Bilder und die App-Liste. Kein Quellcode, keine Si
 - `<id>/app.json`: Angaben zu einer App, daneben Symbol, Bilder und kleine APKs. Große APKs (ab etwa 10 MB) liegen nur an einem Release, kleine hängt GitHub zusätzlich an eines, damit Downloads gezählt werden (`.github/zaehlen.py`)
 - [Downloads](https://github.com/DZElement/store-apps/blob/zahlen/README.md): wie oft jede App geladen wurde, nur die Anzahl
 - `dock` ist Appavia selbst, so hieß der Store bis 0.4, bis 0.17 dann Aurora. Deshalb heißt auch die Datei `dock/aurora.apk` noch so
+- `familie/`: verschlüsselte Apps für die Familie, lesbar nur mit dem Familienschlüssel in Appavia (ab 0.23). Siehe [ANLEITUNG.md](ANLEITUNG.md#familien-apps)
 - `verlauf.json`: was in früheren Versionen neu war. GitHub schreibt sie nach jeder Änderung neu (`.github/verlauf.py`)
 
 ## Felder in app.json
