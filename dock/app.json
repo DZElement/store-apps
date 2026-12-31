@@ -5,7 +5,7 @@
   "versionCode": 24,
   "versionName": "0.24",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-24.apk",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/dock-24/dock-24.apk",
   "size": 136817,
   "sha256": "38257471f0eedcd1d14348a687df5fe35ccd50232e0ddefcc760a5c010d2a7fe",
   "certSha256": "e270aa8d09914c8815df7433683c50a75e6759295d5df9e0e47cfb2dbc601524",
