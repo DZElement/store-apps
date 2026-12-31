@@ -799,6 +799,16 @@
  ],
  "dock": [
   {
+   "versionCode": 22,
+   "versionName": "0.22",
+   "date": "2026-12-31",
+   "news": [
+    "Appavia sieht neu aus: dunkel in Nachtblau und Gold oder hell und freundlich",
+    "Hinter dem Zahnrad wählst du unter „Aussehen“ zwischen Auto, Hell und Dunkel. Auto richtet sich nach deinem Handy",
+    "Neues Symbol: ein goldener Bogen mit Stern"
+   ]
+  },
+  {
    "versionCode": 21,
    "versionName": "0.21",
    "date": "2026-12-30",
