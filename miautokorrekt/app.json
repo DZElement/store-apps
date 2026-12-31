@@ -9,7 +9,7 @@
   "icon": "icon.png",
   "image": "titel.jpg",
   "description": "Deine Schreibkatze: Meowcorrect macht aus schnell getippten Nachrichten fehlerfreie Texte.\n\nMarkier irgendwo einen Text und tippe im Menü auf „Korrigieren“, oder kopier ihn und öffne die App. Auf Wunsch klingt er danach auch glatter, förmlicher, lockerer oder kürzer, oder er wird übersetzt. Was sich geändert hat, siehst du farbig. Dann setzt du den neuen Text mit einem Tipp ein.\n\nMit der Feld-Erkennung schwebt beim Schreiben eine Katze über der Tastatur: antippen, und der Text wird direkt im Feld korrigiert. Dafür braucht die App die Bedienungshilfe, die du selbst in den Einstellungen einschaltest.\n\nWichtig: Zum Korrigieren braucht die App einen eigenen API-Schlüssel von Claude oder OpenRouter und Internet. Den Schlüssel trägst du einmal in den Einstellungen ein. Jede Korrektur kostet einen kleinen Betrag, oft weniger als einen Cent. Dein Text wird dafür an Claude geschickt, oder über OpenRouter an den Anbieter, den du auswählst.",
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/miautokorrekt/miautokorrekt-75.apk",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/miautokorrekt-75/miautokorrekt-75.apk",
   "size": 3221938,
   "sha256": "e5e0df8b96c6cc06f945fc2821b157642fa042d10bb3e8d7e9b247a0d5a4b78d",
   "news": [
