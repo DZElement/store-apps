@@ -352,6 +352,16 @@
  ],
  "durak": [
   {
+   "versionCode": 17,
+   "versionName": "2.7",
+   "date": "2026-12-31",
+   "news": [
+    "Neue Grafik: Die Tische haben mehr Tiefe und warmes Lampenlicht",
+    "Karten mit weichen Schatten und feinem Papierglanz",
+    "Knöpfe und Titel glänzen jetzt"
+   ]
+  },
+  {
    "versionCode": 16,
    "versionName": "2.6",
    "date": "2026-12-30",
