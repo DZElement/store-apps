@@ -1,6 +1,15 @@
 {
  "first-jump": [
   {
+   "versionCode": 142,
+   "versionName": "0.3.142",
+   "date": "2026-12-31",
+   "news": [
+    "Sternendiele, Quartier des Captains, Kombüse, Wohnzimmer und Crewkabinen: Alle Möbel sind jetzt Schiffsteile, am Boden verschraubt, mit Griffmulden und Leuchtkanten.",
+    "Kojen mit Haltebügel und Schott, Tische und Stühle auf Säulen, Schränke als Spinde, Sofa und Sessel in harter Schale."
+   ]
+  },
+  {
    "versionCode": 141,
    "versionName": "0.3.141",
    "date": "2026-12-31",
@@ -213,16 +222,6 @@
     "Die Aussichtskuppel ist jetzt eine große Halbkugel aus Glas, mit freiem Blick rundum und nach oben",
     "Behoben: Das Fernrohr in der Kuppel zeigt wieder dein Ziel statt der Wand und führt von selbst nach",
     "Beim Reisen schaust du durch das Fernrohr ins Licht des Hyperraums"
-   ]
-  },
-  {
-   "versionCode": 115,
-   "versionName": "0.3.115",
-   "date": "2026-12-29",
-   "news": [
-    "Bilder, Pläne, Tafeln und kleine Bildschirme sitzen jetzt als feste Bauteile in der Schiffswand",
-    "Zettel haften mit Magneten auf Blechtafeln, nichts klebt mehr lose herum",
-    "Behoben: zerschnittene Plakatstücke an den Wänden der schwerelosen Räume"
    ]
   }
  ],
