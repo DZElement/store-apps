@@ -3,16 +3,15 @@
   "kind": "Aufbauspiel",
   "wip": true,
   "packageName": "de.dzelement.traffolino",
-  "versionCode": 133,
-  "versionName": "1.26",
+  "versionCode": 134,
+  "versionName": "1.27",
   "minSdk": 24,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-133/mini-transport-tycoon-133.apk",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-134/mini-transport-tycoon-134.apk",
   "size": 96020629,
-  "sha256": "f41cf8988cdbcc619b3001b37e41356c0e91c6924c3397ecf7f9c1da3c1956ee",
+  "sha256": "7e599f78af0d313c7eebfc48665229adbc312ad2b352a7f9f94a1c1d1cc2d3f1",
   "certSha256": "83ecb41ca0e11bf493ae6c1f991c16beaf7c47ed0112a5152cd31f4b408ac014",
   "news": [
-    "Jedes Haus hat einen eigenen Anstrich.",
-    "An größeren Häusern wachsen Bäumchen, Büsche und Hecken."
+    "Fehler behoben: In Spielen, in denen alles offen ist, fehlte das Grün an größeren Häusern."
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
