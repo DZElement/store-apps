@@ -956,6 +956,14 @@
  ],
  "mini-transport-tycoon": [
   {
+   "versionCode": 122,
+   "versionName": "1.15",
+   "date": "2026-12-31",
+   "news": [
+    "Der Verkehr fließt am Kreisel frei, überall sonst fährt er wieder wie gewohnt."
+   ]
+  },
+  {
    "versionCode": 121,
    "versionName": "1.14",
    "date": "2026-12-31",
@@ -1184,17 +1192,6 @@
    "news": [
     "Fahrgäste steigen um: Teilen sich zwei Linien einen Halt, fahren die Leute mit der anderen weiter",
     "Die Konkurrenz findet auch auf vollen Karten freie Strecken"
-   ]
-  },
-  {
-   "versionCode": 97,
-   "versionName": "0.90",
-   "date": "2026-12-29",
-   "news": [
-    "Die Karte bleibt beim Setzen stehen und springt nicht mehr weg",
-    "Der zweite Halt liegt im selben Ort",
-    "Die Karte am Halt sagt jetzt „Neue Linie ab hier“ und lässt vorhandene Linien ändern",
-    "Im Menü steht nach dem Antippen eines Schalters, was er tut"
    ]
   }
  ]
