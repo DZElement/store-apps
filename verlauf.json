@@ -1,6 +1,16 @@
 {
  "first-jump": [
   {
+   "versionCode": 143,
+   "versionName": "0.3.143",
+   "date": "2026-12-31",
+   "news": [
+    "Sternstube: Sessel, Sofa, Bank, Schrank, Bücherwand und Leuchte sind jetzt Schiffsteile, am Boden verschraubt, mit Griffmulden und Leuchtkanten.",
+    "Alle frei stellbaren Möbel im Quartier des Captains sind neu gebaut und stehen auf Magnetfüßen.",
+    "Aufzüge mit dunkler Deckplatte, Leitlinie und orangem Handlauf. Dekostücke hängen an verschraubten Schienen, die Wanduhr ist jetzt eine Borduhr."
+   ]
+  },
+  {
    "versionCode": 142,
    "versionName": "0.3.142",
    "date": "2026-12-31",
@@ -212,16 +222,6 @@
     "Der Raum „Ankunft“ heißt jetzt „Sternendiele“",
     "„Deine Kabine“ heißt jetzt „Quartier des Captains“",
     "Beide Namen stehen überall im Schiff: auf Türschildern, Aufzugkarte und Wegweisern"
-   ]
-  },
-  {
-   "versionCode": 116,
-   "versionName": "0.3.116",
-   "date": "2026-12-29",
-   "news": [
-    "Die Aussichtskuppel ist jetzt eine große Halbkugel aus Glas, mit freiem Blick rundum und nach oben",
-    "Behoben: Das Fernrohr in der Kuppel zeigt wieder dein Ziel statt der Wand und führt von selbst nach",
-    "Beim Reisen schaust du durch das Fernrohr ins Licht des Hyperraums"
    ]
   }
  ],
