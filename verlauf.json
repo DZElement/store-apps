@@ -1038,6 +1038,16 @@
  ],
  "mini-transport-tycoon": [
   {
+   "versionCode": 138,
+   "versionName": "1.31",
+   "date": "2026-12-31",
+   "news": [
+    "Schienen finden jetzt auch schmale Meerengen, und du kannst die Brücke beim Ziehen an gelben Kreisen verschieben.",
+    "Neu unter „Mehr“ auf Karten mit Inseln: die Gleisbrücke einzeln. Schienen schließt du später an.",
+    "Brücke oder Fähre: Wo beides passt, kannst du wieder selbst wählen."
+   ]
+  },
+  {
    "versionCode": 137,
    "versionName": "1.30",
    "date": "2026-12-31",
@@ -1266,18 +1276,6 @@
     "Vor Fähren stehen viel kürzere Schlangen",
     "Privatautos bleiben zu Hause, wenn an der Fähre schon viele warten",
     "Eine überflüssige Fähre ohne Straße verdeckt oben keine anderen Hinweise mehr"
-   ]
-  },
-  {
-   "versionCode": 113,
-   "versionName": "1.06",
-   "date": "2026-12-30",
-   "news": [
-    "Aufträge bringen fünfmal so viel Lohn",
-    "Der Knopf Häuser klappt nur noch die Häuser um, Bäume bleiben stehen",
-    "Straßenblockaden wegräumen kostet ab 50 €",
-    "Ringlinien zeigen am Start auch die Rückkehr, zum Beispiel 1/5",
-    "Das Geldfenster nennt die Zinsen schon vor dem Leihen"
    ]
   }
  ]
