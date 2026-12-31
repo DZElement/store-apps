@@ -966,6 +966,17 @@
  ],
  "mini-transport-tycoon": [
   {
+   "versionCode": 128,
+   "versionName": "1.21",
+   "date": "2026-12-31",
+   "news": [
+    "Offene Fenster und das Menü liegen immer vorn.",
+    "Die Größe der Bedienung lässt sich im Menü einstellen, auf- und zugeklappt getrennt.",
+    "Die Schienen der Straßenbahn versinken nicht mehr in der Straße.",
+    "Nie zwei Hinweise zugleich, Ratschläge stehen nur noch in der Nachrichtenzeile oben."
+   ]
+  },
+  {
    "versionCode": 127,
    "versionName": "1.20",
    "date": "2026-12-31",
@@ -1195,16 +1206,6 @@
     "Warenaufträge sind kleiner, je länger die Warenkette ist",
     "Beim Zeitalterwechsel steht jetzt, was mit alten Wagen und Häusern passiert",
     "Ein Tipp auf einen Halt unter dem Ortsnamen öffnet seine Karte"
-   ]
-  },
-  {
-   "versionCode": 103,
-   "versionName": "0.96",
-   "date": "2026-12-29",
-   "news": [
-    "Das Bild ist auf vollen Karten ruhiger",
-    "Neuer linker Rand mit Bildern für Häuser und Verkehr, viele Linien klappen zusammen",
-    "Fähren gibt es nur noch, wo keine Brücke geht. Neue Inselkarten haben dafür entlegene Orte"
    ]
   }
  ]
