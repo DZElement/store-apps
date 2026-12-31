@@ -3,16 +3,16 @@
   "kind": "Aufbauspiel",
   "wip": true,
   "packageName": "de.dzelement.traffolino",
-  "versionCode": 118,
-  "versionName": "1.11",
+  "versionCode": 119,
+  "versionName": "1.12",
   "minSdk": 24,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-118/mini-transport-tycoon-118.apk",
-  "size": 95884502,
-  "sha256": "04937dcf8ea4dd5023bc0ead425f8f2896f72ba4b1328c8112e96ed24fad2948",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-119/mini-transport-tycoon-119.apk",
+  "size": 95888598,
+  "sha256": "7bb772115302542d7e31665e74cf708f410149ed40898e0cb099a74acab80f46",
   "certSha256": "83ecb41ca0e11bf493ae6c1f991c16beaf7c47ed0112a5152cd31f4b408ac014",
   "news": [
-    "Tippe auf einen Ortsnamen: Häuser ohne Linie werden rot. Beim Setzen einer Haltestelle passiert das von selbst.",
-    "Drei neue Arten von Aufträgen: Fabriken beliefern, Häuser anschließen, zwei Orte verbinden."
+    "Eine neue Schiene bringt gleich einen Zug mit. Der Preis steht vor dem OK.",
+    "Züge streifen sich an engen Stellen seltener."
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
