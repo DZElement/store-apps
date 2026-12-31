@@ -1031,6 +1031,15 @@
  ],
  "mini-transport-tycoon": [
   {
+   "versionCode": 133,
+   "versionName": "1.26",
+   "date": "2026-12-31",
+   "news": [
+    "Jedes Haus hat einen eigenen Anstrich.",
+    "An größeren Häusern wachsen Bäumchen, Büsche und Hecken."
+   ]
+  },
+  {
    "versionCode": 132,
    "versionName": "1.25",
    "date": "2026-12-31",
@@ -1265,14 +1274,6 @@
     "Ein Stern für neue Einwohner, dazu zwei freiwillige Aufgaben für zwei weitere Sterne",
     "Knopf „Nächste Insel“, und Aufträge sagen klar, was zählt",
     "Behoben: Fähren und Flugtaxis konnten für immer stehen bleiben"
-   ]
-  },
-  {
-   "versionCode": 108,
-   "versionName": "1.01",
-   "date": "2026-12-30",
-   "news": [
-    "Das Hauptmenü passt jetzt ganz auf den Bildschirm, ohne Scrollen"
    ]
   }
  ]
