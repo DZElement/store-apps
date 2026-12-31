@@ -956,6 +956,16 @@
  ],
  "mini-transport-tycoon": [
   {
+   "versionCode": 124,
+   "versionName": "1.17",
+   "date": "2026-12-31",
+   "news": [
+    "In Level 3, 8 und 10 passen die freiwilligen Aufgaben jetzt zur Schwierigkeit. Sterne bleiben.",
+    "Tunnel: Einfahrt und Ausfahrt lassen sich einzeln verschieben.",
+    "Die S-Bahn sagt vor dem Kauf, dass sie nur Leute mitnimmt."
+   ]
+  },
+  {
    "versionCode": 123,
    "versionName": "1.16",
    "date": "2026-12-31",
@@ -1183,15 +1193,6 @@
    "news": [
     "Jahreszeiten: Frühling, Sommer, Herbst und Winter wechseln sich ab, mit Blüten, Laub und Schnee",
     "Neben der Uhr siehst du, welche Jahreszeit ist"
-   ]
-  },
-  {
-   "versionCode": 99,
-   "versionName": "0.92",
-   "date": "2026-12-29",
-   "news": [
-    "Mitfahren: Tippe auf Kutsche, Bus, LKW, Zug oder Schiff und fahr ein Stück mit",
-    "Überraschungen auf der Strecke, zum Beispiel ein umgestürzter Baum. Im Menü abschaltbar"
    ]
   }
  ]
