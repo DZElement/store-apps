@@ -956,6 +956,15 @@
  ],
  "mini-transport-tycoon": [
   {
+   "versionCode": 119,
+   "versionName": "1.12",
+   "date": "2026-12-31",
+   "news": [
+    "Eine neue Schiene bringt gleich einen Zug mit. Der Preis steht vor dem OK.",
+    "Züge streifen sich an engen Stellen seltener."
+   ]
+  },
+  {
    "versionCode": 118,
    "versionName": "1.11",
    "date": "2026-12-31",
@@ -1192,19 +1201,6 @@
     "Das Spiel rät erst dann zum nächsten Bus, wenn der letzte sein Geld verdient",
     "Neu gegen Stau: Tunnel unter der Stadt",
     "Weniger Arbeit beim Zeichnen von Häusern und Schatten"
-   ]
-  },
-  {
-   "versionCode": 94,
-   "versionName": "0.87",
-   "date": "2026-12-29",
-   "news": [
-    "Neue Bedienung: Teile erscheinen an einem passenden Ort, ein Tipp daneben setzt sie, ohne OK.",
-    "Oben läuft eine Nachrichtenzeile mit Staus und kleinen Geschichten.",
-    "Man sieht, was Wagen, Züge und Schiffe geladen haben.",
-    "Fähren lassen sich mit einem Tipp durch Brücken ersetzen und zurück.",
-    "Andere Firmen planen um, wenn du Straßen sperrst. Ihre Busse blockieren die Straße nicht mehr.",
-    "Symbole bleiben beim Wechsel zwischen Apps."
    ]
   }
  ]
