@@ -3,17 +3,16 @@
   "kind": "Aufbauspiel",
   "wip": true,
   "packageName": "de.dzelement.traffolino",
-  "versionCode": 132,
-  "versionName": "1.25",
+  "versionCode": 133,
+  "versionName": "1.26",
   "minSdk": 24,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-132/mini-transport-tycoon-132.apk",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-133/mini-transport-tycoon-133.apk",
   "size": 96020629,
-  "sha256": "5996576775b42b78562c55bf53670736c77a1d783e3dceb7a3ef0a314d83beca",
+  "sha256": "f41cf8988cdbcc619b3001b37e41356c0e91c6924c3397ecf7f9c1da3c1956ee",
   "certSha256": "83ecb41ca0e11bf493ae6c1f991c16beaf7c47ed0112a5152cd31f4b408ac014",
   "news": [
-    "Weit herausgezoomt ziehen Wolken über das Land, am Ufer liegen Segelboote, Bojen und Sandburgen.",
-    "Der Rauch der Häuser ist zarter.",
-    "Fehler behoben: Die Schatten am Boden konnten nach dem Fällen von Bäumen stehen bleiben."
+    "Jedes Haus hat einen eigenen Anstrich.",
+    "An größeren Häusern wachsen Bäumchen, Büsche und Hecken."
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
