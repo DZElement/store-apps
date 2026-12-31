@@ -2,26 +2,26 @@
   "name": "Neko & Kami",
   "kind": "Snake",
   "packageName": "app.nekokami.snakes",
-  "versionCode": 7,
-  "versionName": "1.2.1",
+  "versionCode": 8,
+  "versionName": "1.3",
   "minSdk": 26,
   "icon": "icon.png",
-  "image": "titel.jpg",
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/neko-kami-7/neko-kami-7.apk",
-  "size": 152875,
-  "sha256": "cd1ef95f00107056eae010a3b184c9b3383ed4b604480d9a4faaf37883fcfd7e",
+  "image": "titel-13.jpg",
+  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/neko-kami/neko-kami-8.apk",
+  "size": 156795,
+  "sha256": "f9115217d59d6f96c8b61eed1d5b97204267a0bec5be28432137e98705bac277",
   "certSha256": "3fbeb88b6499d6656a7d21eb94a42d44f9af65c5c5545b0377e0d0afdb72deb5",
   "news": [
-    "Der fiese Klingelton in Level 14 hat eine neue, eigene Melodie",
-    "Neu unter MEHR: die Seite LIZENZEN, auch ohne Internet lesbar",
-    "Kleine Textänderungen in allen sechs Sprachen"
+    "Neue Grafik: gestochen scharfe Pixelschrift und ein Display mit Schatten wie bei einem echten alten Handy",
+    "Neues Titelbild mit Neko und Kami",
+    "Futter, Items und Hindernisse sind neu gezeichnet"
   ],
   "description": "Snake wie auf alten Handys, nur mit mehr Seele: Neko wacht mitten in einem alten Handy auf und muss sich durch 20 Level nach draußen fressen.\n\nJedes Level hat seine eigene Idee, vom leeren Akku bis zum fiesen Klingelton. Und dann ist da noch Kami, die zweite Schlange, die dir das Futter wegschnappt. Du kannst auch als Kami spielen. Im freien Modus bestimmst du Tempo, Hindernisse und Extras selbst, spielst zu zweit oder baust eigene Karten.\n\nDazu gibt es 20 Erfolge, eigene Musik und ein paar versteckte Dinge. Du steuerst mit Wischen, Tasten oder Tastatur. Keine Werbung, keine Anmeldung, läuft ohne Internet.",
   "screenshots": [
-    "1-gross-story.jpg",
-    "2-gross-extras.jpg",
-    "3-gross-zu-zweit.jpg",
-    "4-klein-labyrinth.jpg",
-    "5-klein-team.jpg"
+    "1-gross-story-13.jpg",
+    "2-gross-extras-13.jpg",
+    "3-gross-zu-zweit-13.jpg",
+    "4-klein-labyrinth-13.jpg",
+    "5-klein-team-13.jpg"
   ]
 }
