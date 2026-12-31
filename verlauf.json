@@ -611,6 +611,15 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 80,
+   "versionName": "1.1.80",
+   "date": "2026-12-31",
+   "news": [
+    "Tastatur: Speichere deine E-Mail-Adressen in den Tastatur-Einstellungen, dann schlägt sie sie in jedem E-Mail-Feld vor",
+    "Die Vorschläge zum Ausfüllen sind nicht mehr abgeschnitten"
+   ]
+  },
+  {
    "versionCode": 79,
    "versionName": "1.1.79",
    "date": "2026-12-31",
@@ -822,14 +831,6 @@
     "Neues Einrichtungstutorial: Die Katze führt dich beim ersten Start Schritt für Schritt durch alles",
     "Du kannst sie dabei gleich an einem Beispiel ausprobieren",
     "Schon eingerichtet? Das Tutorial findest du unter ⚙ → „Einrichtung“"
-   ]
-  },
-  {
-   "versionCode": 54,
-   "versionName": "1.1.54",
-   "date": "2026-12-28",
-   "news": [
-    "Texte im Tastentest überarbeitet"
    ]
   }
  ],
