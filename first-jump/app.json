@@ -3,16 +3,16 @@
   "kind": "Weltraumspiel",
   "wip": true,
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 141,
-  "versionName": "0.3.141",
+  "versionCode": 142,
+  "versionName": "0.3.142",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-141/first-jump-141.apk",
-  "size": 94604473,
-  "sha256": "5d67772dec34541e8ff012b64472661974aac180353e0c7a94da98dde110e177",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-142/first-jump-142.apk",
+  "size": 94607249,
+  "sha256": "def2a404f0f2b6e365c9b769fa32ba1b14bd8147e1593a04e034a75d40249055",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Bad, Sport, Krankenstation, Atelier und Lager sehen jetzt nach Raumschiff aus: Tische und Stühle sind am Boden verschraubt, Schränke haben Griffmulden und Lichtfugen.",
-    "Im Lager liegen Stausäcke mit Gurten statt Pappkartons, im Bad und in der Krankenstation gibt es neue Böden."
+    "Sternendiele, Quartier des Captains, Kombüse, Wohnzimmer und Crewkabinen: Alle Möbel sind jetzt Schiffsteile, am Boden verschraubt, mit Griffmulden und Leuchtkanten.",
+    "Kojen mit Haltebügel und Schott, Tische und Stühle auf Säulen, Schränke als Spinde, Sofa und Sessel in harter Schale."
   ],
   "icon": "icon.png",
   "image": "titel-2.jpg",
