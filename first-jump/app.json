@@ -3,16 +3,16 @@
   "kind": "Weltraumspiel",
   "wip": true,
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 140,
-  "versionName": "0.3.140",
+  "versionCode": 141,
+  "versionName": "0.3.141",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-140/first-jump-140.apk",
-  "size": 94600857,
-  "sha256": "7710af32e4d34f5df38f16f596029c648635d90ff508ebc0d2bc30922cf22859",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-141/first-jump-141.apk",
+  "size": 94604473,
+  "sha256": "5d67772dec34541e8ff012b64472661974aac180353e0c7a94da98dde110e177",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Die Wände im Wohnring sind jetzt echte Bordwände: Platten mit eingelassenen Feldern, Verschlüssen und Schrauben.",
-    "Die Spanten laufen als Träger unter der Decke weiter."
+    "Bad, Sport, Krankenstation, Atelier und Lager sehen jetzt nach Raumschiff aus: Tische und Stühle sind am Boden verschraubt, Schränke haben Griffmulden und Lichtfugen.",
+    "Im Lager liegen Stausäcke mit Gurten statt Pappkartons, im Bad und in der Krankenstation gibt es neue Böden."
   ],
   "icon": "icon.png",
   "image": "titel-2.jpg",
