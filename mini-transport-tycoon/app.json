@@ -3,16 +3,16 @@
   "kind": "Aufbauspiel",
   "wip": true,
   "packageName": "de.dzelement.traffolino",
-  "versionCode": 130,
-  "versionName": "1.23",
+  "versionCode": 131,
+  "versionName": "1.24",
   "minSdk": 24,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-130/mini-transport-tycoon-130.apk",
-  "size": 95971259,
-  "sha256": "6094bf5c015fe81393f321e18ab0b7bc9a7a935f51551589cf613c51a9e54014",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/mini-transport-tycoon-131/mini-transport-tycoon-131.apk",
+  "size": 95991884,
+  "sha256": "1d82d1725b4bf0ecb604633945d7d199a01a3a5851cab18e6f431daa6a8fd9a8",
   "certSha256": "83ecb41ca0e11bf493ae6c1f991c16beaf7c47ed0112a5152cd31f4b408ac014",
   "news": [
-    "Straßen lassen sich zu Einbahnstraßen machen, auch mit einer Gegenrichtung gleich nebenan.",
-    "Berge, Wiesen und Wasser sehen schöner aus."
+    "Wärmeres Licht, neue Bäume und weiche Schatten am Boden.",
+    "Nachts scheint Licht aus den Fenstern auf die Wiese, Glühwürmchen fliegen und der Mond glitzert auf dem Wasser."
   ],
   "icon": "icon.png",
   "image": "titel.jpg",
