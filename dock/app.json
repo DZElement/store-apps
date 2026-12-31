@@ -5,7 +5,7 @@
   "versionCode": 22,
   "versionName": "0.22",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-22.apk",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/dock-22/dock-22.apk",
   "size": 1160661,
   "sha256": "ded0dbf480c9bdfbcd19b3caa01edc56c75e6ef3800b52f90196c822abae8436",
   "certSha256": "e270aa8d09914c8815df7433683c50a75e6759295d5df9e0e47cfb2dbc601524",
