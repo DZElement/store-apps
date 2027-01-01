@@ -1,6 +1,16 @@
 {
  "first-jump": [
   {
+   "versionCode": 155,
+   "versionName": "0.3.155",
+   "date": "2027-01-01",
+   "news": [
+    "Die Schilder am Rover Floh sind weg. Strecke, Platz und Zeit stehen jetzt auf dem eingebauten Bildschirm vor dem Sitz.",
+    "Unterwegs zeigt der Bildschirm Pfeil und Entfernung zum nächsten unentdeckten Ziel, und wenn du alle kennst, zum nächsten überhaupt.",
+    "Die Fahne am Floh leuchtet jetzt auch gegen die Sonne."
+   ]
+  },
+  {
    "versionCode": 154,
    "versionName": "0.3.154",
    "date": "2027-01-01",
@@ -208,14 +218,6 @@
    "news": [
     "Das Aquarium im Wohnzimmer ist jetzt ein kleines Korallenriff mit Salzwasser: neue Fische, Seepferdchen, Seestern, Korallen und Seegras",
     "Auch Korallen und Pflanzen lassen sich antippen, manche zucken dabei zusammen"
-   ]
-  },
-  {
-   "versionCode": 129,
-   "versionName": "0.3.129",
-   "date": "2026-12-29",
-   "news": [
-    "Beim Zelten kommt die Crew nur noch, wenn du sie rufst: An der Funkkonsole am Floh oder in der Landefähre. Sie landet dann mit einer zweiten Fähre, der Meise, in deiner Nähe, hilft beim Zelt und fliegt wieder heim, wenn du sie schickst"
    ]
   }
  ],
