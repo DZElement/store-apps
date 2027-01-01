@@ -1,6 +1,18 @@
 {
  "first-jump": [
   {
+   "versionCode": 157,
+   "versionName": "0.3.157",
+   "date": "2027-01-01",
+   "news": [
+    "Farbige Linien und leuchtende Tafeln führen dich zu jeder Luke im Schiff.",
+    "Besucher stecken kleine Laternen in die Holokarte. Dort wartet ein Raumhafen.",
+    "Hülle und Stimmung sind keine Balken mehr: Du siehst Kratzer am Rumpf und merkst die Stimmung an Licht, Katzen, Musik und Crew.",
+    "Der Bauplan in der Werkstatt lässt sich antippen, deine Ersatzteile liegen im Glas darunter.",
+    "Mit „Blinken“ leuchten die Scheinwerfer jetzt wirklich, und fremde Tiere lauschen erst, bevor sie weglaufen."
+   ]
+  },
+  {
    "versionCode": 156,
    "versionName": "0.3.156",
    "date": "2027-01-01",
@@ -209,15 +221,6 @@
     "16 neue Sehenswürdigkeiten auf fremden Planeten, jede mit etwas zum Ausprobieren. Schon besuchte Orte bleiben, wie sie sind",
     "Im Cockpit bleiben Lehne und Luke da, wenn du dich im Sitz umdrehst. In der Landefähre siehst du jetzt eine richtige Tür zum Laderaum",
     "In Höhlen kommt der besondere Moment von selbst, sobald du drinnen bist"
-   ]
-  },
-  {
-   "versionCode": 131,
-   "versionName": "0.3.131",
-   "date": "2026-12-29",
-   "news": [
-    "Der Greifarm an der Werkstatt ist jetzt drinnen und draußen derselbe: Er sitzt außen am Schiff, und beim Weltraumspaziergang siehst du ihn samt Korb",
-    "Aus dem Werkstattfenster schaust du frei ins All, vorher stand dort eine Wand"
    ]
   }
  ],
