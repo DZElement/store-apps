@@ -1,6 +1,14 @@
 {
  "first-jump": [
   {
+   "versionCode": 149,
+   "versionName": "0.3.149",
+   "date": "2027-01-01",
+   "news": [
+    "Im Erinnerungsraum kannst du jetzt die Mondlandung von Apollo 11 erleben oder selbst fliegen, mit den echten Flugdaten von 1969. Tritt dort an den flachen Holzsockel vor den Liegestühlen."
+   ]
+  },
+  {
    "versionCode": 148,
    "versionName": "0.3.148",
    "date": "2026-12-31",
@@ -208,15 +216,6 @@
     "Ruinen auf fremden Welten: Nach dem Rätsel liegen drei Bauteile in der Schale, die du selbst einpackst. Danach steht dort, dass alles gefunden ist",
     "Die Lichtkugel ist jetzt rund, mit leuchtenden Schlieren, und die Säulen antworten, wenn du sie berührst",
     "Alle Fenster im Wohnring haben Blenden mit einem Schalter daneben"
-   ]
-  },
-  {
-   "versionCode": 123,
-   "versionName": "0.3.123",
-   "date": "2026-12-29",
-   "news": [
-    "Im Tunnel: Im Cockpit des anderen Schiffs steht jetzt ein richtiger Mensch hinter der Scheibe und winkt",
-    "Die Signale vom Kommandozentrum stehen jetzt im Cockpit: Seite „Signale“ auf den Monitoren, Kurs und Autopilot auf derselben Taste"
    ]
   }
  ],
