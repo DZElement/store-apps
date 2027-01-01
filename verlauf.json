@@ -1,6 +1,14 @@
 {
  "first-jump": [
   {
+   "versionCode": 152,
+   "versionName": "0.3.152",
+   "date": "2027-01-01",
+   "news": [
+    "Die Lichtuhr im Quartier des Captains sitzt jetzt sauber in der Wand und zeigt alle 24 Stunden."
+   ]
+  },
+  {
    "versionCode": 151,
    "versionName": "0.3.151",
    "date": "2027-01-01",
@@ -208,14 +216,6 @@
    "news": [
     "Weltraumspaziergang: Unter jeder Markierung steht jetzt, was es ist, was du dort tun kannst und wie weit es ist. Erledigte Markierungen verschwinden",
     "Draußen passiert wirklich etwas: Wisch den Staub vom Schiffsnamen, klopf ans Gewächshaus oder schau in die Kuppel"
-   ]
-  },
-  {
-   "versionCode": 126,
-   "versionName": "0.3.126",
-   "date": "2026-12-29",
-   "news": [
-    "Der Kartenraum ist aus einem Guss: Auf beiden Seiten sitzen alle Bildschirme und Geräte in einer durchgehenden Instrumentenwand, jedes in seinem eigenen Feld"
    ]
   }
  ],
