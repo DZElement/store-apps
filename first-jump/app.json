@@ -3,15 +3,16 @@
   "kind": "Weltraumspiel",
   "wip": true,
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 153,
-  "versionName": "0.3.153",
+  "versionCode": 154,
+  "versionName": "0.3.154",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-153/first-jump-153.apk",
-  "size": 94696167,
-  "sha256": "a5ce23019f733e487f01e6d61c0f1f2dfa80af06cacc110bc9988b4a69565b85",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-154/first-jump-154.apk",
+  "size": 94698096,
+  "sha256": "b7df6815b60843d6c3c0b8d128c691466106b6ca6d50837de27661a793ec9a8c",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Beim Einsteigen in die Landefähren Meise und Spatz ist der Weg frei: Man gleitet nicht mehr durch Streben."
+    "Draußen bewegt sich alles richtig: Striche, Staub und Eisbrocken ziehen deiner Flugrichtung entgegen und drehen sich nicht mehr mit, wenn du das Schiff drehst.",
+    "Auch fremde Boote und die Brocken im Eisfeld hängen nicht mehr starr an deinem Schiff."
   ],
   "icon": "icon.png",
   "image": "titel-2.jpg",
