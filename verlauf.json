@@ -1,6 +1,15 @@
 {
  "first-jump": [
   {
+   "versionCode": 156,
+   "versionName": "0.3.156",
+   "date": "2027-01-01",
+   "news": [
+    "Im Cockpit bleibt dein Blick jetzt immer dort, wo du hinschaust, auch mit Autopilot und Gamepad.",
+    "Nach vorn schaust du mit zwei kurzen Tipps ins Bild, am Gamepad mit zweimal R3."
+   ]
+  },
+  {
    "versionCode": 155,
    "versionName": "0.3.155",
    "date": "2027-01-01",
@@ -209,15 +218,6 @@
    "news": [
     "Der Greifarm an der Werkstatt ist jetzt drinnen und draußen derselbe: Er sitzt außen am Schiff, und beim Weltraumspaziergang siehst du ihn samt Korb",
     "Aus dem Werkstattfenster schaust du frei ins All, vorher stand dort eine Wand"
-   ]
-  },
-  {
-   "versionCode": 130,
-   "versionName": "0.3.130",
-   "date": "2026-12-29",
-   "news": [
-    "Das Aquarium im Wohnzimmer ist jetzt ein kleines Korallenriff mit Salzwasser: neue Fische, Seepferdchen, Seestern, Korallen und Seegras",
-    "Auch Korallen und Pflanzen lassen sich antippen, manche zucken dabei zusammen"
    ]
   }
  ],
