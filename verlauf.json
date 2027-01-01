@@ -1,6 +1,16 @@
 {
  "first-jump": [
   {
+   "versionCode": 150,
+   "versionName": "0.3.150",
+   "date": "2027-01-01",
+   "news": [
+    "Rover-Rennen auf Mond und Mars: Fahr mit dem Floh zum Startbogen und tritt gegen Edda, Tarek und Juna an. Auf jeder Welt gibt es eine kurze und eine lange Strecke.",
+    "Im Spielraum stehen vier Fahrstände. Dort fährst du die Rennen ohne zu landen, allein oder zu viert im selben WLAN. Dafür brauchen alle Handys diese Version.",
+    "Der Floh bleibt an großen Steinen nicht mehr zu früh hängen."
+   ]
+  },
+  {
    "versionCode": 149,
    "versionName": "0.3.149",
    "date": "2027-01-01",
@@ -206,16 +216,6 @@
    "news": [
     "Dein Arm ist bei Handgriffen im Schiff nicht mehr viel zu lang und kommt natürlich von unten ins Bild",
     "Draußen trägst du jetzt gepolsterte Handschuhe und Ärmel eines Raumanzugs statt grauer Roboterhände"
-   ]
-  },
-  {
-   "versionCode": 124,
-   "versionName": "0.3.124",
-   "date": "2026-12-29",
-   "news": [
-    "Ruinen auf fremden Welten: Nach dem Rätsel liegen drei Bauteile in der Schale, die du selbst einpackst. Danach steht dort, dass alles gefunden ist",
-    "Die Lichtkugel ist jetzt rund, mit leuchtenden Schlieren, und die Säulen antworten, wenn du sie berührst",
-    "Alle Fenster im Wohnring haben Blenden mit einem Schalter daneben"
    ]
   }
  ],
