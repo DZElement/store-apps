@@ -3,16 +3,15 @@
   "kind": "Weltraumspiel",
   "wip": true,
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 151,
-  "versionName": "0.3.151",
+  "versionCode": 152,
+  "versionName": "0.3.152",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-151/first-jump-151.apk",
-  "size": 94695455,
-  "sha256": "99632c973eca6b0bbf8658aa1554e7e2fac452dd3304b5298bbd130741f09836",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-152/first-jump-152.apk",
+  "size": 94695855,
+  "sha256": "5f4a54d8d146ed503eeacf80ab1ea281afda7b3ea2a46066469057317d427429",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Im Cockpit bleibt die Steuerung da, wenn du dich umschaust.",
-    "Beim Lenken bleibt dein Blick, wo er ist. So behältst du die Lagekugel im Bild. Ein kurzer Tipp ins Bild schaut wieder nach vorn."
+    "Die Lichtuhr im Quartier des Captains sitzt jetzt sauber in der Wand und zeigt alle 24 Stunden."
   ],
   "icon": "icon.png",
   "image": "titel-2.jpg",
