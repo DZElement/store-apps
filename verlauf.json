@@ -354,6 +354,17 @@
  ],
  "durak": [
   {
+   "versionCode": 21,
+   "versionName": "3.1",
+   "date": "2027-01-01",
+   "news": [
+    "Jedes Emote hat jetzt einen eigenen Ton und bewegt sich",
+    "Verschickte Emotes sind größer, es fliegen Herzen, Noten und Federn",
+    "Zweites Musikstück für jeden Tisch, die Stücke wechseln sich ab",
+    "Neue Töne beim Schieben, Trumpf zeigen, Erwischen und bei der Siegerehrung"
+   ]
+  },
+  {
    "versionCode": 20,
    "versionName": "3.0",
    "date": "2026-12-31",
