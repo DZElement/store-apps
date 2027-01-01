@@ -3,15 +3,17 @@
   "kind": "Weltraumspiel",
   "wip": true,
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 149,
-  "versionName": "0.3.149",
+  "versionCode": 150,
+  "versionName": "0.3.150",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-149/first-jump-149.apk",
-  "size": 94650003,
-  "sha256": "c2a6a276122966233d3f013980a567a90537d9734b2593f13a9c33a9070e3501",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-150/first-jump-150.apk",
+  "size": 94695031,
+  "sha256": "4f2a0b2dc0702ff529fe254857d4591a2cf9ca43b02adccf79bd2010c73f5555",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Im Erinnerungsraum kannst du jetzt die Mondlandung von Apollo 11 erleben oder selbst fliegen, mit den echten Flugdaten von 1969. Tritt dort an den flachen Holzsockel vor den Liegestühlen."
+    "Rover-Rennen auf Mond und Mars: Fahr mit dem Floh zum Startbogen und tritt gegen Edda, Tarek und Juna an. Auf jeder Welt gibt es eine kurze und eine lange Strecke.",
+    "Im Spielraum stehen vier Fahrstände. Dort fährst du die Rennen ohne zu landen, allein oder zu viert im selben WLAN. Dafür brauchen alle Handys diese Version.",
+    "Der Floh bleibt an großen Steinen nicht mehr zu früh hängen."
   ],
   "icon": "icon.png",
   "image": "titel-2.jpg",
