@@ -1,6 +1,14 @@
 {
  "first-jump": [
   {
+   "versionCode": 153,
+   "versionName": "0.3.153",
+   "date": "2027-01-01",
+   "news": [
+    "Beim Einsteigen in die Landefähren Meise und Spatz ist der Weg frei: Man gleitet nicht mehr durch Streben."
+   ]
+  },
+  {
    "versionCode": 152,
    "versionName": "0.3.152",
    "date": "2027-01-01",
@@ -207,15 +215,6 @@
    "date": "2026-12-29",
    "news": [
     "Kleine Aufträge gehen weiter: Nach dem ersten Flugauftrag schickt die Werft immer wieder einen neuen Zettel ans Klemmbrett. Fotografieren, Proben holen, Pip losschicken, Päckchen ausliefern, alles freiwillig und ohne Frist"
-   ]
-  },
-  {
-   "versionCode": 127,
-   "versionName": "0.3.127",
-   "date": "2026-12-29",
-   "news": [
-    "Weltraumspaziergang: Unter jeder Markierung steht jetzt, was es ist, was du dort tun kannst und wie weit es ist. Erledigte Markierungen verschwinden",
-    "Draußen passiert wirklich etwas: Wisch den Staub vom Schiffsnamen, klopf ans Gewächshaus oder schau in die Kuppel"
    ]
   }
  ],
