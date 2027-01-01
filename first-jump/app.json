@@ -3,15 +3,15 @@
   "kind": "Weltraumspiel",
   "wip": true,
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 152,
-  "versionName": "0.3.152",
+  "versionCode": 153,
+  "versionName": "0.3.153",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-152/first-jump-152.apk",
-  "size": 94695855,
-  "sha256": "5f4a54d8d146ed503eeacf80ab1ea281afda7b3ea2a46066469057317d427429",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-153/first-jump-153.apk",
+  "size": 94696167,
+  "sha256": "a5ce23019f733e487f01e6d61c0f1f2dfa80af06cacc110bc9988b4a69565b85",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Die Lichtuhr im Quartier des Captains sitzt jetzt sauber in der Wand und zeigt alle 24 Stunden."
+    "Beim Einsteigen in die Landefähren Meise und Spatz ist der Weg frei: Man gleitet nicht mehr durch Streben."
   ],
   "icon": "icon.png",
   "image": "titel-2.jpg",
