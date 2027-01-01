@@ -3,15 +3,15 @@
   "kind": "Weltraumspiel",
   "wip": true,
   "packageName": "de.dzelement.firstjump",
-  "versionCode": 148,
-  "versionName": "0.3.148",
+  "versionCode": 149,
+  "versionName": "0.3.149",
   "minSdk": 29,
-  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-148/first-jump-148.apk",
-  "size": 94619916,
-  "sha256": "2bdd0f0c2dcf59d744198c6e16a6208ed594ad027c3e3737e6791b0ed81f5027",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/first-jump-149/first-jump-149.apk",
+  "size": 94650003,
+  "sha256": "c2a6a276122966233d3f013980a567a90537d9734b2593f13a9c33a9070e3501",
   "certSha256": "f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b",
   "news": [
-    "Die Kiste „Dezember“ im Lager ist jetzt eine Transportkiste statt eines Pappkartons."
+    "Im Erinnerungsraum kannst du jetzt die Mondlandung von Apollo 11 erleben oder selbst fliegen, mit den echten Flugdaten von 1969. Tritt dort an den flachen Holzsockel vor den Liegestühlen."
   ],
   "icon": "icon.png",
   "image": "titel-2.jpg",
