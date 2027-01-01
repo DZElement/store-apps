@@ -1,6 +1,15 @@
 {
  "first-jump": [
   {
+   "versionCode": 151,
+   "versionName": "0.3.151",
+   "date": "2027-01-01",
+   "news": [
+    "Im Cockpit bleibt die Steuerung da, wenn du dich umschaust.",
+    "Beim Lenken bleibt dein Blick, wo er ist. So behältst du die Lagekugel im Bild. Ein kurzer Tipp ins Bild schaut wieder nach vorn."
+   ]
+  },
+  {
    "versionCode": 150,
    "versionName": "0.3.150",
    "date": "2027-01-01",
@@ -207,15 +216,6 @@
    "date": "2026-12-29",
    "news": [
     "Der Kartenraum ist aus einem Guss: Auf beiden Seiten sitzen alle Bildschirme und Geräte in einer durchgehenden Instrumentenwand, jedes in seinem eigenen Feld"
-   ]
-  },
-  {
-   "versionCode": 125,
-   "versionName": "0.3.125",
-   "date": "2026-12-29",
-   "news": [
-    "Dein Arm ist bei Handgriffen im Schiff nicht mehr viel zu lang und kommt natürlich von unten ins Bild",
-    "Draußen trägst du jetzt gepolsterte Handschuhe und Ärmel eines Raumanzugs statt grauer Roboterhände"
    ]
   }
  ],
