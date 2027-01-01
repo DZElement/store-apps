@@ -5,7 +5,7 @@
   "versionCode": 21,
   "versionName": "3.1",
   "minSdk": 26,
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/durak/durak-21.apk",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/durak-21/durak-21.apk",
   "size": 9040155,
   "sha256": "56de7f317dbf68a45bb5b9fcb077714fd06e7052c04ce31921765f3d771783e5",
   "certSha256": "e6661a74636a942642b9adaaa8951f796a2c337d84afa75f41c18397a3e3f53f",
