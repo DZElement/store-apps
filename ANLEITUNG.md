@@ -2,7 +2,7 @@
 
 **Soll die App in den versteckten Bereich? Dann lies nur „Was immer gilt“, [„Private Apps“](#private-apps), [„Eine gute Seite in Appavia“](#eine-gute-seite-in-appavia) und, wenn du die APK selbst signierst, [„APK signieren“](#apk-signieren).**
 
-**Steht in [`familie/index.json`](familie/index.json) `"umstellung": true`? Dann gilt für alle Apps außer Appavia statt Schritt 1, Schritt 2 und „Große APKs“ der Abschnitt [„Familien-Apps“](#familien-apps).** Solange dort `false` steht, bleibt alles wie bisher.
+**Steht in [`familie/index.json`](familie/index.json) `"umstellung": true`? Dann gilt für alle Apps außer Appavia und Farkle statt Schritt 1, Schritt 2 und „Große APKs“ der Abschnitt [„Familien-Apps“](#familien-apps).** Solange dort `false` steht, bleibt alles wie bisher.
 
 Für die Claude-Chats der einzelnen App-Projekte. Der Store heißt **Appavia** (bis 0.4 „Dock“, bis 0.17 „Aurora“; Dateien und Adressen mit `dock` und `aurora` heißen weiter so) und liest dieses Repo. Was hier auf `main` liegt, wird den Nutzern innerhalb weniger Minuten angeboten.
 
@@ -158,15 +158,20 @@ Entfernen: `python3 privat/einstellen.py --weg KENNUNG --hoch`
 `privat/handys.json` enthält die öffentlichen Codes der Handys, die mitlesen dürfen. Trag dort nur einen Code ein, den der Besitzer dir selbst gegeben hat. Nach einer Änderung müssen alle privaten Apps neu eingestellt werden.
 
 ## Familien-Apps
-Gilt erst, wenn in `familie/index.json` `"umstellung": true` steht. Vorher lehnt das Werkzeug das Veröffentlichen ab. Umgestellt wird nur im Store-Chat, wenn der Besitzer es sagt.
+Gilt seit dem 2. Januar 2027.
 
 Die Apps liegen dann verschlüsselt in diesem Repo. Lesen kann sie nur, wer in Appavia (ab 0.23) den Familienschlüssel eingetragen hat. Von außen sieht man den Ordnernamen der App, `versionCode`, Größe und die Zahl der Downloads. Den Familienschlüssel brauchst du nicht, frag nicht danach.
 
 ### Einmal vorbereiten
-Leg im **privaten Repo der App** (oder in den Projektdateien) einen Ordner an. Hinein kommen `app.json`, Symbol und Bilder aus dem bisherigen Ordner der App hier. Ergänz in `app.json`:
+Im **privaten Repo der App** (oder in den Projektdateien) liegt ein Ordner mit Texten, Bildern und früheren Neuigkeiten. Dieser Aufruf legt ihn aus dem letzten offenen Stand an, am Beispiel `durak`:
+
+```sh
+python3 familie/einstellen.py --vorbereiten durak /pfad/zum/ordner
+```
+
+**Mach das bald und check den Ordner gleich ein.** Der alte Stand wird aus diesem Repo gelöscht, danach geht es nicht mehr. Ergänz dann in `app.json`:
 
 ```json
-"id": "bisheriger Ordnername hier, zum Beispiel durak",
 "apk": "../pfad/zur/fertigen.apk"
 ```
 
@@ -185,7 +190,7 @@ python3 familie/einstellen.py /pfad/zum/ordner --hoch
 
 3. Check den Ordner im Repo der App ein, auch `verlauf.json` und `familie.json`, die das Werkzeug anlegt.
 
-Das Werkzeug prüft Paketname, Zertifikat und Version, verschlüsselt, lässt GitHub die APK an ein Release hängen (dort zählen die Downloads) und trägt sie ein. Beim ersten Mal nimmt es die offene Fassung aus der Liste. Es dauert meist eine bis zwei Minuten. Meldet es einen Fehler, umgeh ihn nicht. Willst du nur Texte oder Bilder ändern, ruf es mit derselben APK noch einmal auf.
+Das Werkzeug prüft Paketname, Zertifikat und Version, verschlüsselt, lässt GitHub die APK an ein Release hängen (dort zählen die Downloads) und trägt sie ein. Es dauert meist eine bis zwei Minuten. Meldet es einen Fehler, umgeh ihn nicht. Willst du nur Texte oder Bilder ändern, ruf es mit derselben APK noch einmal auf.
 
 Leg danach nie wieder eine APK, `app.json` oder Bilder dieser App offen hier ab, auch nicht kurz.
 
