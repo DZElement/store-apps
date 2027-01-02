@@ -6,20 +6,14 @@ Ein kleiner App-Store mit selbst gemachten Apps und Spielen für Android. Kosten
 
 <img src="bilder/appavia.jpg" alt="Appavia auf dem kleinen und dem großen Bildschirm" width="720">
 
-## Das gibt es
-| | App | Was es ist |
-|---|---|---|
-| <img src="farkle/icon.png" width="56" alt=""> | **Farkle** | Würfelspiel im Mittelalter: Jeder Punkt bringt dein Schwein näher ans Ziel. Als [Testversion im Play Store](https://play.google.com/apps/testing/de.farkle.schweinerennen), vorher der [Tester-Gruppe](https://groups.google.com/g/farkle-appavia) beitreten |
-| <img src="durak/icon.png" width="56" alt=""> | **Durak** | Kartenspiel: Werde alle Karten los, sonst bist du der Dummkopf mit der Narrenkappe |
-| <img src="first-jump/icon.png" width="56" alt=""> | **Ad Auroram – First Jump** | Ruhiges Weltraumspiel: Erkunde Planeten und ferne Sterne in deinem Raumschiff |
-| <img src="neko-kami/icon.png" width="56" alt=""> | **Neko & Kami** | Snake im Look alter Handys, mit Geschichte in 20 Leveln |
-| <img src="miautokorrekt/icon.png" width="56" alt=""> | **Meowcorrect** | Verbessert deine Texte. Braucht einen eigenen Claude-API-Schlüssel |
-| <img src="mini-transport-tycoon/icon.png" width="56" alt=""> | **Traffolino** | Aufbauspiel: Aus kleinen Dörfern werden mit Straßen, Schienen und Linien große Städte. Noch in Arbeit |
+## Farkle testen
+Würfelspiel im Mittelalter: Jeder Punkt bringt dein Schwein näher ans Ziel. Als [Testversion im Play Store](https://play.google.com/apps/testing/de.farkle.schweinerennen), vorher der [Tester-Gruppe](https://groups.google.com/g/farkle-appavia) beitreten.
 
 ## So geht es los
 1. Lade Appavia herunter und öffne die Datei.
 2. Fragt Android, ob dein Browser Apps installieren darf, erlaube es.
-3. Öffne Appavia, such dir eine App aus und tippe auf „Laden“. Updates zeigt dir Appavia selbst an.
+3. Kopier die Nachricht mit dem Familienschlüssel, öffne Appavia und tippe oben auf „Eintragen“. Ohne ihn siehst du die meisten Apps nicht.
+4. Such dir eine App aus und tippe auf „Laden“. Updates zeigt dir Appavia selbst an.
 
 Samsung blockiert die Installation? Schalte in den Einstellungen unter „Sicherheit und Datenschutz“ die „Automatische Sperre“ aus. Sie schützt vor fremden Apps, blockiert aber auch Appavia und seine Updates.
 
