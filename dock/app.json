@@ -1,0 +1,25 @@
+{
+  "name": "Appavia",
+  "kind": "App-Store",
+  "packageName": "de.dzelement.dock",
+  "versionCode": 25,
+  "versionName": "0.25",
+  "minSdk": 29,
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/dock-25/dock-25.apk",
+  "size": 137637,
+  "sha256": "9fd1bb51e20a45fed811a188477c9910c0008823a114c6d5938db4594e654fb7",
+  "certSha256": "e270aa8d09914c8815df7433683c50a75e6759295d5df9e0e47cfb2dbc601524",
+  "news": [
+    "Farkle gibt es jetzt als Testversion im Play Store. Auf der Farkle-Seite steht Schritt für Schritt, wie du mitmachst"
+  ],
+  "icon": "icon-22.png",
+  "image": "bild-22.jpg",
+  "screenshots": [
+    "1-gross-start-22.jpg",
+    "2-gross-app-seite-22.jpg",
+    "3-klein-updates-22.jpg",
+    "4-klein-laden-22.jpg",
+    "5-klein-aussehen-22.jpg"
+  ],
+  "description": "Hier findest du alle Apps an einem Ort: laden, aktualisieren, öffnen und löschen. Ohne Anmeldung, ohne Werbung und ohne Tracking."
+}

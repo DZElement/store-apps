@@ -1,0 +1,84 @@
+{
+ "code": "BDeiO-hAZgBjmG_vWc29eTQ6oLS5zsVQYmoBpD9mM-oWl2nnLK4fhhmvB35qjTcA6nMn_b5tyeUKUnv_v96gBDM",
+ "umstellung": true,
+ "reihe": [
+  "first-jump",
+  "farkle",
+  "durak",
+  "neko-kami",
+  "miautokorrekt",
+  "mini-transport-tycoon"
+ ],
+ "apps": [
+  {
+   "id": "first-jump",
+   "version": 157,
+   "info": "de599058b71444b9",
+   "bilder": [
+    "f736080a22b2f165",
+    "f8a183f496684c40",
+    "ddfdc6b46d45bb91",
+    "17816ffa291dd481",
+    "10473696e48f4dec",
+    "760f33bf0ce0afe9",
+    "dfd2b79a39bac4a8"
+   ]
+  },
+  {
+   "id": "durak",
+   "version": 21,
+   "info": "ffc1169d019ee852",
+   "bilder": [
+    "1f9ffbedbb000a8f",
+    "a2d995b53f61ef47",
+    "9975799cc1e0cc6f",
+    "cd4b1a654b05810c",
+    "fd589b1e6b567935",
+    "2f1896dd98d10111",
+    "9cf622e08ee9274f"
+   ]
+  },
+  {
+   "id": "neko-kami",
+   "version": 8,
+   "info": "0e53ac3b53d47d49",
+   "bilder": [
+    "44ad2f629116c18c",
+    "f9aa50418f478400",
+    "3719a35009172e22",
+    "372ce319c5cb2815",
+    "3f055b94a8f64fae",
+    "1fe0b922b579a446",
+    "9339b8cbe9ebc2e2"
+   ]
+  },
+  {
+   "id": "miautokorrekt",
+   "version": 81,
+   "info": "ff75f02ea3d1be42",
+   "bilder": [
+    "596b6ed0fa1d95b8",
+    "d0cee05561f0505b",
+    "3fcbb03a31b7f1eb",
+    "c3c6d9a2f7407b52",
+    "3ba1f0f10ab3bce7",
+    "c3d1dca339414b52",
+    "ec9153e845260e66"
+   ]
+  },
+  {
+   "id": "mini-transport-tycoon",
+   "version": 141,
+   "info": "3dd5cda32ed3623f",
+   "bilder": [
+    "f1fb699c4d962d50",
+    "3b163f183a641e7b",
+    "f5ffdefb4bea73ad",
+    "a7d9923eac11fa3f",
+    "0ee56c7700196eff",
+    "706755801cd9398d",
+    "899ce4f700d0effb"
+   ]
+  }
+ ]
+}

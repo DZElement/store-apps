@@ -1,0 +1,347 @@
+{
+ "farkle": [
+  {
+   "versionCode": 27,
+   "versionName": "2.12",
+   "date": "2026-12-31",
+   "news": [
+    "Neue Grafik im Comic-Stil: Die Schweine rennen jetzt über eine Wiese, im Winter durch Schnee",
+    "Schweine und Katzen sind plastischer und haben größere Köpfe",
+    "Knöpfe und Würfel glänzen, auf dem Würfeltisch liegt Licht"
+   ]
+  },
+  {
+   "versionCode": 25,
+   "versionName": "2.10",
+   "date": "2026-12-30",
+   "news": [
+    "Einige Computergegner haben neue, eigene Namen bekommen. Deine Spielstände und Verläufe bleiben",
+    "Neue Seite „Datenschutz“ unter Optionen: was mit deinen Daten passiert, nämlich nichts"
+   ]
+  },
+  {
+   "versionCode": 24,
+   "versionName": "2.9.1",
+   "date": "2026-12-30",
+   "news": [
+    "Das Rennen ist am Handy im Hochformat deutlich größer, die Renner auch"
+   ]
+  },
+  {
+   "versionCode": 23,
+   "versionName": "2.9",
+   "date": "2026-12-29",
+   "news": [
+    "Neue gezinkte Würfel"
+   ]
+  },
+  {
+   "versionCode": 22,
+   "versionName": "2.8",
+   "date": "2026-12-29",
+   "news": [
+    "Farkle spricht jetzt sechs Sprachen: Deutsch, Englisch, Spanisch, Portugiesisch, Französisch und Russisch.",
+    "Es gilt die Sprache deines Handys. Unter „Optionen“ kannst du sie umstellen, auch mitten in der Partie."
+   ]
+  },
+  {
+   "versionCode": 21,
+   "versionName": "2.7.1",
+   "date": "2026-12-28",
+   "news": [
+    "Im Hauptmenü gibt es jetzt „Beenden“: Der Knopf schließt Farkle ganz. Dein Spielstand bleibt gespeichert.",
+    "Läuft noch eine WLAN-Partie, fragt Farkle vorher nach."
+   ]
+  },
+  {
+   "versionCode": 20,
+   "versionName": "2.7",
+   "date": "2026-12-27",
+   "news": [
+    "Eisgipfel neu: Du spielst mit sechs Würfeln, einer friert ein und behält beim nächsten Wurf seine Zahl",
+    "Finsterforst: Der erste Wurf ist jetzt frei vom Fluch",
+    "Frost gibt es auch im freien Spiel als Sonderwürfel",
+    "Wer im Ziel ist, steht jetzt ganz hinter der Ziellinie"
+   ]
+  },
+  {
+   "versionCode": 19,
+   "versionName": "2.6.5",
+   "date": "2026-12-26",
+   "news": [
+    "Im Katzen-Modus sagt niemand mehr „Oink“",
+    "Die Katzen haben ein neues, längeres Miauen"
+   ]
+  },
+  {
+   "versionCode": 18,
+   "versionName": "2.6.4",
+   "date": "2026-12-25",
+   "news": [
+    "Die Wertungstabelle ist leichter zu lesen: gleiche Würfel, Straßen und alle sechs stehen jeweils zusammen",
+    "Tipp im Spiel auf die Tabelle, dann siehst du die Regeln groß mit Würfelbildern"
+   ]
+  },
+  {
+   "versionCode": 17,
+   "versionName": "2.6.3",
+   "date": "2026-12-25",
+   "news": [
+    "Tipp im Spiel auf die Wertungstabelle, dann siehst du die Regeln groß mit Würfelbildern",
+    "Die Straßen stehen in der Tabelle jetzt beieinander und sind klar benannt"
+   ]
+  },
+  {
+   "versionCode": 16,
+   "versionName": "2.6.2",
+   "date": "2026-12-25",
+   "news": [
+    "Tipp im Spiel auf die Wertungstabelle, dann siehst du sie groß",
+    "Seit 2.6.1: Farkle läuft auch auf Handys mit älterem Android System WebView richtig"
+   ]
+  },
+  {
+   "versionCode": 15,
+   "versionName": "2.6.1",
+   "date": "2026-12-25",
+   "news": [
+    "Farkle läuft jetzt auch auf Handys mit älterem Android System WebView richtig",
+    "Klare Meldung, wenn dem Handy etwas zum Starten fehlt",
+    "Seit 2.6: Wer eine WLAN-Partie öffnet, kann die Tipps für alle festlegen. Dafür brauchen alle mindestens 2.6"
+   ]
+  },
+  {
+   "versionCode": 14,
+   "versionName": "2.6",
+   "date": "2026-12-25",
+   "news": [
+    "WLAN-Spiel: Wer die Partie öffnet, kann die Tipps für alle festlegen, auch mitten im Spiel",
+    "Gleich aussehende Tiere bekommen im WLAN-Spiel verschiedene Farben",
+    "Die Tatzen auf dem Katzen-Teppich werden nicht mehr abgeschnitten",
+    "Für das WLAN-Spiel brauchen alle Handys Version 2.6"
+   ]
+  },
+  {
+   "versionCode": 13,
+   "versionName": "2.5",
+   "date": "2026-12-25",
+   "news": [
+    "Katzen-Modus: Auf Wunsch rennen Katzen statt Schweine, mit eigenem Design. Einschalten unter Optionen, Aussehen",
+    "WLAN-Spiel: Mehrere Handys im selben WLAN spielen gemeinsam eine Partie"
+   ]
+  }
+ ],
+ "dock": [
+  {
+   "versionCode": 25,
+   "versionName": "0.25",
+   "date": "2027-01-02",
+   "news": [
+    "Farkle gibt es jetzt als Testversion im Play Store. Auf der Farkle-Seite steht Schritt für Schritt, wie du mitmachst"
+   ]
+  },
+  {
+   "versionCode": 24,
+   "versionName": "0.24",
+   "date": "2026-12-31",
+   "news": [
+    "Familienschlüssel mit einem Tipp: Nachricht kopieren, auf „Eintragen“ tippen, fertig. Danach siehst du sofort, ob es geklappt hat",
+    "Gibt es eine neue Version von Appavia, fragt es dich beim Öffnen gleich danach"
+   ]
+  },
+  {
+   "versionCode": 23,
+   "versionName": "0.23",
+   "date": "2026-12-31",
+   "news": [
+    "Neu ist der Familienschlüssel: Trag ihn einmal ein, dann bleiben alle Apps für dich da. Du bekommst ihn von dem, der dir Appavia gegeben hat",
+    "Appavia ist viel kleiner geworden"
+   ]
+  },
+  {
+   "versionCode": 22,
+   "versionName": "0.22",
+   "date": "2026-12-31",
+   "news": [
+    "Appavia sieht neu aus: dunkel in Nachtblau und Gold oder hell und freundlich",
+    "Hinter dem Zahnrad wählst du unter „Aussehen“ zwischen Auto, Hell und Dunkel. Auto richtet sich nach deinem Handy",
+    "Neues Symbol: ein goldener Bogen mit Stern"
+   ]
+  },
+  {
+   "versionCode": 21,
+   "versionName": "0.21",
+   "date": "2026-12-30",
+   "news": [
+    "Neu hinter dem Zahnrad: „Automatisch aktualisieren“. Appavia lädt Updates dann von allein im WLAN und installiert sie, wenn du die App gerade nicht benutzt. Danach sagt es dir kurz, was neu ist. Ab Android 12.",
+    "Appavia sieht jetzt etwa viermal am Tag nach Neuem",
+    "Auf Samsung-Handys führt ein Knopf zur „Automatischen Sperre“, falls sie Installationen oder Updates blockiert"
+   ]
+  },
+  {
+   "versionCode": 20,
+   "versionName": "0.20",
+   "date": "2026-12-30",
+   "news": [
+    "„Fehler oder Wunsch melden“ öffnet jetzt eine fertige E-Mail an kontakt@appavia.de. Du schreibst nur noch dazu, worum es geht, und schickst sie ab."
+   ]
+  },
+  {
+   "versionCode": 19,
+   "versionName": "0.19",
+   "date": "2026-12-29",
+   "news": [
+    "Kleine Verbesserungen an der Oberfläche"
+   ]
+  },
+  {
+   "versionCode": 18,
+   "versionName": "0.18",
+   "date": "2026-12-29",
+   "news": [
+    "Aurora heißt jetzt Appavia, weil es schon einen anderen Store mit dem Namen Aurora gibt. Deine Apps, Einstellungen und der Download-Link bleiben gleich",
+    "Traffolino und Ad Auroram stehen mit neuen Namen und Bildern bereit, auch wenn du gerade offline bist"
+   ]
+  },
+  {
+   "versionCode": 17,
+   "versionName": "0.17",
+   "date": "2026-12-29",
+   "news": [
+    "Neue Seite „Lizenzen“ hinter dem Zahnrad: Sie zeigt, welche Schrift und welche Symbole Aurora benutzt. Auch ohne Internet lesbar"
+   ]
+  },
+  {
+   "versionCode": 16,
+   "versionName": "0.16",
+   "date": "2026-12-28",
+   "news": [
+    "Neuer Bereich ganz unten: „Heavy Work in Progress“ für Apps, an denen noch gebaut wird. Er erscheint, sobald die erste App darin liegt"
+   ]
+  },
+  {
+   "versionCode": 15,
+   "versionName": "0.15",
+   "date": "2026-12-28",
+   "news": [
+    "Neuer Knopf oben neben dem Zahnrad: Damit beendest du Aurora"
+   ]
+  },
+  {
+   "versionCode": 14,
+   "versionName": "0.14",
+   "date": "2026-12-27",
+   "news": [
+    "Auf der Startseite nach unten wischen sucht sofort nach Updates"
+   ]
+  },
+  {
+   "versionCode": 13,
+   "versionName": "0.13",
+   "date": "2026-12-27",
+   "news": [
+    "„Fehler oder Wunsch melden“ steht jetzt oben bei „Öffnen“",
+    "App-Seiten beginnen immer ganz oben"
+   ]
+  },
+  {
+   "versionCode": 12,
+   "versionName": "0.12",
+   "date": "2026-12-27",
+   "news": [
+    "Fehler oder Wunsch melden: Der Knopf steht jetzt bei jeder App, App-Version und Handymodell sind schon eingetragen",
+    "Frühere Neuigkeiten: Auf jeder App-Seite kannst du nachlesen, was in älteren Versionen neu war",
+    "Aufgeräumt: Benachrichtigungen und Suche liegen jetzt oben rechts hinter dem Zahnrad"
+   ]
+  },
+  {
+   "versionCode": 11,
+   "versionName": "0.11",
+   "date": "2026-12-26",
+   "news": [
+    "Ein Update für Aurora selbst steht jetzt ganz oben"
+   ]
+  },
+  {
+   "versionCode": 10,
+   "versionName": "0.10",
+   "date": "2026-12-26",
+   "news": [
+    "Neue Versionen erscheinen sofort, nicht erst nach ein paar Minuten",
+    "Aurora sieht von allein nach Neuem, solange es offen ist und wenn du zurückkommst"
+   ]
+  },
+  {
+   "versionCode": 9,
+   "versionName": "0.9",
+   "date": "2026-12-25",
+   "news": [
+    "Mit Tastatur bedient liegt kein grauer Schleier mehr über Aurora",
+    "Kleine Verbesserungen im Hintergrund"
+   ]
+  },
+  {
+   "versionCode": 8,
+   "versionName": "0.8",
+   "date": "2026-12-25",
+   "news": [
+    "Neuer Knopf „Alle aktualisieren“: holt alle Updates nacheinander",
+    "Neues Polarlicht-Bild oben, das wie ein Foto aussieht",
+    "Ab Android 12 fragt das Handy bei vielen Updates nicht mehr einzeln nach"
+   ]
+  },
+  {
+   "versionCode": 7,
+   "versionName": "0.7",
+   "date": "2026-12-25",
+   "news": [
+    "Apps lassen sich öffnen, auch wenn noch ein Update wartet",
+    "Klappt eine Installation nicht, sagt Aurora jetzt genauer, woran es liegt",
+    "Aurora bleibt nicht mehr bei „Wartet auf Android“ hängen"
+   ]
+  },
+  {
+   "versionCode": 6,
+   "versionName": "0.6",
+   "date": "2026-12-25",
+   "news": [
+    "Produktseiten mit Bildern und Beschreibung",
+    "Bilder lassen sich antippen und groß ansehen"
+   ]
+  },
+  {
+   "versionCode": 5,
+   "versionName": "0.5",
+   "date": "2026-12-25",
+   "news": [
+    "Aus Dock wird Aurora, mit neuem Logo und Aussehen",
+    "Apps lassen sich auf ihrer Seite löschen"
+   ]
+  },
+  {
+   "versionCode": 4,
+   "versionName": "0.4",
+   "date": "2026-12-25",
+   "news": [
+    "Kein Absturz mehr beim Einschalten der Benachrichtigungen"
+   ]
+  },
+  {
+   "versionCode": 3,
+   "versionName": "0.3",
+   "date": "2026-12-25",
+   "news": [
+    "Bei jeder installierten App steht jetzt die Version",
+    "Eine volle Miautokorrekt-Version wird nicht durch Lite ersetzt"
+   ]
+  },
+  {
+   "versionCode": 2,
+   "versionName": "0.2",
+   "date": "2026-12-25",
+   "news": [
+    "Bei jeder installierten App steht jetzt die Version"
+   ]
+  }
+ ]
+}
