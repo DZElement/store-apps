@@ -5,7 +5,7 @@
   "versionCode": 25,
   "versionName": "0.25",
   "minSdk": 29,
-  "apkUrl": "https://raw.githubusercontent.com/DZElement/store-apps/main/dock/dock-25.apk",
+  "apkUrl": "https://github.com/DZElement/store-apps/releases/download/dock-25/dock-25.apk",
   "size": 137637,
   "sha256": "9fd1bb51e20a45fed811a188477c9910c0008823a114c6d5938db4594e654fb7",
   "certSha256": "e270aa8d09914c8815df7433683c50a75e6759295d5df9e0e47cfb2dbc601524",
