@@ -9,7 +9,7 @@ Ein kleiner App-Store mit selbst gemachten Apps und Spielen für Android. Kosten
 ## Das gibt es
 | | App | Was es ist |
 |---|---|---|
-| <img src="farkle/icon.png" width="56" alt=""> | **Farkle** | Würfelspiel im Mittelalter: Jeder Punkt bringt dein Schwein näher ans Ziel |
+| <img src="farkle/icon.png" width="56" alt=""> | **Farkle** | Würfelspiel im Mittelalter: Jeder Punkt bringt dein Schwein näher ans Ziel. Als [Testversion im Play Store](https://play.google.com/apps/testing/de.farkle.schweinerennen), vorher der [Tester-Gruppe](https://groups.google.com/g/farkle-appavia) beitreten |
 | <img src="durak/icon.png" width="56" alt=""> | **Durak** | Kartenspiel: Werde alle Karten los, sonst bist du der Dummkopf mit der Narrenkappe |
 | <img src="first-jump/icon.png" width="56" alt=""> | **Ad Auroram – First Jump** | Ruhiges Weltraumspiel: Erkunde Planeten und ferne Sterne in deinem Raumschiff |
 | <img src="neko-kami/icon.png" width="56" alt=""> | **Neko & Kami** | Snake im Look alter Handys, mit Geschichte in 20 Leveln |
@@ -52,5 +52,6 @@ Hier liegen nur fertige Apps, Bilder und die App-Liste. Kein Quellcode, keine Si
 | `variant` | freiwillig, zum Beispiel `-lite`: Updates nur, wenn der installierte `versionName` so endet |
 | `description` | Beschreibung auf der Produktseite |
 | `wip` | freiwillig, `true`: Die App steht ganz unten im Bereich „Heavy Work in Progress“ (ab Appavia 0.16, ältere Versionen zeigen sie als normale App) |
+| `testen` | freiwillig, statt `apkUrl`, `size`, `sha256`, `certSha256` und `news`: Die App gibt es nur als Testversion im Play Store. `title`, `steps` (je `text`, dazu freiwillig `button` und `url`) und `description` zeigt Appavia ab 0.25, ältere Versionen nur die normale `description` |
 
 Ohne `apkUrl`, `size`, `sha256` und `certSha256` zeigt Appavia die App als „Bald“ an. Stimmt eine Angabe nicht mit der APK überein, installiert Appavia sie nicht.

@@ -20,7 +20,7 @@ Jedes Projekt trägt seine neue Version selbst ein. Du darfst dafür direkt auf 
 ## Die Apps
 | Ordner | Paketname | Zertifikat (SHA-256) | Besonderheit |
 |---|---|---|---|
-| `farkle` | `de.farkle.schweinerennen` | `a4d0d39d01c9b45584551958a65af15361503830e2f84348e0e0f32c93b3f8b8` | In `news` nichts über eine eigene Update-Suche schreiben |
+| `farkle` | `de.farkle.schweinerennen` | `a4d0d39d01c9b45584551958a65af15361503830e2f84348e0e0f32c93b3f8b8` | **Nicht mehr hier einstellen.** Farkle gibt es nur noch als Testversion im Play Store, `farkle/app.json` erklärt den Weg dorthin. `versionCode` dort auf 27 lassen |
 | `durak` | `de.dzelement.durak` | `e6661a74636a942642b9adaaa8951f796a2c337d84afa75f41c18397a3e3f53f` | |
 | `first-jump` | `de.dzelement.firstjump` | `f1b7b8fc4e90a6114897194994e5cb00aa1d7f91454dc79859978ad15dd21e0b` | Groß, siehe „Große APKs“ |
 | `neko-kami` | `app.nekokami.snakes` | `3fbeb88b6499d6656a7d21eb94a42d44f9af65c5c5545b0377e0d0afdb72deb5` | |
