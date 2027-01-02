@@ -848,6 +848,14 @@
  ],
  "dock": [
   {
+   "versionCode": 25,
+   "versionName": "0.25",
+   "date": "2027-01-02",
+   "news": [
+    "Farkle gibt es jetzt als Testversion im Play Store. Auf der Farkle-Seite steht Schritt für Schritt, wie du mitmachst"
+   ]
+  },
+  {
    "versionCode": 24,
    "versionName": "0.24",
    "date": "2026-12-31",
