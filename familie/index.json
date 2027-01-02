@@ -11,6 +11,20 @@
  ],
  "apps": [
   {
+   "id": "durak",
+   "version": 21,
+   "info": "ffc1169d019ee852",
+   "bilder": [
+    "1f9ffbedbb000a8f",
+    "a2d995b53f61ef47",
+    "9975799cc1e0cc6f",
+    "cd4b1a654b05810c",
+    "fd589b1e6b567935",
+    "2f1896dd98d10111",
+    "9cf622e08ee9274f"
+   ]
+  },
+  {
    "id": "neko-kami",
    "version": 8,
    "info": "0e53ac3b53d47d49",
