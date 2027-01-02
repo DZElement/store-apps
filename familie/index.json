@@ -1,6 +1,28 @@
 {
  "code": "BDeiO-hAZgBjmG_vWc29eTQ6oLS5zsVQYmoBpD9mM-oWl2nnLK4fhhmvB35qjTcA6nMn_b5tyeUKUnv_v96gBDM",
  "umstellung": true,
- "reihe": ["first-jump", "farkle", "durak", "neko-kami", "miautokorrekt", "mini-transport-tycoon"],
- "apps": []
+ "reihe": [
+  "first-jump",
+  "farkle",
+  "durak",
+  "neko-kami",
+  "miautokorrekt",
+  "mini-transport-tycoon"
+ ],
+ "apps": [
+  {
+   "id": "neko-kami",
+   "version": 8,
+   "info": "0e53ac3b53d47d49",
+   "bilder": [
+    "44ad2f629116c18c",
+    "f9aa50418f478400",
+    "3719a35009172e22",
+    "372ce319c5cb2815",
+    "3f055b94a8f64fae",
+    "1fe0b922b579a446",
+    "9339b8cbe9ebc2e2"
+   ]
+  }
+ ]
 }
