@@ -623,6 +623,14 @@
  ],
  "miautokorrekt": [
   {
+   "versionCode": 81,
+   "versionName": "1.1.81",
+   "date": "2027-01-02",
+   "news": [
+    "Tastatur: Neue Taste mit einem Kärtchen. Antippen, Telefonnummer oder E-Mail-Adresse auswählen, und sie steht im Text. Eintragen kannst du sie beim ersten Antippen"
+   ]
+  },
+  {
    "versionCode": 80,
    "versionName": "1.1.80",
    "date": "2026-12-31",
@@ -833,16 +841,6 @@
    "news": [
     "Neue Seite „Lizenzen“ unter ⚙: Sie zeigt, was in der App von anderen stammt, auch ohne Internet",
     "Neue Nutzer starten mit einem leeren Wörterbuch, deins bleibt, wie es ist"
-   ]
-  },
-  {
-   "versionCode": 55,
-   "versionName": "1.1.55",
-   "date": "2026-12-29",
-   "news": [
-    "Neues Einrichtungstutorial: Die Katze führt dich beim ersten Start Schritt für Schritt durch alles",
-    "Du kannst sie dabei gleich an einem Beispiel ausprobieren",
-    "Schon eingerichtet? Das Tutorial findest du unter ⚙ → „Einrichtung“"
    ]
   }
  ],
