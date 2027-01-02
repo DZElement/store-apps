@@ -11,6 +11,20 @@
  ],
  "apps": [
   {
+   "id": "first-jump",
+   "version": 157,
+   "info": "de599058b71444b9",
+   "bilder": [
+    "f736080a22b2f165",
+    "f8a183f496684c40",
+    "ddfdc6b46d45bb91",
+    "17816ffa291dd481",
+    "10473696e48f4dec",
+    "760f33bf0ce0afe9",
+    "dfd2b79a39bac4a8"
+   ]
+  },
+  {
    "id": "durak",
    "version": 21,
    "info": "ffc1169d019ee852",
