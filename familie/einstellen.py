@@ -4,6 +4,7 @@
     python3 familie/einstellen.py ORDNER --hoch   prüfen, verschlüsseln und veröffentlichen
     python3 familie/einstellen.py ORDNER          dasselbe ohne Veröffentlichen
     python3 familie/einstellen.py --weg ID --hoch App entfernen
+    python3 familie/einstellen.py --vorbereiten ID ORDNER  ORDNER mit den bisherigen Texten, Bildern und Neuigkeiten anlegen
 
 ORDNER liegt im privaten Repo der App, nie in diesem, und enthält app.json (mit "id") und die dort genannten Bilder.
 Lag die App bisher offen in diesem Repo, nimmt das Werkzeug sie dabei aus dem offenen Teil heraus.
@@ -28,6 +29,7 @@ spec = importlib.util.spec_from_file_location("privat_einstellen", REPO / "priva
 p = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(p)
 NAME = "DZElement/store-apps"
+OFFEN = "dc5ab43"  # letzter Stand, in dem alle Apps offen lagen
 GRENZE = 100 * 2**20 - 10**5  # mehr nimmt GitHub im Branch nicht an
 
 
@@ -102,6 +104,28 @@ def aus_offenem_teil(kennung):
     (REPO / "apps.json").write_text(json.dumps(liste, indent=2) + "\n")
 
 
+def vorbereiten(kennung, ordner):
+    """Holt Texte, Bilder und frühere Neuigkeiten aus dem letzten offenen Stand."""
+    def datei(pfad):
+        e = subprocess.run(["git", "-C", str(REPO), "show", f"{OFFEN}:{pfad}"], capture_output=True)
+        if e.returncode:
+            sys.exit(f"{pfad} gibt es im alten Stand nicht. Klon das Repo ganz, ohne --depth.")
+        return e.stdout
+    if ordner.exists():
+        sys.exit("Den Ordner gibt es schon.")
+    a = json.loads(datei(f"{kennung}/app.json"))
+    verlauf = json.loads(datei("verlauf.json")).get(kennung, [])
+    ordner.mkdir(parents=True)
+    for name in [a.get("icon"), a.get("image"), *a.get("screenshots", [])]:
+        if name:
+            (ordner / name).write_bytes(datei(f"{kennung}/{name}"))
+    for feld in ["apkUrl", "size", "sha256"]:
+        a.pop(feld, None)
+    (ordner / "app.json").write_text(json.dumps({"id": kennung, **a}, ensure_ascii=False, indent=2) + "\n")
+    (ordner / "verlauf.json").write_text(json.dumps(verlauf, ensure_ascii=False, indent=1) + "\n")
+    print(f"Angelegt: {ordner}. Trag in app.json noch ein, wo die APK liegt (apk).")
+
+
 def hoch(text):
     p.git("add", "-A")
     if not p.git("status", "--porcelain").stdout.strip():
@@ -126,6 +150,8 @@ def hoch(text):
 
 
 def main():
+    if len(sys.argv) == 4 and sys.argv[1] == "--vorbereiten":
+        return vorbereiten(sys.argv[2], Path(sys.argv[3]).resolve())
     veroeffentlichen = "--hoch" in sys.argv
     if veroeffentlichen:
         sys.argv.remove("--hoch")
